@@ -2,6 +2,7 @@ name: Gauss historical laboratory
 on:
   workflow_dispatch:
   schedule:
+    - cron: '23 */4 * * *'
     - cron: '23 3 * * *'
 permissions:
   contents: write
@@ -23,6 +24,7 @@ jobs:
         continue-on-error: true
         run: python historical_lab.py
       - name: Darwin Evolution
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 3 * * *'
         run: python evolution.py
       - name: Offline Cortex research queue
         run: python cortex_local.py
