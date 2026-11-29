@@ -11,7 +11,7 @@ concurrency:
 jobs:
   research:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,11 +22,13 @@ jobs:
         id: lab
         continue-on-error: true
         run: python historical_lab.py
+      - name: Darwin Evolution
+        run: python evolution.py
       - name: Publish research report
         run: |
           git config user.name "Gauss Laboratory"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/backtest.json
+          git add docs/backtest.json docs/evolution.json
           git diff --cached --quiet || git commit -m "Gauss historical research report"
           for attempt in 1 2 3 4 5; do
             git pull --rebase || exit 1
