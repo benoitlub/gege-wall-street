@@ -19,10 +19,11 @@ jobs:
           python-version: '3.12'
       - run: python -m unittest discover
       - run: python forward.py
+      - run: python swarm.py
       - run: |
           git config user.name "Gege Paper"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/forward.json
+          git add docs/forward.json docs/swarm.json
           git diff --cached --quiet || git commit -m "Prospective paper observation"
           for attempt in 1 2 3 4 5; do
             git pull --rebase || exit 1
