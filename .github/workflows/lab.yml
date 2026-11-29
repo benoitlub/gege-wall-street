@@ -2,6 +2,7 @@ name: Gauss historical laboratory
 on:
   workflow_dispatch:
   schedule:
+    - cron: '23 */4 * * *'
     - cron: '23 3 * * *'
 permissions:
   contents: write
@@ -23,14 +24,17 @@ jobs:
         continue-on-error: true
         run: python historical_lab.py
       - name: Darwin Evolution
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '23 3 * * *'
         run: python evolution.py
       - name: Offline Cortex research queue
         run: python cortex_local.py
+      - name: Prospective hypothesis experiments
+        run: python research_experiment.py
       - name: Publish research report
         run: |
           git config user.name "Gauss Laboratory"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/backtest.json docs/evolution.json docs/cortex_local.json
+          git add docs/backtest.json docs/evolution.json docs/cortex_local.json docs/experiments.json
           git diff --cached --quiet || git commit -m "Gauss historical research report"
           for attempt in 1 2 3 4 5; do
             git pull --rebase || exit 1
