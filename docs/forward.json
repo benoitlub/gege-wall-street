@@ -138,31 +138,38 @@
       "action": "close",
       "net": "-0.02",
       "reason": "scheduled_exit"
+    },
+    {
+      "pair": "XBTEUR",
+      "timestamp": 1796011700,
+      "price": 55347.3,
+      "signal": 0,
+      "action": "cash"
     }
   ],
-  "last": 1795992754,
+  "last": 1796011700,
   "position": null,
   "observations": {
     "XBTEUR": {
-      "bid": 54120.7,
-      "ask": 54122.6,
-      "score": 0.01018371170108634,
-      "signal": 1
+      "bid": 55347.2,
+      "ask": 55347.3,
+      "score": 0.00799399484618668,
+      "signal": 0
     },
     "ETHEUR": {
-      "bid": 1490.47,
-      "ask": 1490.58,
-      "score": 0.007606267545872791,
+      "bid": 1534.88,
+      "ask": 1535.05,
+      "score": 0.007828124901713807,
       "signal": 0
     },
     "SOLEUR": {
-      "bid": 64.11,
-      "ask": 64.12,
-      "score": 0.011693880536117085,
-      "signal": 1
+      "bid": 65.93,
+      "ask": 65.94,
+      "score": 0.004978559209567468,
+      "signal": 0
     }
   },
-  "observed_at": 1795992754,
+  "observed_at": 1796011700,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -176,7 +183,7 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1795992754,
+    "timestamp": 1796011700,
     "candidates": [],
     "approved_orders": 0
   }
