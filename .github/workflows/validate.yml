@@ -3,7 +3,21 @@ on:
   push:
     paths:
       - '**.py'
-      - '.github/workflows/validate.yml'
+      - '**.html'
+      - '**.css'
+      - '**.js'
+      - '**.mjs'
+      - '**.cjs'
+      - '.github/workflows/**'
+  pull_request:
+    paths:
+      - '**.py'
+      - '**.html'
+      - '**.css'
+      - '**.js'
+      - '**.mjs'
+      - '**.cjs'
+      - '.github/workflows/**'
   workflow_dispatch:
     inputs:
       observe:
@@ -20,7 +34,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m py_compile paper.py observer.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m unittest discover
+      - run: node --test checks/dashboard.test.cjs
       - run: python paper.py
       - if: github.event_name == 'workflow_dispatch' && inputs.observe
         run: python observer.py

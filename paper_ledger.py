@@ -2,7 +2,8 @@
 import json
 import os
 from pathlib import Path
-from treasury import Treasury, money
+from decimal import Decimal, ROUND_DOWN
+from treasury import ACCOUNTING_VERSION, Treasury, money
 
 class Ledger:
     def __init__(self,path):
@@ -14,7 +15,7 @@ class Ledger:
             if data["mode"]!="paper_only": raise ValueError("Invalid mode")
             self.events=data["events"]
             for event in self.events.values():
-                if event["kind"]=="settlement": self.treasury.settle(event["net"])
+                if event["kind"]=="settlement": self.treasury.settle(event["net"], version=event.get("accounting_version", 1))
                 elif event["kind"]=="payout": self.treasury.paper_payout()
                 else: raise ValueError("Unknown event")
 
@@ -26,9 +27,14 @@ class Ledger:
 
     def settle(self,event_id,net):
         if not isinstance(event_id,str) or not event_id: raise ValueError("Missing event ID")
-        event={"kind":"settlement","net":str(money(net))}
+        event={"kind":"settlement","net":str(money(net)), "accounting_version": ACCOUNTING_VERSION}
         if event_id in self.events:
-            if self.events[event_id]!=event: raise ValueError("Conflicting event")
+            previous = self.events[event_id]
+            amount = money(net)
+            if previous.get("accounting_version", 1) == 1:
+                amount = Decimal(str(net)).quantize(Decimal("0.01"), rounding=ROUND_DOWN)
+            if previous["kind"] != "settlement" or Decimal(previous["net"]) != amount:
+                raise ValueError("Conflicting event")
             return False
         self.treasury.settle(net)
         self.events[event_id]=event
