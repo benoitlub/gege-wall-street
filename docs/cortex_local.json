@@ -2,25 +2,25 @@
   "source": "local_rules_not_ai",
   "mode": "research_only",
   "status": "proposed",
-  "source_timestamp": "2026-12-01T02:24:48.328009+00:00",
+  "source_timestamp": "2026-12-01T21:29:20.390962+00:00",
   "hypotheses": [
     {
       "family": "momentum",
-      "pair": "ETHEUR",
+      "pair": "SOLEUR",
       "hypothesis": "Tester si un filtre de volatilite reduit les pertes nettes de cette regle.",
       "required_data": "Nouvelles bougies horaires apres la fenetre observee, frais et spread.",
       "falsification": "Rejeter si le rendement net ne depasse pas la regle originale et cash, ou si le drawdown augmente.",
       "validated": false,
       "implemented": false,
       "historical_context": {
-        "pair": "ETHEUR",
+        "pair": "SOLEUR",
         "family": "momentum",
-        "net_return": -0.11857880223436068,
-        "drawdown": 0.12670921123655965,
-        "executions": 30,
+        "net_return": -0.0555456560341806,
+        "drawdown": 0.10510733916671233,
+        "executions": 32,
         "cash_return": 0.0,
-        "buy_hold_return": -0.015223877601673541,
-        "last_candle": 1796086800
+        "buy_hold_return": 0.051529552224800046,
+        "last_candle": 1796155200
       }
     }
   ],
@@ -29,5 +29,5 @@
     "Hypothese issue d'une regle fixe, pas d'une IA.",
     "Aucun nouveau backtest execute; aucune promotion automatique."
   ],
-  "generated_at": "2026-12-01T02:24:48.867620+00:00"
+  "generated_at": "2026-12-01T21:29:24.722695+00:00"
 }
