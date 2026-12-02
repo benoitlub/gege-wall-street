@@ -1,11 +1,11 @@
 {
   "mode": "paper_only",
   "treasury": {
-    "capital": "19.91",
+    "capital": "19.90",
     "reserve": "0.00",
     "payable": "0.00",
     "paid": "0.00",
-    "deficit": "0.09",
+    "deficit": "0.10",
     "halted": false,
     "mode": "paper_only",
     "real_money": false
@@ -160,36 +160,40 @@
       "signal": 1,
       "action": "open",
       "budget": 0.39
+    },
+    {
+      "pair": "SOLEUR",
+      "timestamp": 1796177175,
+      "price": 66.46,
+      "signal": 0,
+      "action": "close",
+      "net": "-0.01",
+      "reason": "scheduled_exit"
     }
   ],
-  "last": 1796105119,
-  "position": {
-    "pair": "SOLEUR",
-    "price": 67.35,
-    "budget": 0.39,
-    "opened": 1796105119
-  },
+  "last": 1796177175,
+  "position": null,
   "observations": {
     "XBTEUR": {
-      "bid": 55483.2,
-      "ask": 55483.3,
-      "score": 0.014507905710871238,
-      "signal": 1
+      "bid": 54973.5,
+      "ask": 54973.6,
+      "score": -0.009412612850906554,
+      "signal": 0
     },
     "ETHEUR": {
-      "bid": 1558.78,
-      "ask": 1558.81,
-      "score": 0.019747614569701977,
-      "signal": 1
+      "bid": 1528.7,
+      "ask": 1528.71,
+      "score": -0.012073370803340588,
+      "signal": -1
     },
     "SOLEUR": {
-      "bid": 67.34,
-      "ask": 67.35,
-      "score": 0.021932190256243045,
-      "signal": 1
+      "bid": 66.46,
+      "ask": 66.47,
+      "score": -0.0063347608850821135,
+      "signal": 0
     }
   },
-  "observed_at": 1796105119,
+  "observed_at": 1796177175,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -203,7 +207,7 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1796105119,
+    "timestamp": 1796177175,
     "candidates": [],
     "approved_orders": 0
   }
