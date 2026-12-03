@@ -18,7 +18,7 @@ def tick(trial,stamp,prices):
     s=trial["paper"];before=s.get("closed",0)
     # Previous candle determines signal; next closed candle is a fill proxy.
     decision=target(prices[:-1],tuple(trial["genome"]))
-    if before>=49:decision=0
+    if before>=49 and s.get("position",0):decision=0
     advance(s,stamp,prices[-1],decision)
     if s.get("closed",0)>before:trial["events"].append({"time":stamp,"net":s["last_net"],"equity":s["equity"]})
     if s.get("drawdown",0)>=.1:trial["status"]="rejected_drawdown"
