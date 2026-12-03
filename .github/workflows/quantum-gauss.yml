@@ -1,12 +1,10 @@
 name: Quantum Gauss probability research
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17,47 * * * *'
 permissions:
   contents: write
 concurrency:
-  group: quantum-gauss
+  group: concorde
   cancel-in-progress: false
 jobs:
   research:
