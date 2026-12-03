@@ -6,6 +6,7 @@ from historical_lab import candles
 from directional import adaptive
 from treasury import Treasury
 from guardian import budget as risk_budget, daily_block, token_gate
+from desk import authorize, execute
 
 PAIRS=("XBTEUR","ETHEUR","SOLEUR")
 COST=.003
@@ -60,7 +61,10 @@ def main():
     elif valid:
         pair=max(valid,key=lambda p:valid[p]["score"])
         q=valid[pair]
-        step(state,stamp,q["ask"],q["signal"] if len(valid)==len(PAIRS) else 0,pair)
+        audit=authorize(state,observations,PAIRS,stamp)
+        if not execute(audit,state,stamp,step):step(state,stamp,q["ask"],0,pair)
+        state.setdefault("desk_audit",[]).append(audit)
+        state["desk_audit"]=state["desk_audit"][-200:]
     state["risk"]={"max_position_pct":2,"daily_loss_cap_eur":1,"daily_blocked":daily_block(state["events"],stamp),"stop_loss_pct":25,"stop_loss_observed_only":True}
     # Join discovery and security evidence by token address; unknown never approves.
     cohort_path=Path("docs/early_bird.json")
