@@ -1,0 +1,36 @@
+name: Concorde research coordination
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '26,56 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: concorde
+  cancel-in-progress: false
+jobs:
+  coordinate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover
+      - run: python research_cycle.py
+      - run: |
+          git config user.name "Concorde"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/research_cycle.json
+          if [ -f docs/concorde.json ]; then git add docs/concorde.json; fi
+          for file in swarm copy_hunter quantum_gauss prospective_genes; do
+            if [ -f "docs/$file.json" ]; then git add "docs/$file.json"; fi
+          done
+          git diff --cached --quiet || git commit -m "Concorde research coordination"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase || exit 1
+            if git push; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1

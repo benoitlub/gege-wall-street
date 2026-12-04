@@ -1,0 +1,32 @@
+name: Copy Hunter wallet radar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '9,24,39,54 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: copy-radar
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python copy_radar.py
+      - run: python copy_memory.py
+      - run: |
+          git config user.name "Copy Radar"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/copy_radar.json docs/copy_memory.json
+          git diff --cached --quiet || git commit -m "Copy radar observations"
+          for attempt in 1 2 3 4 5; do
+            git pull --rebase || exit 1
+            if git push; then exit 0; fi
+            sleep $((attempt * 2))
+          done
+          exit 1

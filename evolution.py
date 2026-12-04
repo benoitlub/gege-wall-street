@@ -22,27 +22,31 @@ def score(m):
     return m["equity"]-20-40*m["drawdown"] if m["closed"]>=10 else -100
 def mutate(g,rng):
     i=rng.randrange(5); a=list(g);a[i]=rng.choice(tuple(dict.fromkeys(x[i] for x in SPACE)));return tuple(a)
-def evolve(prices,seed=42):
+def evolve(prices,seed=42,rejected=()):
     if len(prices)<400 or any(not math.isfinite(p) or p<=0 for p in prices):raise ValueError("Invalid history")
     a,b=int(len(prices)*.6),int(len(prices)*.8)
-    rng=random.Random(seed);population=rng.sample(SPACE,64);seen={};generations=[]
+    rng=random.Random(seed);allowed=[g for g in SPACE if g not in rejected];population=rng.sample(allowed,min(64,len(allowed)));seen={};generations=[]
+    if not population:return {"tested":0,"candidate":False,"decision":"cash","reason":"all_genomes_archived"}
     for generation in range(12):
         for g in population:
             if g not in seen:seen[g]=evaluate(prices,65,a,g)
         elite=sorted(seen,key=lambda g:score(seen[g]),reverse=True)[:12]
         generations.append({"generation":generation+1,"unique":len(seen),"best_training_score":score(seen[elite[0]])})
-        population=list(dict.fromkeys(elite+[mutate(rng.choice(elite),rng) for _ in range(64)]+rng.sample(SPACE,32)))
+        population=[g for g in dict.fromkeys(elite+[mutate(rng.choice(elite),rng) for _ in range(64)]+rng.sample(allowed,min(32,len(allowed)))) if g not in rejected]
     finalists=sorted(seen,key=lambda g:score(seen[g]),reverse=True)[:12]
     validation={g:evaluate(prices,a,b,g) for g in finalists}
     winner=max(finalists,key=lambda g:score(validation[g]))
     holdout=evaluate(prices,b,len(prices),winner)
     passed=score(validation[winner])>0 and score(holdout)>0 and holdout["drawdown"]<=.10
-    return {"tested":len(seen),"generations":generations,"genome":list(winner),"training":seen[winner],"validation":validation[winner],"holdout":holdout,"candidate":passed,"decision":"prospective_research_only" if passed else "cash","split":[a,b,len(prices)]}
+    return {"archived_exclusions":len(rejected),"tested":len(seen),"generations":generations,"genome":list(winner),"training":seen[winner],"validation":validation[winner],"holdout":holdout,"candidate":passed,"decision":"prospective_research_only" if passed else "cash","split":[a,b,len(prices)]}
 def main():
     report={"mode":"research_only","updated":int(time.time()),"assets":{},"limitations":["Hourly close proxy; hypothetical shorts; fixed assumed costs","Rolling historical holdout may overlap prior runs; not independent across days","No automatic promotion or real orders"]}
+    memory=Path("docs/prospective_genes.json")
+    trials=json.loads(memory.read_text()).get("trials",{}) if memory.exists() else {}
     for pair in PAIRS:
         try:
-            rows=candles(pair);report["assets"][pair]=evolve([float(r[4]) for r in rows])
+            rejected={tuple(t["genome"]) for t in trials.values() if t.get("pair")==pair and t.get("status") in ("rejected_no_edge","rejected_drawdown")}
+            rows=candles(pair);report["assets"][pair]=evolve([float(r[4]) for r in rows],rejected=rejected)
         except Exception as e:report["assets"][pair]={"error":type(e).__name__}
     p=Path("docs/evolution.json");tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(report,indent=2));os.replace(tmp,p)
 if __name__=="__main__":main()

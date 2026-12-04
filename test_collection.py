@@ -38,7 +38,10 @@ class CollectionTests(unittest.TestCase):
         def candles(pair):
             if pair not in available:
                 raise OSError("market unavailable")
-            return rows(now // 3600 * 3600)
+            history = rows(now // 3600 * 3600)
+            for row in history[-5:]:
+                row[4] = 102
+            return history
 
         def ticker(*args, **kwargs):
             return io.StringIO('{"result":{"pair":{"a":["100"],"b":["100"]}}}')
@@ -62,6 +65,7 @@ class CollectionTests(unittest.TestCase):
     def test_forward_open_partial_gap_failed_cli_recovery_and_retry(self):
         self.assertTrue(self.collect(forward, NOW))
         first = self.read(forward)
+        self.assertEqual(first["desk_audit"][-1]["decision"], "approved")
         pair = first["position"]["pair"]
         other_assets = tuple(p for p in PAIRS if p != pair)
         self.assertTrue(self.collect(forward, NOW + 1800, other_assets))
@@ -84,6 +88,13 @@ class CollectionTests(unittest.TestCase):
         self.assertEqual(event["net"], "-0.00239282")
         self.assertTrue(self.collect(forward, NOW + 5400))
         self.assertEqual(self.read(forward)["events"], recovered["events"])
+
+    def test_forward_partial_quotes_never_open_a_position(self):
+        self.assertTrue(self.collect(forward, NOW, PAIRS[:1]))
+        state = self.read(forward)
+        self.assertIsNone(state["position"])
+        self.assertEqual(state["events"][-1]["action"], "cash")
+        self.assertEqual(state["desk_audit"][-1]["decision"], "reject")
 
     def test_swarm_duplicate_partial_failed_cli_and_recovery(self):
         self.assertTrue(self.collect(swarm, NOW))

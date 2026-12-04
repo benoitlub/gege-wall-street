@@ -7,6 +7,7 @@ from directional import adaptive
 from treasury import ACCOUNTING_VERSION, Treasury, money
 from collection import PAIRS, closed_candles, record, save
 from guardian import budget as risk_budget, daily_block, token_gate
+from desk import authorize, execute
 
 COST = Decimal("0.003")
 MIN_CYCLE_SECONDS = 1800
@@ -97,7 +98,12 @@ def main():
         if eligible:
             pair = max(eligible, key=lambda p: eligible[p]["score"])
             q = eligible[pair]
-            step(state, q["data_at"], q["ask"], q["signal"] if len(observations) == len(PAIRS) else 0, pair)
+            decision_at = q["data_at"]
+            audit = authorize(state, eligible, PAIRS, decision_at)
+            if not execute(audit, state, decision_at, step):
+                step(state, decision_at, q["ask"], 0, pair)
+            state.setdefault("desk_audit", []).append(audit)
+            state["desk_audit"] = state["desk_audit"][-200:]
     state["risk"]={"max_position_pct":2,"daily_loss_cap_eur":1,"daily_blocked":daily_block(state["events"],stamp),"stop_loss_pct":25,"stop_loss_observed_only":True}
     # Join discovery and security evidence by token address; unknown never approves.
     cohort_path=Path("docs/early_bird.json")

@@ -41,17 +41,35 @@ def decode_output(output):
                 continue
     raise ValueError("No complete research JSON object")
 
+def research_evidence():
+    import time
+    result={}
+    for name,age in (("evolution",172800),("swarm",7200),("prospective_genes",7200),("concorde",7200),("quantum_gauss",7200)):
+        try:
+            d=json.loads(Path("docs/"+name+".json").read_text())
+            stamp=d.get("updated",0)
+            if not 0<=time.time()-stamp<=age:continue
+            if name=="swarm":
+                d={"updated":stamp,"errors":d.get("errors"),"strategies":{k:d["strategies"][k] for k in d.get("ranking",[])[:5]}}
+            elif name=="prospective_genes":
+                d={"updated":stamp,"trials":[{"pair":t["pair"],"genome":t["genome"],"status":t["status"],"paper":t["paper"]} for t in list(d.get("trials",{}).values())[:10]]}
+            result[name]=d
+        except (OSError,ValueError,TypeError,KeyError):continue
+    return result
+
 def research(snapshot, history):
     base = os.environ.get("OCTOPUS_ENGINE_URL","").rstrip("/")
     if not base:
         return {"status":"not_configured","hypotheses":[]}
-    if not any(valid_price(o) for o in snapshot.get("observations",[])):
+    evidence=research_evidence()
+    if not evidence and not any(valid_price(o) for o in snapshot.get("observations",[])):
         return {"status":"insufficient_data","hypotheses":[]}
     endpoint = base if base.endswith("/mission") else base+"/mission"
     if urlparse(endpoint).scheme != "https":
         return {"status":"invalid_endpoint","hypotheses":[]}
     operation = str(uuid.uuid4())
     context = {"observations":[{k:o.get(k) for k in ("symbol","price_usd","volume","price_change","liquidity_usd","eligible")} for o in snapshot.get("observations",[])],"history":[{"timestamp":h.get("timestamp"),"summary":h.get("summary")} for h in history[-5:] if isinstance(h,dict)]}
+    context["research_reports"]=evidence
     payload = {"operationId":operation,"title":"Gege Wall Street pattern research","objective":"Propose falsifiable research hypotheses only","requiredCapabilities":["copy.generate"],"context":{"id":"gege-wall-street","label":"Pattern Lab","metadata":{"mode":"paper"}},"prompt":SYSTEM+" Data: "+json.dumps(context,ensure_ascii=False)}
     headers={"Content-Type":"application/json","X-Octopus-Caller":"gege-wall-street","User-Agent":"GegeWallStreet/0.3"}
     auth=os.environ.get("OCTOPUS_AUTHORIZATION")
@@ -73,7 +91,7 @@ def research(snapshot, history):
         supplied=data.get("briefing",{})
         if isinstance(supplied,dict):
             briefing={k:supplied[k][:600] for k in fields if isinstance(supplied.get(k),str) and supplied[k].strip()}
-        briefing["evidence"]="Aucun résultat de backtest vérifié fourni à Cortex."
+        briefing["evidence"]="Rapports locaux exploratoires transmis : "+", ".join(evidence) if evidence else "Aucun rapport expérimental récent fourni à Cortex."
         hypotheses=[]
         supplied_hypotheses=data.get("hypotheses",[])
         if not isinstance(supplied_hypotheses,list): supplied_hypotheses=[]
@@ -83,7 +101,7 @@ def research(snapshot, history):
             if not all(isinstance(h.get(k),str) and h[k].strip() for k in ("hypothesis","required_data","falsification")):
                 continue
             hypotheses.append({"family":h["family"],**{k:h[k][:800] for k in ("hypothesis","required_data","falsification")},"validated":False})
-        return {"status":"proposed" if hypotheses else "no_hypotheses","source":"octopus","operationId":operation,"briefing":briefing,"hypotheses":hypotheses,"hypothesis_diagnostics":{"received":len(supplied_hypotheses),"accepted":len(hypotheses),"keys":[sorted(h.keys()) for h in supplied_hypotheses[:3] if isinstance(h,dict)]}}
+        return {"status":"proposed" if hypotheses else "no_hypotheses","source":"octopus","evidence_sources":{k:v.get("updated") for k,v in evidence.items()},"operationId":operation,"briefing":briefing,"hypotheses":hypotheses,"hypothesis_diagnostics":{"received":len(supplied_hypotheses),"accepted":len(hypotheses),"keys":[sorted(h.keys()) for h in supplied_hypotheses[:3] if isinstance(h,dict)]}}
     except urllib.error.HTTPError as exc:
         return {"status":"provider_error","http_status":exc.code,"response_type":exc.headers.get("Content-Type","").split(";")[0],"cloudflare_ray":exc.headers.get("CF-Ray"),"operationId":operation,"hypotheses":[]}
     except Exception as exc:
