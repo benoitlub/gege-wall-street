@@ -183,31 +183,44 @@
       "price": 1397.62,
       "signal": -1,
       "action": "cash"
+    },
+    {
+      "pair": "SOLEUR",
+      "timestamp": 1796347604,
+      "price": 63.91,
+      "signal": 1,
+      "action": "open",
+      "budget": 0.39
     }
   ],
-  "last": 1796301535,
-  "position": null,
+  "last": 1796347604,
+  "position": {
+    "pair": "SOLEUR",
+    "price": 63.91,
+    "budget": 0.39,
+    "opened": 1796347604
+  },
   "observations": {
     "XBTEUR": {
-      "bid": 47962.3,
-      "ask": 47985.9,
-      "score": -0.06363678572986287,
-      "signal": -1
+      "bid": 49007.4,
+      "ask": 49027.6,
+      "score": -0.007367399592864143,
+      "signal": 0
     },
     "ETHEUR": {
-      "bid": 1397.61,
-      "ask": 1397.62,
-      "score": -0.050129909623448876,
-      "signal": -1
+      "bid": 1488.37,
+      "ask": 1488.5,
+      "score": 0.026911450976388585,
+      "signal": 1
     },
     "SOLEUR": {
-      "bid": 58.44,
-      "ask": 58.45,
-      "score": -0.05858752361773112,
-      "signal": -1
+      "bid": 63.9,
+      "ask": 63.91,
+      "score": 0.030460006616478408,
+      "signal": 1
     }
   },
-  "observed_at": 1796301535,
+  "observed_at": 1796347604,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -221,8 +234,54 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1796301535,
+    "timestamp": 1796347604,
     "candidates": [],
     "approved_orders": 0
-  }
+  },
+  "desk_audit": [
+    {
+      "version": 1,
+      "timestamp": 1796347604,
+      "mode": "paper_only",
+      "decision": "approved",
+      "stages": [
+        {
+          "role": "Scout",
+          "passed": true
+        },
+        {
+          "role": "Analyst",
+          "passed": true
+        },
+        {
+          "role": "Sceptik",
+          "passed": true
+        },
+        {
+          "role": "Guardian",
+          "passed": true
+        }
+      ],
+      "analysis": {
+        "pair": "SOLEUR",
+        "strategy": "adaptive_v1",
+        "score": 0.030460006616478408,
+        "signal": 1,
+        "bid": 63.9,
+        "ask": 63.91,
+        "invalidation": "trend reverses or quote fails",
+        "opposing_evidence": "spread, fees, short observation horizon"
+      },
+      "ticket": {
+        "version": 1,
+        "mode": "paper_only",
+        "pair": "SOLEUR",
+        "price": 63.91,
+        "budget": 0.39,
+        "timestamp": 1796347604,
+        "signal": 1
+      },
+      "digest": "c4dc5dba203f8ab83b973578568f313ce648885cd1eab3325e132d3bcf6ca99f"
+    }
+  ]
 }
