@@ -1,11 +1,12 @@
 {
   "mode": "paper_only",
   "treasury": {
-    "capital": "19.90",
+    "capital": "19.87849899",
     "reserve": "0.00",
     "payable": "0.00",
     "paid": "0.00",
-    "deficit": "0.10",
+    "deficit": "0.12150101",
+    "accounting_version": 2,
     "halted": false,
     "mode": "paper_only",
     "real_money": false
@@ -191,40 +192,57 @@
       "signal": 1,
       "action": "open",
       "budget": 0.39
+    },
+    {
+      "pair": "SOLEUR",
+      "timestamp": 1796391422,
+      "price": 60.75,
+      "signal": -1,
+      "action": "close",
+      "net": "-0.02150101",
+      "accounting_version": 2,
+      "reason": "scheduled_exit",
+      "expected_minimum_seconds": 1800,
+      "held_seconds": 43818,
+      "collection_gap": null
     }
   ],
-  "last": 1796347604,
-  "position": {
-    "pair": "SOLEUR",
-    "price": 63.91,
-    "budget": 0.39,
-    "opened": 1796347604
-  },
+  "last": 1796391422,
+  "position": null,
   "observations": {
     "XBTEUR": {
-      "bid": 49007.4,
-      "ask": 49027.6,
-      "score": -0.007367399592864143,
-      "signal": 0
+      "bid": 48084.3,
+      "ask": 48091.1,
+      "score": -0.014357237497255926,
+      "signal": -1,
+      "candle_at": 1796389200,
+      "data_at": 1796391421,
+      "collected_at": 1796391421
     },
     "ETHEUR": {
-      "bid": 1488.37,
-      "ask": 1488.5,
-      "score": 0.026911450976388585,
-      "signal": 1
+      "bid": 1463.05,
+      "ask": 1464.09,
+      "score": -0.012596960796169898,
+      "signal": -1,
+      "candle_at": 1796389200,
+      "data_at": 1796391421,
+      "collected_at": 1796391421
     },
     "SOLEUR": {
-      "bid": 63.9,
-      "ask": 63.91,
-      "score": 0.030460006616478408,
-      "signal": 1
+      "bid": 60.75,
+      "ask": 60.76,
+      "score": -0.014583083622997317,
+      "signal": -1,
+      "candle_at": 1796389200,
+      "data_at": 1796391422,
+      "collected_at": 1796391422
     }
   },
-  "observed_at": 1796347604,
+  "observed_at": 1796391422,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
-    "No actual fills or automatic payouts; closes at next successful observation"
+    "No actual fills or automatic payouts; closes at the next eligible quote for the open pair"
   ],
   "risk": {
     "max_position_pct": 2,
@@ -234,7 +252,7 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1796347604,
+    "timestamp": 1796391422,
     "candidates": [],
     "approved_orders": 0
   },
@@ -283,5 +301,65 @@
       },
       "digest": "c4dc5dba203f8ab83b973578568f313ce648885cd1eab3325e132d3bcf6ca99f"
     }
-  ]
+  ],
+  "collection": {
+    "version": 1,
+    "attempted_at": 1796391422,
+    "last_success_at": 1796391422,
+    "status": "ok",
+    "assets": {
+      "XBTEUR": {
+        "status": "ok",
+        "last_success_at": 1796391421,
+        "data_at": 1796391421,
+        "age_seconds": 1
+      },
+      "ETHEUR": {
+        "status": "ok",
+        "last_success_at": 1796391421,
+        "data_at": 1796391421,
+        "age_seconds": 1
+      },
+      "SOLEUR": {
+        "status": "ok",
+        "last_success_at": 1796391422,
+        "data_at": 1796391422,
+        "age_seconds": 0
+      }
+    },
+    "last_valid": {
+      "XBTEUR": {
+        "bid": 48084.3,
+        "ask": 48091.1,
+        "score": -0.014357237497255926,
+        "signal": -1,
+        "candle_at": 1796389200,
+        "data_at": 1796391421,
+        "collected_at": 1796391421
+      },
+      "ETHEUR": {
+        "bid": 1463.05,
+        "ask": 1464.09,
+        "score": -0.012596960796169898,
+        "signal": -1,
+        "candle_at": 1796389200,
+        "data_at": 1796391421,
+        "collected_at": 1796391421
+      },
+      "SOLEUR": {
+        "bid": 60.75,
+        "ask": 60.76,
+        "score": -0.014583083622997317,
+        "signal": -1,
+        "candle_at": 1796389200,
+        "data_at": 1796391422,
+        "collected_at": 1796391422
+      }
+    }
+  },
+  "exit_policy": {
+    "rule": "next_eligible_quote_for_position_pair",
+    "minimum_cycle_seconds": 1800,
+    "stop_loss_observed_only": true
+  }
 }
