@@ -1,0 +1,55 @@
+{
+  "mode": "research_coordination_only",
+  "updated": 1796378263,
+  "sources": {
+    "forward": "stale",
+    "swarm": "fresh",
+    "evolution": "fresh",
+    "copy_radar": "stale",
+    "copy_memory": "stale",
+    "copy_hunter": "fresh",
+    "quantum_gauss": "fresh"
+  },
+  "tasks": [
+    {
+      "owner": "forward",
+      "reason": "stale_report"
+    },
+    {
+      "owner": "copy_radar",
+      "reason": "stale_report"
+    },
+    {
+      "owner": "copy_memory",
+      "reason": "stale_report"
+    },
+    {
+      "owner": "Memory",
+      "reason": "verified_complete_wallet_history_required"
+    },
+    {
+      "owner": "Copy Hunter",
+      "reason": "verified_timestamped_signal_and_quote_feed_required"
+    },
+    {
+      "owner": "Quantum Gauss",
+      "reason": "exact_settlement_reference_and_contract_quotes_required"
+    }
+  ],
+  "candidates": [
+    {
+      "source": "Quantum Gauss",
+      "model": "120",
+      "status": "calibration_research_only",
+      "brier": 0.24496550604487208
+    }
+  ],
+  "guardian": {
+    "automatic_promotion": false,
+    "real_orders": false
+  },
+  "limitations": [
+    "Tasks are recommendations, not executed assignments",
+    "No combined portfolio or pooled experimental capital"
+  ]
+}
