@@ -1,95 +1,96 @@
 {
   "mode": "research_only",
-  "updated": 1796265453,
+  "updated": 1796358670,
   "assets": {
     "XBTEUR": {
-      "tested": 464,
+      "archived_exclusions": 0,
+      "tested": 457,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.033323380946608694
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 2,
-          "unique": 129,
-          "best_training_score": -0.033323380946608694
+          "unique": 124,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 3,
-          "unique": 178,
-          "best_training_score": -0.033323380946608694
+          "unique": 184,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 4,
-          "unique": 225,
-          "best_training_score": -0.033323380946608694
+          "unique": 230,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 5,
-          "unique": 272,
-          "best_training_score": -0.033323380946608694
+          "unique": 274,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 6,
-          "unique": 305,
-          "best_training_score": -0.033323380946608694
+          "unique": 307,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 7,
-          "unique": 341,
-          "best_training_score": -0.033323380946608694
+          "unique": 340,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 8,
-          "unique": 364,
-          "best_training_score": -0.033323380946608694
+          "unique": 363,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 9,
-          "unique": 392,
-          "best_training_score": -0.033323380946608694
+          "unique": 388,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 10,
-          "unique": 422,
-          "best_training_score": -0.033323380946608694
+          "unique": 414,
+          "best_training_score": -0.03595754867009582
         },
         {
           "generation": 11,
-          "unique": 443,
-          "best_training_score": -0.033323380946608694
+          "unique": 433,
+          "best_training_score": -0.03551868049646778
         },
         {
           "generation": 12,
-          "unique": 464,
-          "best_training_score": -0.033323380946608694
+          "unique": 457,
+          "best_training_score": -0.03551868049646778
         }
       ],
       "genome": [
-        "breakout",
-        30,
-        0.0075,
-        "both",
-        "all"
+        "reversal",
+        60,
+        0.005,
+        "short",
+        "calm"
       ],
       "training": {
-        "equity": 19.989087900780273,
-        "drawdown": 0.0005602820431720446,
-        "closed": 12,
-        "wins": 3
+        "equity": 19.989276706509628,
+        "drawdown": 0.0006198846751523934,
+        "closed": 10,
+        "wins": 2
       },
       "validation": {
-        "equity": 19.974712643549037,
-        "drawdown": 0.0013296127920132683,
-        "closed": 6,
-        "wins": 1
+        "equity": 19.814282877211497,
+        "drawdown": 0.009443944989269482,
+        "closed": 78,
+        "wins": 8
       },
       "holdout": {
-        "equity": 19.99030303851878,
-        "drawdown": 0.0004848480740611283,
-        "closed": 3,
-        "wins": 0
+        "equity": 19.93642050028237,
+        "drawdown": 0.003263932319432783,
+        "closed": 34,
+        "wins": 5
       },
       "candidate": false,
       "decision": "cash",
@@ -100,93 +101,94 @@
       ]
     },
     "ETHEUR": {
-      "tested": 471,
+      "archived_exclusions": 0,
+      "tested": 455,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.0265977318799564
+          "best_training_score": -0.028885326380596155
         },
         {
           "generation": 2,
-          "unique": 130,
-          "best_training_score": -0.0265977318799564
+          "unique": 134,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 3,
-          "unique": 182,
-          "best_training_score": -0.0265977318799564
+          "unique": 187,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 4,
-          "unique": 220,
-          "best_training_score": -0.0265977318799564
+          "unique": 233,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 5,
-          "unique": 270,
-          "best_training_score": -0.0265977318799564
+          "unique": 271,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 6,
-          "unique": 309,
-          "best_training_score": -0.02393606557777872
+          "unique": 300,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 7,
-          "unique": 340,
-          "best_training_score": -0.02393606557777872
+          "unique": 332,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 8,
-          "unique": 365,
-          "best_training_score": -0.02393606557777872
+          "unique": 363,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 9,
-          "unique": 401,
-          "best_training_score": -0.02393606557777872
+          "unique": 390,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 10,
-          "unique": 426,
-          "best_training_score": -0.02393606557777872
+          "unique": 417,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 11,
-          "unique": 451,
-          "best_training_score": -0.02393606557777872
+          "unique": 436,
+          "best_training_score": -0.025067782830306307
         },
         {
           "generation": 12,
-          "unique": 471,
-          "best_training_score": -0.02393606557777872
+          "unique": 455,
+          "best_training_score": -0.025067782830306307
         }
       ],
       "genome": [
         "breakout",
-        30,
+        40,
         0.01,
-        "short",
+        "both",
         "all"
       ],
       "training": {
-        "equity": 19.996125962135913,
-        "drawdown": 0.0005015506928423008,
+        "equity": 19.994223506750217,
+        "drawdown": 0.0004822822395130766,
         "closed": 10,
         "wins": 5
       },
       "validation": {
-        "equity": 19.997711657702947,
-        "drawdown": 0.0001144171148526052,
-        "closed": 1,
+        "equity": 19.99615212321155,
+        "drawdown": 0.00019239383942237787,
+        "closed": 2,
         "wins": 0
       },
       "holdout": {
-        "equity": 19.998392052330335,
-        "drawdown": 8.039738348331049e-05,
-        "closed": 1,
-        "wins": 0
+        "equity": 19.999683653898202,
+        "drawdown": 0.00012085974914477493,
+        "closed": 2,
+        "wins": 1
       },
       "candidate": false,
       "decision": "cash",
@@ -197,93 +199,94 @@
       ]
     },
     "SOLEUR": {
-      "tested": 477,
+      "archived_exclusions": 0,
+      "tested": 467,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.033897513808404334
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 2,
-          "unique": 137,
-          "best_training_score": -0.033897513808404334
+          "unique": 128,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 3,
-          "unique": 195,
-          "best_training_score": -0.033897513808404334
+          "unique": 184,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 4,
-          "unique": 236,
-          "best_training_score": -0.033897513808404334
+          "unique": 229,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 5,
-          "unique": 275,
-          "best_training_score": -0.033897513808404334
+          "unique": 276,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 6,
-          "unique": 320,
-          "best_training_score": -0.033897513808404334
+          "unique": 312,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 7,
-          "unique": 350,
-          "best_training_score": -0.033897513808404334
+          "unique": 345,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 8,
-          "unique": 376,
-          "best_training_score": -0.033897513808404334
+          "unique": 372,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 9,
-          "unique": 407,
-          "best_training_score": -0.033897513808404334
+          "unique": 406,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 10,
           "unique": 432,
-          "best_training_score": -0.033897513808404334
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 11,
-          "unique": 455,
-          "best_training_score": -0.033897513808404334
+          "unique": 449,
+          "best_training_score": -0.03773638410102187
         },
         {
           "generation": 12,
-          "unique": 477,
-          "best_training_score": -0.033897513808404334
+          "unique": 467,
+          "best_training_score": -0.03773638410102187
         }
       ],
       "genome": [
-        "reversal",
-        30,
-        0.005,
-        "both",
-        "volatile"
+        "breakout",
+        10,
+        0.015,
+        "short",
+        "calm"
       ],
       "training": {
-        "equity": 19.9865757776784,
-        "drawdown": 0.000861650133191616,
-        "closed": 12,
+        "equity": 19.992264411521862,
+        "drawdown": 0.0007500198905721067,
+        "closed": 10,
         "wins": 4
       },
       "validation": {
-        "equity": 19.9951704151053,
-        "drawdown": 0.0005347482552023886,
-        "closed": 10,
-        "wins": 3
+        "equity": 19.998166704080084,
+        "drawdown": 9.16647959957606e-05,
+        "closed": 1,
+        "wins": 0
       },
       "holdout": {
-        "equity": 20.0,
-        "drawdown": 0,
-        "closed": 0,
-        "wins": 0
+        "equity": 20.001502063552717,
+        "drawdown": 4.431978501751033e-06,
+        "closed": 2,
+        "wins": 1
       },
       "candidate": false,
       "decision": "cash",
