@@ -35,3 +35,9 @@ Toutes les exécutions visibles portent la conclusion `success`. La comparaison 
 - [Forward, première exécution de la fenêtre](https://github.com/benoitlub/gege-wall-street/actions/runs/45555126371) · [dernière](https://github.com/benoitlub/gege-wall-street/actions/runs/46448351660)
 - [Lab, première exécution de la fenêtre](https://github.com/benoitlub/gege-wall-street/actions/runs/45620758238) · [dernière](https://github.com/benoitlub/gege-wall-street/actions/runs/46433608192)
 - [Early Bird, première exécution de la fenêtre](https://github.com/benoitlub/gege-wall-street/actions/runs/45555573063) · [dernière](https://github.com/benoitlub/gege-wall-street/actions/runs/46454842627)
+
+### Relais de collecte
+
+Le cron `:11 / :41` reste le déclencheur principal. En secours, la fin réussie d’un cycle **planifié** de Gauss, Copy Hunter, Early Bird ou Concorde sur `main` du même dépôt peut déclencher une nouvelle collecte si la dernière **tentative** date d’au moins 45 minutes. Les exécutions manuelles de ces workflows, branches, forks et PR ne déclenchent pas le relais. Forward relit `main` après entrée dans le groupe de concurrence partagé. Une tentative récente, même échouée, évite un doublon de secours. Une date illisible/future bloque le relais et le signale dans Actions.
+
+Ce second chemin n’est pas une horloge indépendante : GitHub peut retarder ou manquer aussi les autres cycles. Il prend uniquement des observations courantes, sans combler l’historique ni modifier la comptabilité, les signaux ou les ordres (toujours simulés). Vérifier dans Actions les exécutions `workflow_run` qui atteignent *Collect Forward*, puis leur horodatage publié ; une exécution qui saute les collectes n’est pas un relevé.
