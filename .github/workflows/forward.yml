@@ -3,6 +3,14 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '11,41 * * * *'
+  workflow_run:
+    workflows:
+      - Gauss historical laboratory
+      - Copy Hunter wallet radar
+      - Early Bird observation
+      - Concorde research coordination
+    types: [completed]
+    branches: [main]
 permissions:
   contents: write
 concurrency:
@@ -10,23 +18,44 @@ concurrency:
   cancel-in-progress: false
 jobs:
   paper:
+    # Never run a fallback for PR, fork, or manually dispatched upstream code.
+    if: >-
+      github.event_name != 'workflow_run' ||
+      (github.event.workflow_run.event == 'schedule' &&
+       github.event.workflow_run.conclusion == 'success' &&
+       github.event.workflow_run.head_repository.full_name == github.repository &&
+       github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Re-read the current ledger after obtaining the shared concurrency slot.
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'refs/heads/main' }}
+      - name: Check whether a fallback collection is due
+        id: cadence
+        if: github.event_name == 'workflow_run'
+        run: |
+          due=$(python3 forward_cadence.py docs/forward.json) || exit 1
+          echo "due=$due" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
+        if: github.event_name != 'workflow_run' || steps.cadence.outputs.due == 'true'
         with:
           python-version: '3.12'
-      - run: python -m unittest discover
+      - if: github.event_name != 'workflow_run' || steps.cadence.outputs.due == 'true'
+        run: python -m unittest discover
       - name: Collect Forward
+        if: github.event_name != 'workflow_run' || steps.cadence.outputs.due == 'true'
         id: forward
         continue-on-error: true
         run: python forward.py
       - name: Collect Swarm
+        if: github.event_name != 'workflow_run' || steps.cadence.outputs.due == 'true'
         id: swarm
         continue-on-error: true
         run: python swarm.py
       - name: Publish reports and diagnostics
+        if: github.event_name != 'workflow_run' || steps.cadence.outputs.due == 'true'
         run: |
           git config user.name "Gege Paper"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
