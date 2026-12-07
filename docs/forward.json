@@ -301,34 +301,34 @@
   },
   "observations": {
     "XBTEUR": {
-      "bid": 43069.3,
-      "ask": 43081.4,
-      "score": 0.018583043111014108,
+      "bid": 42406.4,
+      "ask": 42438.1,
+      "score": 0.013918386577466135,
       "signal": 1,
-      "candle_at": 1796601600,
-      "data_at": 1796604260,
-      "collected_at": 1796604260
+      "candle_at": 1796605200,
+      "data_at": 1796605724,
+      "collected_at": 1796605724
     },
     "ETHEUR": {
-      "bid": 1327.23,
-      "ask": 1327.37,
-      "score": 0.011120413332351697,
-      "signal": 1,
-      "candle_at": 1796601600,
-      "data_at": 1796604260,
-      "collected_at": 1796604260
+      "bid": 1311.01,
+      "ask": 1311.88,
+      "score": 0.00677477961023687,
+      "signal": 0,
+      "candle_at": 1796605200,
+      "data_at": 1796605725,
+      "collected_at": 1796605725
     },
     "SOLEUR": {
-      "bid": 56.67,
-      "ask": 56.68,
-      "score": 0.013381800039200975,
-      "signal": 1,
-      "candle_at": 1796601600,
-      "data_at": 1796604260,
-      "collected_at": 1796604260
+      "bid": 55.84,
+      "ask": 55.85,
+      "score": 0.007489903752067928,
+      "signal": 0,
+      "candle_at": 1796605200,
+      "data_at": 1796605725,
+      "collected_at": 1796605725
     }
   },
-  "observed_at": 1796604260,
+  "observed_at": 1796605725,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -342,7 +342,7 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1796604260,
+    "timestamp": 1796605725,
     "candidates": [
       {
         "address": "5bQ6G7WScKMQALvWuqqBuotNeUGBFyqhwwPDZec2pump",
@@ -1077,56 +1077,56 @@
   ],
   "collection": {
     "version": 1,
-    "attempted_at": 1796604260,
-    "last_success_at": 1796604260,
+    "attempted_at": 1796605725,
+    "last_success_at": 1796605725,
     "status": "ok",
     "assets": {
       "XBTEUR": {
         "status": "ok",
-        "last_success_at": 1796604260,
-        "data_at": 1796604260,
-        "age_seconds": 0
+        "last_success_at": 1796605724,
+        "data_at": 1796605724,
+        "age_seconds": 1
       },
       "ETHEUR": {
         "status": "ok",
-        "last_success_at": 1796604260,
-        "data_at": 1796604260,
+        "last_success_at": 1796605725,
+        "data_at": 1796605725,
         "age_seconds": 0
       },
       "SOLEUR": {
         "status": "ok",
-        "last_success_at": 1796604260,
-        "data_at": 1796604260,
+        "last_success_at": 1796605725,
+        "data_at": 1796605725,
         "age_seconds": 0
       }
     },
     "last_valid": {
       "XBTEUR": {
-        "bid": 43069.3,
-        "ask": 43081.4,
-        "score": 0.018583043111014108,
+        "bid": 42406.4,
+        "ask": 42438.1,
+        "score": 0.013918386577466135,
         "signal": 1,
-        "candle_at": 1796601600,
-        "data_at": 1796604260,
-        "collected_at": 1796604260
+        "candle_at": 1796605200,
+        "data_at": 1796605724,
+        "collected_at": 1796605724
       },
       "ETHEUR": {
-        "bid": 1327.23,
-        "ask": 1327.37,
-        "score": 0.011120413332351697,
-        "signal": 1,
-        "candle_at": 1796601600,
-        "data_at": 1796604260,
-        "collected_at": 1796604260
+        "bid": 1311.01,
+        "ask": 1311.88,
+        "score": 0.00677477961023687,
+        "signal": 0,
+        "candle_at": 1796605200,
+        "data_at": 1796605725,
+        "collected_at": 1796605725
       },
       "SOLEUR": {
-        "bid": 56.67,
-        "ask": 56.68,
-        "score": 0.013381800039200975,
-        "signal": 1,
-        "candle_at": 1796601600,
-        "data_at": 1796604260,
-        "collected_at": 1796604260
+        "bid": 55.84,
+        "ask": 55.85,
+        "score": 0.007489903752067928,
+        "signal": 0,
+        "candle_at": 1796605200,
+        "data_at": 1796605725,
+        "collected_at": 1796605725
       }
     }
   },
