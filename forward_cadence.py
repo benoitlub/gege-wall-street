@@ -1,13 +1,16 @@
-"""Decide whether a live, paper-only collection fallback is due."""
+"""Decide whether a prospective, paper-only collection attempt is due."""
 import json
 from pathlib import Path
 import sys
 import time
 
-FALLBACK_AFTER = 45 * 60
+TARGET_INTERVAL = 30 * 60
+# Avoid missing a full pulse because of a few seconds of queue jitter.
+EARLY_TOLERANCE = 60
+ATTEMPT_AFTER = TARGET_INTERVAL - EARLY_TOLERANCE
 
 
-def fallback_due(report, now):
+def collection_due(report, now):
     if not isinstance(report, dict) or report.get("mode") != "paper_only":
         raise ValueError("Forward paper-only report required")
     collection = report.get("collection")
@@ -21,14 +24,14 @@ def fallback_due(report, now):
         raise ValueError("Invalid or future last collection timestamp")
     # Use attempts (even failed), rather than generating a retry storm after
     # a provider outage. This is a new observation, never replay of lost slots.
-    return now - last_attempt >= FALLBACK_AFTER
+    return now - last_attempt >= ATTEMPT_AFTER
 
 
 def main(path):
     report = json.loads(Path(path).read_text(encoding="utf-8"))
-    due = fallback_due(report, int(time.time()))
+    due = collection_due(report, int(time.time()))
     if not due:
-        print("Forward attempted a collection less than 45 minutes ago; no fallback.", file=sys.stderr)
+        print("A recent Forward attempt already covers this pulse; no new observation.", file=sys.stderr)
     print(str(due).lower())
 
 

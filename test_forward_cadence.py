@@ -1,6 +1,6 @@
 import unittest
 
-from forward_cadence import FALLBACK_AFTER, fallback_due
+from forward_cadence import ATTEMPT_AFTER, TARGET_INTERVAL, collection_due
 
 
 class ForwardCadenceTest(unittest.TestCase):
@@ -14,15 +14,22 @@ class ForwardCadenceTest(unittest.TestCase):
         }
 
     def test_exact_threshold(self):
-        self.assertFalse(fallback_due(self.report(FALLBACK_AFTER - 1), self.now))
-        self.assertTrue(fallback_due(self.report(FALLBACK_AFTER), self.now))
+        self.assertFalse(collection_due(self.report(ATTEMPT_AFTER - 1), self.now))
+        self.assertTrue(collection_due(self.report(ATTEMPT_AFTER), self.now))
+
+    def test_next_pulse_recovers_a_missed_check_without_duplicate_attempts(self):
+        # If the ~30-minute pulse never runs, the ~40-minute pulse is already due.
+        self.assertFalse(collection_due(self.report(TARGET_INTERVAL - 600), self.now))
+        self.assertTrue(collection_due(self.report(TARGET_INTERVAL - 20), self.now))
+        self.assertTrue(collection_due(self.report(TARGET_INTERVAL + 600), self.now))
+        self.assertFalse(collection_due(self.report(0), self.now))
 
     def test_recent_failed_attempt_also_limits_retries(self):
-        self.assertFalse(fallback_due(self.report(300, "failed"), self.now))
-        self.assertTrue(fallback_due(self.report(5400, "failed"), self.now))
+        self.assertFalse(collection_due(self.report(300, "failed"), self.now))
+        self.assertTrue(collection_due(self.report(5400, "failed"), self.now))
 
     def test_legacy_observation_timestamp(self):
-        self.assertTrue(fallback_due({
+        self.assertTrue(collection_due({
             "mode": "paper_only", "observed_at": self.now - 3600,
         }, self.now))
 
@@ -36,4 +43,4 @@ class ForwardCadenceTest(unittest.TestCase):
             self.report(-10),
         ):
             with self.subTest(report=report), self.assertRaises(ValueError):
-                fallback_due(report, self.now)
+                collection_due(report, self.now)
