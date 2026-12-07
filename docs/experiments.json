@@ -4,7 +4,42 @@
       "pair": "XBTEUR",
       "family": "momentum",
       "cutoff": 1796022000,
-      "status": "pending"
+      "status": "completed",
+      "results": {
+        "original": {
+          "initial": 20.0,
+          "final": 19.372998505105134,
+          "net_return": -0.03135007474474327,
+          "max_drawdown": 0.074460370372057,
+          "executions": 18
+        },
+        "filtered": {
+          "initial": 20.0,
+          "final": 19.820973178858676,
+          "net_return": -0.008951341057066187,
+          "max_drawdown": 0.04955573736856855,
+          "executions": 14
+        },
+        "cash": {
+          "initial": 20.0,
+          "final": 20.0,
+          "net_return": 0.0,
+          "max_drawdown": 0.0,
+          "executions": 0
+        },
+        "buy_hold": {
+          "initial": 20.0,
+          "final": 16.133498459462388,
+          "net_return": -0.19332507702688062,
+          "max_drawdown": 0.3182581685127993,
+          "executions": 2
+        }
+      },
+      "decision": "reject_or_insufficient_trades",
+      "validated": false,
+      "threshold_hourly_volatility": 0.015,
+      "first": 1796025600,
+      "last": 1796626800
     },
     {
       "pair": "ETHEUR",
@@ -26,7 +61,7 @@
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-06T22:49:14.482848+00:00",
+  "updated": "2026-12-07T08:26:21.061032+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
