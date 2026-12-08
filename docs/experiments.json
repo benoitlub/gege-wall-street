@@ -45,7 +45,42 @@
       "pair": "ETHEUR",
       "family": "momentum",
       "cutoff": 1796086800,
-      "status": "pending"
+      "status": "completed",
+      "results": {
+        "original": {
+          "initial": 20.0,
+          "final": 18.471018973366796,
+          "net_return": -0.07644905133166024,
+          "max_drawdown": 0.11939186563838278,
+          "executions": 20
+        },
+        "filtered": {
+          "initial": 20.0,
+          "final": 18.482049370808355,
+          "net_return": -0.07589753145958222,
+          "max_drawdown": 0.0950190972941749,
+          "executions": 18
+        },
+        "cash": {
+          "initial": 20.0,
+          "final": 20.0,
+          "net_return": 0.0,
+          "max_drawdown": 0.0,
+          "executions": 0
+        },
+        "buy_hold": {
+          "initial": 20.0,
+          "final": 16.864502134406028,
+          "net_return": -0.15677489327969862,
+          "max_drawdown": 0.24590216070781157,
+          "executions": 2
+        }
+      },
+      "decision": "reject_or_insufficient_trades",
+      "validated": false,
+      "threshold_hourly_volatility": 0.015,
+      "first": 1796090400,
+      "last": 1796691600
     },
     {
       "pair": "SOLEUR",
@@ -61,7 +96,7 @@
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-07T13:47:53.249780+00:00",
+  "updated": "2026-12-08T02:12:35.092697+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
