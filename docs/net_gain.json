@@ -1,6 +1,6 @@
 {
   "mode": "historical_research_only",
-  "source_timestamp": "2026-12-08T14:38:31.512699+00:00",
+  "source_timestamp": "2026-12-08T15:36:20.916824+00:00",
   "capital_eur": 20,
   "milestones_eur": [
     20.01,
@@ -58,15 +58,6 @@
       "research_candidate": false
     },
     {
-      "pair": "ETHEUR",
-      "strategy": "momentum",
-      "net_eur": -2.236687,
-      "closed_trades": 15,
-      "drawdown": 0.1386641955137642,
-      "mean_net_eur_per_closed_trade": -0.149112,
-      "research_candidate": false
-    },
-    {
       "pair": "XBTEUR",
       "strategy": "reversal",
       "net_eur": -2.501133,
@@ -76,12 +67,21 @@
       "research_candidate": false
     },
     {
+      "pair": "ETHEUR",
+      "strategy": "momentum",
+      "net_eur": -2.612571,
+      "closed_trades": 15,
+      "drawdown": 0.1386641955137642,
+      "mean_net_eur_per_closed_trade": -0.174171,
+      "research_candidate": false
+    },
+    {
       "pair": "SOLEUR",
       "strategy": "momentum",
-      "net_eur": -2.504268,
+      "net_eur": -2.842412,
       "closed_trades": 17,
-      "drawdown": 0.13933560280641188,
-      "mean_net_eur_per_closed_trade": -0.14731,
+      "drawdown": 0.1441151720800654,
+      "mean_net_eur_per_closed_trade": -0.167201,
       "research_candidate": false
     },
     {
@@ -100,5 +100,5 @@
     "Mean net gain is not a win rate or proof of repeatability.",
     "Costs assumed by backtest.py; no automatic promotion."
   ],
-  "generated_at": "2026-12-08T14:38:36.560851+00:00"
+  "generated_at": "2026-12-08T15:36:21.887472+00:00"
 }
