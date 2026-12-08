@@ -1,6 +1,12 @@
 name: Forward paper experiment
+run-name: "Forward paper · ${{ inputs.independent_clock && 'independent clock' || github.event_name }}"
 on:
   workflow_dispatch:
+    inputs:
+      independent_clock:
+        description: 'Enforce the automatic paper cadence guard'
+        type: boolean
+        default: false
   schedule:
     # Each pulse is an opportunity, not permission to collect. A lost
     # GitHub run need not wait for the next half-hour boundary.
@@ -27,11 +33,12 @@ jobs:
   paper:
     # Never run a fallback for PR, fork, or manually dispatched upstream code.
     if: >-
-      github.event_name != 'workflow_run' ||
-      (github.event.workflow_run.event == 'schedule' &&
-       github.event.workflow_run.conclusion == 'success' &&
-       github.event.workflow_run.head_repository.full_name == github.repository &&
-       github.event.workflow_run.head_branch == 'main')
+      (github.event_name != 'workflow_dispatch' || !inputs.independent_clock || github.ref == 'refs/heads/main') &&
+      (github.event_name != 'workflow_run' ||
+       (github.event.workflow_run.event == 'schedule' &&
+        github.event.workflow_run.conclusion == 'success' &&
+        github.event.workflow_run.head_repository.full_name == github.repository &&
+        github.event.workflow_run.head_branch == 'main'))
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -41,28 +48,28 @@ jobs:
           ref: ${{ github.event_name == 'workflow_dispatch' && github.ref || 'refs/heads/main' }}
       - name: Check the last paper collection attempt
         id: cadence
-        if: github.event_name != 'workflow_dispatch'
+        if: github.event_name != 'workflow_dispatch' || inputs.independent_clock
         run: |
           due=$(python3 forward_cadence.py docs/forward.json) || exit 1
           echo "due=$due" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
-        if: github.event_name == 'workflow_dispatch' || steps.cadence.outputs.due == 'true'
+        if: (github.event_name == 'workflow_dispatch' && !inputs.independent_clock) || steps.cadence.outputs.due == 'true'
         with:
           python-version: '3.12'
-      - if: github.event_name == 'workflow_dispatch' || steps.cadence.outputs.due == 'true'
+      - if: (github.event_name == 'workflow_dispatch' && !inputs.independent_clock) || steps.cadence.outputs.due == 'true'
         run: python -m unittest discover
       - name: Collect Forward
-        if: github.event_name == 'workflow_dispatch' || steps.cadence.outputs.due == 'true'
+        if: (github.event_name == 'workflow_dispatch' && !inputs.independent_clock) || steps.cadence.outputs.due == 'true'
         id: forward
         continue-on-error: true
         run: python forward.py
       - name: Collect Swarm
-        if: github.event_name == 'workflow_dispatch' || steps.cadence.outputs.due == 'true'
+        if: (github.event_name == 'workflow_dispatch' && !inputs.independent_clock) || steps.cadence.outputs.due == 'true'
         id: swarm
         continue-on-error: true
         run: python swarm.py
       - name: Publish reports and diagnostics
-        if: github.event_name == 'workflow_dispatch' || steps.cadence.outputs.due == 'true'
+        if: (github.event_name == 'workflow_dispatch' && !inputs.independent_clock) || steps.cadence.outputs.due == 'true'
         run: |
           git config user.name "Gege Paper"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

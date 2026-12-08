@@ -1,0 +1,16 @@
+# Independent Forward clock (paper only)
+
+Cloudflare Cron provides a clock independent of GitHub's scheduled event queue. GitHub Actions still runs the existing paper-only observation and writes the reports: this does not replace Actions or guarantee a run when no runner is available. The Worker has no public or preview URL and never collects market data or places orders. Its clock only checks whether a recent observation attempt exists and, when due, sends one authenticated request to this repository's `forward.yml` on `main`.
+
+## Safety and verification
+
+- The Worker wakes every 10 minutes, offset from GitHub's existing pulses. It uses no KV/D1/Durable Objects, queues, paid service or new market-data provider. There are 144 short clock invocations a day, each reading a small public ledger, and an authenticated request only when due. It needs one available account Cron Trigger. See [Workers limits](https://developers.cloudflare.com/workers/platform/limits/) and [Cron Triggers](https://developers.cloudflare.com/workers/configuration/cron-triggers/).
+- The public-read request contains no credential. The only authenticated destination is the fixed GitHub Actions workflow-dispatch endpoint. Response bodies are never logged. A lagged clock pulse is ignored, and a failed service call is never retried in that pulse.
+- `independent_clock: true` names the dispatch and applies the same `forward-paper` concurrency lock and 29-minute minimum as other unattended events. The job checks the fresh ledger on `main` after taking the lock. With overlapping clocks, only the first due job collects; skipped jobs and accepted dispatches do not count as observations. Neither clock fills historical gaps; a manual run without the flag retains its existing behavior.
+- Before conveying a restored half-hour cadence, observe 24 hours of published `attempted_at` values across both clocks and check the number of real collections and largest gap. An independent run receipt should show `Collect Forward` and report publication completed, not skipped.
+
+## Activation (not automatic for this repository)
+
+This contains no secret or hosted deployment. Merge the workflow change first. Use an existing GitHub installation scoped **only** to `benoitlub/gege-wall-street` if it can mint a credential for this dedicated Worker, or an expiring fine-grained GitHub PAT for that repository only with **Actions: read and write** (+ GitHub's mandatory metadata read); no Contents write, no classic PAT and no all-repository access. See [the workflow dispatch permission](https://docs.github.com/en/rest/actions/workflows#create-a-workflow-dispatch-event). Put the credential directly in the secret store of the dedicated Cloudflare Worker as `GG_FORWARD_DISPATCH_TOKEN`, never in Git, a workflow variable, a log, or chat. The Cloudflare deployer must separately already have access to the intended account.
+
+Preview the package with an authenticated maintainer's Wrangler installation using `wrangler deploy --dry-run --config infra/forward-clock/wrangler.toml`. Once the secret is installed, deploy with the same config without `--dry-run`, confirm the Cron Trigger and the first green guarded run, then verify its actual report. To stop the independent clock, remove its Cron Trigger and revoke its GitHub credential; the original scheduler continues.
