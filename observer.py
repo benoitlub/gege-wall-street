@@ -5,6 +5,7 @@ import urllib.request
 import urllib.error
 from pathlib import Path
 from paper import Quote, eligible
+from devwatch_market import annotate
 
 DEX = "https://api.dexscreener.com"
 RPC = "https://api.mainnet.solana.com"
@@ -42,7 +43,7 @@ def inspect(address, rpc_available=True):
     if not pairs:
         raise ValueError("No matching base-token pool")
     pair = max(pairs,key=lambda p:float((p.get("liquidity") or {}).get("usd") or 0))
-    market = {"address":address,"symbol":pair["baseToken"].get("symbol"),"price_usd":pair.get("priceUsd"),"volume":pair.get("volume"),"price_change":pair.get("priceChange"),"liquidity_usd":(pair.get("liquidity") or {}).get("usd")}
+    market = {"pool_address":pair.get("pairAddress"),"address":address,"symbol":pair["baseToken"].get("symbol"),"price_usd":pair.get("priceUsd"),"volume":pair.get("volume"),"price_change":pair.get("priceChange"),"liquidity_usd":(pair.get("liquidity") or {}).get("usd")}
     if float(market["liquidity_usd"] or 0)<25000:
         return {**market,"decision":"skip","eligible":False,"security_status":"not_checked","reason":"Liquidity missing or below threshold"}
     if not rpc_available:
@@ -88,6 +89,11 @@ if __name__=="__main__":
     output={"timestamp":time.strftime("%Y-%m-%dT%H:%M:%SZ",time.gmtime()),"mode":"paper","initial_eur":100}
     try:
         output["observations"]=scan()
+        try:
+            previous=json.loads(Path("docs/status.json").read_text())
+        except (OSError, ValueError):
+            previous={}
+        annotate(output, previous)
         output["status"]="observed" if any(o.get("price_usd") for o in output["observations"]) else "error"
     except Exception as exc:
         output.update(status="error",error=str(exc),observations=[])
