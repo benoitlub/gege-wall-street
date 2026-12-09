@@ -1,8 +1,8 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1796784431,
+  "updated": 1796830594,
   "sources": {
-    "forward": "fresh",
+    "forward": "stale",
     "swarm": "fresh",
     "evolution": "fresh",
     "copy_radar": "stale",
@@ -11,6 +11,10 @@
     "quantum_gauss": "fresh"
   },
   "tasks": [
+    {
+      "owner": "forward",
+      "reason": "stale_report"
+    },
     {
       "owner": "copy_radar",
       "reason": "stale_report"
