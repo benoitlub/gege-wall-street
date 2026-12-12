@@ -127,11 +127,46 @@
       "pair": "SOLEUR",
       "family": "reversal",
       "cutoff": 1796486400,
-      "status": "pending"
+      "status": "completed",
+      "results": {
+        "original": {
+          "initial": 20.0,
+          "final": 19.496475394832537,
+          "net_return": -0.025176230258373122,
+          "max_drawdown": 0.034756807847971416,
+          "executions": 6
+        },
+        "filtered": {
+          "initial": 20.0,
+          "final": 19.496475394832537,
+          "net_return": -0.025176230258373122,
+          "max_drawdown": 0.034756807847971416,
+          "executions": 6
+        },
+        "cash": {
+          "initial": 20.0,
+          "final": 20.0,
+          "net_return": 0.0,
+          "max_drawdown": 0.0,
+          "executions": 0
+        },
+        "buy_hold": {
+          "initial": 20.0,
+          "final": 20.265067307215222,
+          "net_return": 0.01325336536076116,
+          "max_drawdown": 0.10295387804456746,
+          "executions": 2
+        }
+      },
+      "decision": "reject_or_insufficient_trades",
+      "validated": false,
+      "threshold_hourly_volatility": 0.015,
+      "first": 1796490000,
+      "last": 1797091200
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-12T01:36:09.007746+00:00",
+  "updated": "2026-12-12T18:30:59.539777+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
