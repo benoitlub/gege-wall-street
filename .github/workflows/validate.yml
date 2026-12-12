@@ -38,7 +38,7 @@ jobs:
         with:
           node-version: '22'
       - run: python -m unittest discover
-      - run: node --test checks/dashboard.test.cjs
+      - run: node --test checks/dashboard.test.cjs checks/forward-clock.test.mjs
       - run: python paper.py
       - if: github.event_name == 'workflow_dispatch' && inputs.observe
         run: python observer.py
