@@ -1,6 +1,6 @@
 {
   "mode": "historical_research_only",
-  "source_timestamp": "2026-12-12T18:30:54.838302+00:00",
+  "source_timestamp": "2026-12-12T19:46:03.844181+00:00",
   "capital_eur": 20,
   "milestones_eur": [
     20.01,
@@ -40,21 +40,21 @@
       "research_candidate": false
     },
     {
+      "pair": "ETHEUR",
+      "strategy": "momentum",
+      "net_eur": -0.988078,
+      "closed_trades": 12,
+      "drawdown": 0.07610011240700776,
+      "mean_net_eur_per_closed_trade": -0.08234,
+      "research_candidate": false
+    },
+    {
       "pair": "XBTEUR",
       "strategy": "breakout",
       "net_eur": -1.1652,
       "closed_trades": 16,
       "drawdown": 0.08424777241446935,
       "mean_net_eur_per_closed_trade": -0.072825,
-      "research_candidate": false
-    },
-    {
-      "pair": "ETHEUR",
-      "strategy": "momentum",
-      "net_eur": -1.240138,
-      "closed_trades": 12,
-      "drawdown": 0.07610011240700776,
-      "mean_net_eur_per_closed_trade": -0.103345,
       "research_candidate": false
     },
     {
@@ -69,19 +69,19 @@
     {
       "pair": "SOLEUR",
       "strategy": "momentum",
-      "net_eur": -1.610473,
-      "closed_trades": 15,
-      "drawdown": 0.1001192881036721,
-      "mean_net_eur_per_closed_trade": -0.107365,
+      "net_eur": -1.34176,
+      "closed_trades": 14,
+      "drawdown": 0.10011928810367199,
+      "mean_net_eur_per_closed_trade": -0.09584,
       "research_candidate": false
     },
     {
       "pair": "XBTEUR",
       "strategy": "momentum",
-      "net_eur": -1.742382,
+      "net_eur": -1.832139,
       "closed_trades": 17,
       "drawdown": 0.09414464405369449,
-      "mean_net_eur_per_closed_trade": -0.102493,
+      "mean_net_eur_per_closed_trade": -0.107773,
       "research_candidate": false
     },
     {
@@ -100,5 +100,5 @@
     "Mean net gain is not a win rate or proof of repeatability.",
     "Costs assumed by backtest.py; no automatic promotion."
   ],
-  "generated_at": "2026-12-12T18:30:59.583988+00:00"
+  "generated_at": "2026-12-12T19:46:04.971381+00:00"
 }
