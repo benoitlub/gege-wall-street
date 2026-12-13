@@ -8,6 +8,7 @@ from treasury import ACCOUNTING_VERSION, Treasury, money
 from collection import PAIRS, closed_candles, record, save
 from guardian import budget as risk_budget, daily_block, token_gate
 from desk import authorize, execute
+from shadow_skeptic import inspect as shadow_inspect
 
 COST = Decimal("0.003")
 MIN_CYCLE_SECONDS = 1800
@@ -82,6 +83,7 @@ def main():
         "stop_loss_observed_only": True,
     }
     pos=state.get("position")
+    audit = None
     if pos:
         pair = pos.get("pair", "XBTEUR")
         quote = observations.get(pair)
@@ -104,6 +106,17 @@ def main():
                 step(state, decision_at, q["ask"], 0, pair)
             state.setdefault("desk_audit", []).append(audit)
             state["desk_audit"] = state["desk_audit"][-200:]
+    # Passive receipt, after all existing strategy decisions; it can never gate the desk.
+    try:
+        shadow = shadow_inspect(stamp=stamp, observations=observations, diagnostics=diagnostics,
+                                audit=audit, was_open=bool(pos), fee=COST)
+    except Exception as exc:
+        shadow = {"version":1,"mode":"paper_shadow_only","timestamp":stamp,
+                  "entries":{},"status":"unavailable","error":type(exc).__name__}
+    state["shadow_skeptic"] = shadow
+    history = state.get("shadow_skeptic_history", [])
+    if not isinstance(history, list): history = []
+    state["shadow_skeptic_history"] = [*history[-99:], shadow]
     state["risk"]={"max_position_pct":2,"daily_loss_cap_eur":1,"daily_blocked":daily_block(state["events"],stamp),"stop_loss_pct":25,"stop_loss_observed_only":True}
     # Join discovery and security evidence by token address; unknown never approves.
     cohort_path=Path("docs/early_bird.json")
