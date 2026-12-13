@@ -702,40 +702,47 @@
       "price": 1374.69,
       "signal": 0,
       "action": "cash"
+    },
+    {
+      "pair": "ETHEUR",
+      "timestamp": 1797184766,
+      "price": 1370.5,
+      "signal": 0,
+      "action": "cash"
     }
   ],
-  "last": 1797177327,
+  "last": 1797184766,
   "position": null,
   "observations": {
     "XBTEUR": {
-      "bid": 44364.0,
-      "ask": 44364.1,
-      "score": -0.004028230630858998,
+      "bid": 44456.6,
+      "ask": 44457.4,
+      "score": -0.0033531248754020693,
       "signal": 0,
-      "candle_at": 1797174000,
-      "data_at": 1797177327,
-      "collected_at": 1797177327
+      "candle_at": 1797181200,
+      "data_at": 1797184766,
+      "collected_at": 1797184766
     },
     "ETHEUR": {
-      "bid": 1374.68,
-      "ask": 1374.69,
-      "score": 0.0012868836910793213,
+      "bid": 1370.41,
+      "ask": 1370.5,
+      "score": 0.0008407099360812076,
       "signal": 0,
-      "candle_at": 1797174000,
-      "data_at": 1797177327,
-      "collected_at": 1797177327
+      "candle_at": 1797181200,
+      "data_at": 1797184766,
+      "collected_at": 1797184766
     },
     "SOLEUR": {
-      "bid": 53.51,
-      "ask": 53.52,
-      "score": -0.0024491016844583324,
+      "bid": 53.68,
+      "ask": 53.69,
+      "score": -0.001963167243152375,
       "signal": 0,
-      "candle_at": 1797174000,
-      "data_at": 1797177328,
-      "collected_at": 1797177328
+      "candle_at": 1797181200,
+      "data_at": 1797184766,
+      "collected_at": 1797184766
     }
   },
-  "observed_at": 1797177328,
+  "observed_at": 1797184766,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -749,7 +756,7 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1797177328,
+    "timestamp": 1797184766,
     "candidates": [],
     "approved_orders": 0
   },
@@ -1729,60 +1736,72 @@
           "passed": false
         }
       ]
+    },
+    {
+      "version": 1,
+      "timestamp": 1797184766,
+      "mode": "paper_only",
+      "decision": "reject",
+      "stages": [
+        {
+          "role": "Scout",
+          "passed": false
+        }
+      ]
     }
   ],
   "collection": {
     "version": 1,
-    "attempted_at": 1797177328,
-    "last_success_at": 1797177328,
+    "attempted_at": 1797184766,
+    "last_success_at": 1797184766,
     "status": "ok",
     "assets": {
       "XBTEUR": {
         "status": "ok",
-        "last_success_at": 1797177327,
-        "data_at": 1797177327,
-        "age_seconds": 1
+        "last_success_at": 1797184766,
+        "data_at": 1797184766,
+        "age_seconds": 0
       },
       "ETHEUR": {
         "status": "ok",
-        "last_success_at": 1797177327,
-        "data_at": 1797177327,
-        "age_seconds": 1
+        "last_success_at": 1797184766,
+        "data_at": 1797184766,
+        "age_seconds": 0
       },
       "SOLEUR": {
         "status": "ok",
-        "last_success_at": 1797177328,
-        "data_at": 1797177328,
+        "last_success_at": 1797184766,
+        "data_at": 1797184766,
         "age_seconds": 0
       }
     },
     "last_valid": {
       "XBTEUR": {
-        "bid": 44364.0,
-        "ask": 44364.1,
-        "score": -0.004028230630858998,
+        "bid": 44456.6,
+        "ask": 44457.4,
+        "score": -0.0033531248754020693,
         "signal": 0,
-        "candle_at": 1797174000,
-        "data_at": 1797177327,
-        "collected_at": 1797177327
+        "candle_at": 1797181200,
+        "data_at": 1797184766,
+        "collected_at": 1797184766
       },
       "ETHEUR": {
-        "bid": 1374.68,
-        "ask": 1374.69,
-        "score": 0.0012868836910793213,
+        "bid": 1370.41,
+        "ask": 1370.5,
+        "score": 0.0008407099360812076,
         "signal": 0,
-        "candle_at": 1797174000,
-        "data_at": 1797177327,
-        "collected_at": 1797177327
+        "candle_at": 1797181200,
+        "data_at": 1797184766,
+        "collected_at": 1797184766
       },
       "SOLEUR": {
-        "bid": 53.51,
-        "ask": 53.52,
-        "score": -0.0024491016844583324,
+        "bid": 53.68,
+        "ask": 53.69,
+        "score": -0.001963167243152375,
         "signal": 0,
-        "candle_at": 1797174000,
-        "data_at": 1797177328,
-        "collected_at": 1797177328
+        "candle_at": 1797181200,
+        "data_at": 1797184766,
+        "collected_at": 1797184766
       }
     }
   },
