@@ -1,6 +1,6 @@
 {
   "mode": "historical_research_only",
-  "source_timestamp": "2026-12-12T19:46:03.844181+00:00",
+  "source_timestamp": "2026-12-13T08:41:28.418865+00:00",
   "capital_eur": 20,
   "milestones_eur": [
     20.01,
@@ -15,82 +15,82 @@
     {
       "pair": "ETHEUR",
       "strategy": "reversal",
-      "net_eur": 0.19216,
+      "net_eur": 0.298487,
       "closed_trades": 5,
-      "drawdown": 0.04856499890139754,
-      "mean_net_eur_per_closed_trade": 0.038432,
-      "research_candidate": false
-    },
-    {
-      "pair": "ETHEUR",
-      "strategy": "breakout",
-      "net_eur": -0.392746,
-      "closed_trades": 15,
-      "drawdown": 0.040537888830891156,
-      "mean_net_eur_per_closed_trade": -0.026183,
-      "research_candidate": false
-    },
-    {
-      "pair": "SOLEUR",
-      "strategy": "breakout",
-      "net_eur": -0.984851,
-      "closed_trades": 10,
-      "drawdown": 0.06040696417751401,
-      "mean_net_eur_per_closed_trade": -0.098485,
+      "drawdown": 0.04355499501449356,
+      "mean_net_eur_per_closed_trade": 0.059697,
       "research_candidate": false
     },
     {
       "pair": "ETHEUR",
       "strategy": "momentum",
-      "net_eur": -0.988078,
+      "net_eur": -0.24233,
       "closed_trades": 12,
-      "drawdown": 0.07610011240700776,
-      "mean_net_eur_per_closed_trade": -0.08234,
+      "drawdown": 0.08034788860002473,
+      "mean_net_eur_per_closed_trade": -0.020194,
+      "research_candidate": false
+    },
+    {
+      "pair": "ETHEUR",
+      "strategy": "breakout",
+      "net_eur": -0.444239,
+      "closed_trades": 16,
+      "drawdown": 0.04516806749199298,
+      "mean_net_eur_per_closed_trade": -0.027765,
+      "research_candidate": false
+    },
+    {
+      "pair": "SOLEUR",
+      "strategy": "momentum",
+      "net_eur": -0.844893,
+      "closed_trades": 14,
+      "drawdown": 0.10011928810367243,
+      "mean_net_eur_per_closed_trade": -0.060349,
+      "research_candidate": false
+    },
+    {
+      "pair": "SOLEUR",
+      "strategy": "breakout",
+      "net_eur": -1.031861,
+      "closed_trades": 11,
+      "drawdown": 0.06463806776710002,
+      "mean_net_eur_per_closed_trade": -0.093806,
       "research_candidate": false
     },
     {
       "pair": "XBTEUR",
       "strategy": "breakout",
-      "net_eur": -1.1652,
-      "closed_trades": 16,
-      "drawdown": 0.08424777241446935,
-      "mean_net_eur_per_closed_trade": -0.072825,
-      "research_candidate": false
-    },
-    {
-      "pair": "XBTEUR",
-      "strategy": "reversal",
-      "net_eur": -1.251764,
-      "closed_trades": 10,
-      "drawdown": 0.14008486028276967,
-      "mean_net_eur_per_closed_trade": -0.125176,
-      "research_candidate": false
-    },
-    {
-      "pair": "SOLEUR",
-      "strategy": "momentum",
-      "net_eur": -1.34176,
-      "closed_trades": 14,
-      "drawdown": 0.10011928810367199,
-      "mean_net_eur_per_closed_trade": -0.09584,
-      "research_candidate": false
-    },
-    {
-      "pair": "XBTEUR",
-      "strategy": "momentum",
-      "net_eur": -1.832139,
+      "net_eur": -1.166409,
       "closed_trades": 17,
-      "drawdown": 0.09414464405369449,
-      "mean_net_eur_per_closed_trade": -0.107773,
+      "drawdown": 0.08904331792807507,
+      "mean_net_eur_per_closed_trade": -0.068612,
+      "research_candidate": false
+    },
+    {
+      "pair": "XBTEUR",
+      "strategy": "reversal",
+      "net_eur": -1.530918,
+      "closed_trades": 9,
+      "drawdown": 0.14008486028276967,
+      "mean_net_eur_per_closed_trade": -0.170102,
+      "research_candidate": false
+    },
+    {
+      "pair": "XBTEUR",
+      "strategy": "momentum",
+      "net_eur": -1.926825,
+      "closed_trades": 19,
+      "drawdown": 0.10629250024476344,
+      "mean_net_eur_per_closed_trade": -0.101412,
       "research_candidate": false
     },
     {
       "pair": "SOLEUR",
       "strategy": "reversal",
-      "net_eur": -3.206703,
-      "closed_trades": 7,
-      "drawdown": 0.16858736392190876,
-      "mean_net_eur_per_closed_trade": -0.4581,
+      "net_eur": -2.914651,
+      "closed_trades": 6,
+      "drawdown": 0.15412827917881022,
+      "mean_net_eur_per_closed_trade": -0.485775,
       "research_candidate": false
     }
   ],
@@ -100,5 +100,5 @@
     "Mean net gain is not a win rate or proof of repeatability.",
     "Costs assumed by backtest.py; no automatic promotion."
   ],
-  "generated_at": "2026-12-12T19:46:04.971381+00:00"
+  "generated_at": "2026-12-13T08:41:29.011622+00:00"
 }
