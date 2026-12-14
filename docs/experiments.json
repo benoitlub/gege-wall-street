@@ -169,10 +169,16 @@
       "family": "reversal",
       "cutoff": 1797098400,
       "status": "pending"
+    },
+    {
+      "pair": "XBTEUR",
+      "family": "momentum",
+      "cutoff": 1797213600,
+      "status": "pending"
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-13T17:59:11.219598+00:00",
+  "updated": "2026-12-14T03:50:08.184899+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
