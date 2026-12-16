@@ -1,7 +1,50 @@
 {
   "mode": "independent_paper_only",
-  "trials": {},
-  "updated": 1797401382,
+  "trials": {
+    "XBTEUR:breakout:30:0.01:both:all": {
+      "pair": "XBTEUR",
+      "genome": [
+        "breakout",
+        30,
+        0.01,
+        "both",
+        "all"
+      ],
+      "enrolled": 1797441935,
+      "paper": {},
+      "status": "testing",
+      "events": []
+    },
+    "ETHEUR:reversal:5:0.015:both:volatile": {
+      "pair": "ETHEUR",
+      "genome": [
+        "reversal",
+        5,
+        0.015,
+        "both",
+        "volatile"
+      ],
+      "enrolled": 1797441935,
+      "paper": {},
+      "status": "testing",
+      "events": []
+    },
+    "SOLEUR:reversal:30:0.015:long:volatile": {
+      "pair": "SOLEUR",
+      "genome": [
+        "reversal",
+        30,
+        0.015,
+        "long",
+        "volatile"
+      ],
+      "enrolled": 1797441935,
+      "paper": {},
+      "status": "testing",
+      "events": []
+    }
+  },
+  "updated": 1797441935,
   "errors": {},
   "limitations": [
     "Frozen genomes; rejected trials retained and not restarted",
