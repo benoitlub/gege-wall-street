@@ -15,7 +15,8 @@ def signal(h,rule):
     s=1 if v>k else -1 if v<-k else 0
     return -s if family=="reversal" else s
 
-def advance(s,stamp,price,target):
+def advance(s,stamp,price,target,allocation=.02):
+    if not math.isfinite(allocation) or not 0 < allocation <= 1: raise ValueError("Invalid paper allocation")
     if not math.isfinite(price) or price<=0 or target not in (-1,0,1): raise ValueError("Invalid input")
     if stamp<=s.get("last",0): return s
     equity=s.get("equity",20.)
@@ -33,7 +34,7 @@ def advance(s,stamp,price,target):
     peak=max(s.get("peak",20.),equity)
     dd=max(s.get("drawdown",0),1-equity/peak)
     target=target if equity>=10 and s.get("daily_loss",0)<1 and dd<.10 else 0
-    s.update(equity=equity,peak=peak,drawdown=dd,last=stamp,position=target,entry=price,budget=equity*.02 if target else 0)
+    s.update(equity=equity,peak=peak,drawdown=dd,last=stamp,position=target,entry=price,budget=equity*allocation if target else 0)
     return s
 
 def main():
@@ -58,6 +59,12 @@ def main():
                 key = pair + ":" + ":".join(map(str, rule))
                 previous = d["strategies"].get(key, {})
                 updates[key] = advance(previous.copy(), stamp, h[-1], signal(h, rule))
+            # Additional independent virtual portfolios. The existing baseline stays comparable.
+            for rule in RULES:
+                for allocation in (.05,.10,.20):
+                    key = pair + ":" + ":".join(map(str, rule)) + ":allocation:" + str(allocation)
+                    previous = d["strategies"].get(key, {})
+                    updates[key] = advance(previous.copy(), stamp, h[-1], signal(h[:-1], rule), allocation=allocation)
             d["strategies"].update(updates)
             observations[pair] = {"data_at": stamp, "collected_at": now, "close": h[-1]}
             diagnostics[pair] = {"status": "ok", "missing_cycles": max(0, (stamp - last) // 3600 - 1) if last else 0}
@@ -65,7 +72,7 @@ def main():
             diagnostics[pair] = {"status": "error", "reason": str(exc) if isinstance(exc, ValueError) else type(exc).__name__}
     success = record(d, "updated", int(time.time()), observations, diagnostics)
     d.update(errors={pair: asset["reason"] for pair, asset in diagnostics.items() if asset["status"] == "error"},
-             initial_per_strategy=20, planned_strategies=len(PAIRS)*len(RULES),
+             initial_per_strategy=20, planned_strategies=len(PAIRS)*len(RULES)*4,
              limitations=["Independent capital; never sum as portfolio","Closed hourly candle proxy, not executable bid/ask","Hypothetical shorts with assumed costs and bounded loss, no verified borrow","No replay of missed cycles; no live orders","Ranking exploratory; no automatic promotion"])
     d["ranking"]=sorted(d["strategies"],key=lambda k:d["strategies"][k].get("equity",20)-20-40*d["strategies"][k].get("drawdown",0),reverse=True)
     save(path, d)
