@@ -25,7 +25,8 @@ def coordinate(now):
             if m.get("predictions",0)>=100 and m.get("beats_coinflip") is True:candidates.append({"source":"Quantum Gauss","model":name,"status":"calibration_research_only","brier":m["brier"]})
     task("Quantum Gauss","exact_settlement_reference_and_contract_quotes_required")
     for pair,a in data["evolution"].get("assets",{}).items():
-        if a.get("candidate") is True:candidates.append({"source":"Darwin","pair":pair,"genome":a["genome"],"status":"requires_fresh_prospective_test"})
+        if isinstance(a.get("genome"), list):
+            candidates.append({"source":"Darwin","pair":pair,"genome":a["genome"],"status":"requires_fresh_prospective_test" if a.get("candidate") is True else "exploratory_prospective_test"})
     for key,s in data["swarm"].get("strategies",{}).items():
         if s.get("closed",0)>=50 and s.get("equity",0)>20 and s.get("drawdown",1)<=.1:candidates.append({"source":"Swarm","strategy":key,"status":"requires_independent_validation"})
     return {"mode":"research_coordination_only","updated":now,"sources":sources,"tasks":tasks,"candidates":candidates,"guardian":{"automatic_promotion":False,"real_orders":False},"limitations":["Tasks are recommendations, not executed assignments","No combined portfolio or pooled experimental capital"]}

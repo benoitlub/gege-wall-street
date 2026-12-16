@@ -8,7 +8,7 @@ from historical_lab import candles
 def enroll(report,state,now):
     if report.get("mode")!="research_coordination_only" or not 0<=now-report.get("updated",0)<=7200:return
     for c in report.get("candidates",[]):
-        if c.get("source")!="Darwin" or c.get("status")!="requires_fresh_prospective_test":continue
+        if c.get("source")!="Darwin" or c.get("status") not in ("requires_fresh_prospective_test","exploratory_prospective_test"):continue
         pair=c.get("pair");g=tuple(c.get("genome",[]))
         if pair not in PAIRS or g not in SPACE:continue
         key=pair+":"+":".join(map(str,g))
