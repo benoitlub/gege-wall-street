@@ -1,95 +1,95 @@
 {
   "mode": "research_only",
-  "updated": 1797431670,
+  "updated": 1797501773,
   "assets": {
     "XBTEUR": {
       "archived_exclusions": 0,
-      "tested": 453,
+      "tested": 464,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.00958792716214596
+          "best_training_score": -0.009614706226146907
         },
         {
           "generation": 2,
-          "unique": 125,
-          "best_training_score": 0.006154372982447143
+          "unique": 129,
+          "best_training_score": -0.00406961291065322
         },
         {
           "generation": 3,
-          "unique": 183,
-          "best_training_score": 0.006154372982447143
+          "unique": 188,
+          "best_training_score": -0.0026070973564626954
         },
         {
           "generation": 4,
-          "unique": 227,
-          "best_training_score": 0.006154372982447143
+          "unique": 235,
+          "best_training_score": -4.823952008603527e-05
         },
         {
           "generation": 5,
-          "unique": 271,
-          "best_training_score": 0.006154372982447143
+          "unique": 276,
+          "best_training_score": -4.823952008603527e-05
         },
         {
           "generation": 6,
-          "unique": 302,
-          "best_training_score": 0.006154372982447143
+          "unique": 309,
+          "best_training_score": -4.823952008603527e-05
         },
         {
           "generation": 7,
-          "unique": 332,
-          "best_training_score": 0.006154372982447143
+          "unique": 342,
+          "best_training_score": -4.823952008603527e-05
         },
         {
           "generation": 8,
-          "unique": 355,
-          "best_training_score": 0.006154372982447143
+          "unique": 369,
+          "best_training_score": 6.127706557013113e-05
         },
         {
           "generation": 9,
-          "unique": 387,
-          "best_training_score": 0.006154372982447143
+          "unique": 397,
+          "best_training_score": 6.127706557013113e-05
         },
         {
           "generation": 10,
-          "unique": 413,
-          "best_training_score": 0.006154372982447143
+          "unique": 422,
+          "best_training_score": 6.127706557013113e-05
         },
         {
           "generation": 11,
-          "unique": 431,
-          "best_training_score": 0.006154372982447143
+          "unique": 443,
+          "best_training_score": 6.127706557013113e-05
         },
         {
           "generation": 12,
-          "unique": 453,
-          "best_training_score": 0.006154372982447143
+          "unique": 464,
+          "best_training_score": 6.127706557013113e-05
         }
       ],
       "genome": [
         "breakout",
-        30,
+        60,
         0.01,
         "both",
-        "all"
+        "calm"
       ],
       "training": {
-        "equity": 20.01651397195368,
-        "drawdown": 0.00025898997428086545,
+        "equity": 20.014997663476183,
+        "drawdown": 0.0003734096602653336,
         "closed": 10,
         "wins": 5
       },
       "validation": {
-        "equity": 19.994648332488936,
-        "drawdown": 0.0011949898099233858,
-        "closed": 10,
-        "wins": 4
+        "equity": 20.004562092546838,
+        "drawdown": 6.415907350521e-05,
+        "closed": 2,
+        "wins": 1
       },
       "holdout": {
-        "equity": 19.98899623529994,
-        "drawdown": 0.0005501882350029685,
-        "closed": 3,
+        "equity": 19.987557891886244,
+        "drawdown": 0.0006221054056878561,
+        "closed": 4,
         "wins": 0
       },
       "candidate": false,
@@ -102,87 +102,87 @@
     },
     "ETHEUR": {
       "archived_exclusions": 0,
-      "tested": 478,
+      "tested": 473,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.026585889822574593
+          "best_training_score": -0.05970262146282135
         },
         {
           "generation": 2,
-          "unique": 134,
-          "best_training_score": -0.026585889822574593
+          "unique": 128,
+          "best_training_score": -0.03253292953933418
         },
         {
           "generation": 3,
-          "unique": 188,
-          "best_training_score": -0.026585889822574593
+          "unique": 180,
+          "best_training_score": -0.03253292953933418
         },
         {
           "generation": 4,
-          "unique": 242,
-          "best_training_score": -0.012433979237944648
+          "unique": 229,
+          "best_training_score": -0.03253292953933418
         },
         {
           "generation": 5,
-          "unique": 286,
-          "best_training_score": -0.008631185685641363
+          "unique": 272,
+          "best_training_score": -0.03253292953933418
         },
         {
           "generation": 6,
-          "unique": 323,
+          "unique": 312,
           "best_training_score": -0.008631185685641363
         },
         {
           "generation": 7,
-          "unique": 355,
+          "unique": 342,
           "best_training_score": -0.008631185685641363
         },
         {
           "generation": 8,
-          "unique": 385,
+          "unique": 377,
           "best_training_score": -0.008631185685641363
         },
         {
           "generation": 9,
-          "unique": 416,
+          "unique": 405,
           "best_training_score": -0.008631185685641363
         },
         {
           "generation": 10,
-          "unique": 440,
+          "unique": 431,
           "best_training_score": -0.008631185685641363
         },
         {
           "generation": 11,
-          "unique": 457,
+          "unique": 454,
           "best_training_score": -0.008631185685641363
         },
         {
           "generation": 12,
-          "unique": 478,
+          "unique": 473,
           "best_training_score": -0.008631185685641363
         }
       ],
       "genome": [
         "reversal",
-        5,
-        0.015,
-        "both",
+        20,
+        0.0025,
+        "short",
         "volatile"
       ],
       "training": {
-        "equity": 19.989083172066366,
-        "drawdown": 0.0006716938451905019,
-        "closed": 10,
-        "wins": 4
+        "equity": 20.00179161348134,
+        "drawdown": 0.00026056997917456304,
+        "closed": 11,
+        "wins": 7
       },
       "validation": {
-        "equity": 19.999075326112628,
-        "drawdown": 0.0005883060178918376,
-        "closed": 10,
-        "wins": 4
+        "equity": 19.954481481432346,
+        "drawdown": 0.0022759259283826605,
+        "closed": 12,
+        "wins": 1
       },
       "holdout": {
         "equity": 20.0,
@@ -200,87 +200,87 @@
     },
     "SOLEUR": {
       "archived_exclusions": 0,
-      "tested": 461,
+      "tested": 476,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.0443235504593984
+          "best_training_score": -0.07288487233232299
         },
         {
           "generation": 2,
-          "unique": 123,
-          "best_training_score": -0.0373649489182144
+          "unique": 129,
+          "best_training_score": -0.06390135934065011
         },
         {
           "generation": 3,
-          "unique": 181,
-          "best_training_score": -0.0193220140150423
+          "unique": 184,
+          "best_training_score": -0.05909908613291215
         },
         {
           "generation": 4,
-          "unique": 224,
-          "best_training_score": -0.0193220140150423
+          "unique": 229,
+          "best_training_score": -0.05909908613291215
         },
         {
           "generation": 5,
-          "unique": 268,
-          "best_training_score": -0.0193220140150423
+          "unique": 274,
+          "best_training_score": -0.05296430725481027
         },
         {
           "generation": 6,
-          "unique": 304,
-          "best_training_score": -0.0193220140150423
+          "unique": 310,
+          "best_training_score": -0.03981144977079509
         },
         {
           "generation": 7,
-          "unique": 335,
-          "best_training_score": -0.0193220140150423
+          "unique": 344,
+          "best_training_score": -0.03981144977079509
         },
         {
           "generation": 8,
-          "unique": 362,
-          "best_training_score": -0.0193220140150423
+          "unique": 367,
+          "best_training_score": -0.03981144977079509
         },
         {
           "generation": 9,
-          "unique": 396,
-          "best_training_score": -0.0193220140150423
+          "unique": 399,
+          "best_training_score": -0.03981144977079509
         },
         {
           "generation": 10,
-          "unique": 421,
-          "best_training_score": -0.0193220140150423
+          "unique": 431,
+          "best_training_score": -0.03981144977079509
         },
         {
           "generation": 11,
-          "unique": 442,
-          "best_training_score": -0.0193220140150423
+          "unique": 452,
+          "best_training_score": -0.03981144977079509
         },
         {
           "generation": 12,
-          "unique": 461,
-          "best_training_score": -0.0193220140150423
+          "unique": 476,
+          "best_training_score": -0.03981144977079509
         }
       ],
       "genome": [
         "reversal",
-        30,
+        20,
         0.015,
-        "long",
+        "short",
         "volatile"
       ],
       "training": {
-        "equity": 20.000483463012156,
-        "drawdown": 0.0007082051605719064,
-        "closed": 12,
-        "wins": 5
+        "equity": 19.987729836204686,
+        "drawdown": 0.0006885321493870222,
+        "closed": 11,
+        "wins": 4
       },
       "validation": {
-        "equity": 19.93962257538454,
-        "drawdown": 0.0031501725490066246,
-        "closed": 24,
-        "wins": 9
+        "equity": 19.952385413738973,
+        "drawdown": 0.002497285420549944,
+        "closed": 13,
+        "wins": 2
       },
       "holdout": {
         "equity": 20.0,
