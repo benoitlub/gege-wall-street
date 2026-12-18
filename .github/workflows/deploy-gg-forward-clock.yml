@@ -1,0 +1,44 @@
+name: Deploy private GG Forward clock
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: private-gg-forward-clock-deploy
+jobs:
+  deploy:
+    if: github.repository == 'benoitlub/gege-wall-street' && github.ref == 'refs/heads/main'
+    timeout-minutes: 8
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Validate exact private paper-only worker
+        run: |
+          sha256sum -c <<'HASHES'
+          54185f9c700a02f1a06147e9f2c6d6ae75ce351a839b61b0863b56f63892ea03  infra/forward-clock/worker.mjs
+          d7eaca1db4e708fd94c1f091e04287f29cfd11a5c3be5733ba9afc40348da7aa  infra/forward-clock/wrangler.toml
+          HASHES
+          node --test checks/forward-clock.test.mjs
+      - name: Install pinned Cloudflare CLI
+        run: npm install --prefix "$RUNNER_TEMP/gg-wrangler" --no-audit --no-fund --save-exact wrangler@4.176.0
+      - name: Deploy without public URL or previews
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.GG_CLOCK_ONE_SHOT_CLOUDFLARE }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ vars.GG_CLOCK_CLOUDFLARE_ACCOUNT_ID }}
+          GG_FORWARD_DISPATCH_TOKEN: ${{ secrets.GG_CLOCK_ONE_SHOT_DISPATCH }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          set -eu
+          : "${CLOUDFLARE_API_TOKEN:?Temporary Cloudflare deployment credential missing}"
+          : "${CLOUDFLARE_ACCOUNT_ID:?Intended Cloudflare account is not configured}"
+          : "${GG_FORWARD_DISPATCH_TOKEN:?Repository-scoped GitHub dispatcher credential missing}"
+          umask 077
+          bundle="$(mktemp "$RUNNER_TEMP/gg-clock-secret.XXXXXX.json")"
+          trap 'rm -f -- "$bundle"' EXIT
+          node -e 'require("node:fs").writeFileSync(process.argv[1],JSON.stringify({ GG_FORWARD_DISPATCH_TOKEN:process.env.GG_FORWARD_DISPATCH_TOKEN }))' "$bundle"
+          unset GG_FORWARD_DISPATCH_TOKEN
+          "$RUNNER_TEMP/gg-wrangler/node_modules/.bin/wrangler" deploy --config infra/forward-clock/wrangler.toml --secrets-file "$bundle"
