@@ -16,9 +16,9 @@
         "equity": 20.0,
         "peak": 20.0,
         "drawdown": 0,
-        "last": 1797570000,
+        "last": 1797598800,
         "position": 0,
-        "entry": 41546.7,
+        "entry": 41364.6,
         "budget": 0
       },
       "status": "testing",
@@ -39,9 +39,9 @@
         "equity": 20.0,
         "peak": 20.0,
         "drawdown": 0,
-        "last": 1797570000,
+        "last": 1797598800,
         "position": 0,
-        "entry": 1328.28,
+        "entry": 1336.08,
         "budget": 0
       },
       "status": "testing",
@@ -62,9 +62,9 @@
         "equity": 20.0,
         "peak": 20.0,
         "drawdown": 0,
-        "last": 1797570000,
+        "last": 1797598800,
         "position": 0,
-        "entry": 51.66,
+        "entry": 51.5,
         "budget": 0
       },
       "status": "testing",
@@ -85,9 +85,9 @@
         "equity": 20.0,
         "peak": 20.0,
         "drawdown": 0,
-        "last": 1797570000,
+        "last": 1797598800,
         "position": 0,
-        "entry": 41546.7,
+        "entry": 41364.6,
         "budget": 0
       },
       "status": "testing",
@@ -108,9 +108,9 @@
         "equity": 20.0,
         "peak": 20.0,
         "drawdown": 0,
-        "last": 1797570000,
+        "last": 1797598800,
         "position": 0,
-        "entry": 1328.28,
+        "entry": 1336.08,
         "budget": 0
       },
       "status": "testing",
@@ -131,16 +131,58 @@
         "equity": 20.0,
         "peak": 20.0,
         "drawdown": 0,
-        "last": 1797570000,
+        "last": 1797598800,
         "position": 0,
-        "entry": 51.66,
+        "entry": 51.5,
         "budget": 0
       },
       "status": "testing",
       "events": []
+    },
+    "XBTEUR:breakout:15:0.01:short:calm": {
+      "pair": "XBTEUR",
+      "genome": [
+        "breakout",
+        15,
+        0.01,
+        "short",
+        "calm"
+      ],
+      "enrolled": 1797598996,
+      "paper": {},
+      "status": "testing",
+      "events": []
+    },
+    "ETHEUR:reversal:5:0.01:long:volatile": {
+      "pair": "ETHEUR",
+      "genome": [
+        "reversal",
+        5,
+        0.01,
+        "long",
+        "volatile"
+      ],
+      "enrolled": 1797598996,
+      "paper": {},
+      "status": "testing",
+      "events": []
+    },
+    "SOLEUR:reversal:5:0.015:short:volatile": {
+      "pair": "SOLEUR",
+      "genome": [
+        "reversal",
+        5,
+        0.015,
+        "short",
+        "volatile"
+      ],
+      "enrolled": 1797598996,
+      "paper": {},
+      "status": "testing",
+      "events": []
     }
   },
-  "updated": 1797573507,
+  "updated": 1797598996,
   "errors": {},
   "limitations": [
     "Frozen genomes; rejected trials retained and not restarted",

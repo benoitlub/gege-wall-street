@@ -1,8 +1,8 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1797573507,
+  "updated": 1797598996,
   "sources": {
-    "forward": "fresh",
+    "forward": "stale",
     "swarm": "fresh",
     "evolution": "fresh",
     "copy_radar": "stale",
@@ -11,6 +11,10 @@
     "quantum_gauss": "fresh"
   },
   "tasks": [
+    {
+      "owner": "forward",
+      "reason": "stale_report"
+    },
     {
       "owner": "copy_radar",
       "reason": "stale_report"
@@ -38,9 +42,9 @@
       "pair": "XBTEUR",
       "genome": [
         "breakout",
-        60,
+        15,
         0.01,
-        "both",
+        "short",
         "calm"
       ],
       "status": "exploratory_prospective_test"
@@ -50,9 +54,9 @@
       "pair": "ETHEUR",
       "genome": [
         "reversal",
-        20,
-        0.0025,
-        "short",
+        5,
+        0.01,
+        "long",
         "volatile"
       ],
       "status": "exploratory_prospective_test"
@@ -62,7 +66,7 @@
       "pair": "SOLEUR",
       "genome": [
         "reversal",
-        20,
+        5,
         0.015,
         "short",
         "volatile"
