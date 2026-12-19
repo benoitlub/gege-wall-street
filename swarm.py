@@ -2,6 +2,7 @@
 import json, math, time
 from pathlib import Path
 from historical_lab import candles
+from feuchroll import observe as observe_feuchroll
 
 from collection import PAIRS, closed_candles, record, save
 RULES=[(family,n,k) for family in ("trend","reversal","breakout") for n in (10,20,40) for k in (.005,.01)]
@@ -43,6 +44,7 @@ def main():
     if d["mode"]!="independent_paper_only": raise ValueError("Invalid mode")
     observations = {}
     diagnostics = {}
+    feuch_inputs = {}
     for pair in PAIRS:
         try:
             rows=candles(pair)
@@ -67,9 +69,22 @@ def main():
                     updates[key] = advance(previous.copy(), stamp, h[-1], signal(h[:-1], rule), allocation=allocation)
             d["strategies"].update(updates)
             observations[pair] = {"data_at": stamp, "collected_at": now, "close": h[-1]}
+            feuch_inputs[pair] = (stamp, h)
             diagnostics[pair] = {"status": "ok", "missing_cycles": max(0, (stamp - last) // 3600 - 1) if last else 0}
         except Exception as exc:
             diagnostics[pair] = {"status": "error", "reason": str(exc) if isinstance(exc, ValueError) else type(exc).__name__}
+    # Optional paper experiment: never changes the existing strategies or their health.
+    lab = d.setdefault("feuchroll", {"version": 1, "name": "Contre-Pied",
+       "mode": "paper_only", "initial_eur_per_portfolio": 20, "allocation": .10,
+       "fee_per_side": .003, "pairs": {}, "errors": {},
+       "limitations": ["Closed hourly price proxy; decisions fill no earlier than the next observed candle",
+                       "Independent portfolios; no live orders or promotion"]})
+    for pair, (stamp, prices) in feuch_inputs.items():
+        try:
+            lab["pairs"][pair] = observe_feuchroll(lab["pairs"].get(pair, {}), stamp, prices)
+            lab["errors"].pop(pair, None)
+        except (ValueError, KeyError, TypeError, AttributeError) as exc:
+            lab["errors"][pair] = type(exc).__name__
     success = record(d, "updated", int(time.time()), observations, diagnostics)
     d.update(errors={pair: asset["reason"] for pair, asset in diagnostics.items() if asset["status"] == "error"},
              initial_per_strategy=20, planned_strategies=len(PAIRS)*len(RULES)*4,
