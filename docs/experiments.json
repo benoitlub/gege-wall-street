@@ -187,10 +187,16 @@
       "family": "momentum",
       "cutoff": 1797426000,
       "status": "pending"
+    },
+    {
+      "pair": "ETHEUR",
+      "family": "breakout",
+      "cutoff": 1797652800,
+      "status": "pending"
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-18T20:35:10.817712+00:00",
+  "updated": "2026-12-19T05:23:12.107403+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
