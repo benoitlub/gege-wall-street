@@ -1,6 +1,6 @@
 {
   "mode": "historical_research_only",
-  "source_timestamp": "2026-12-19T19:52:00.343478+00:00",
+  "source_timestamp": "2026-12-19T23:08:31.238786+00:00",
   "capital_eur": 20,
   "milestones_eur": [
     20.01,
@@ -14,20 +14,20 @@
   "rows": [
     {
       "pair": "ETHEUR",
+      "strategy": "momentum",
+      "net_eur": 0.11642,
+      "closed_trades": 11,
+      "drawdown": 0.1056592805215738,
+      "mean_net_eur_per_closed_trade": 0.010584,
+      "research_candidate": false
+    },
+    {
+      "pair": "ETHEUR",
       "strategy": "reversal",
       "net_eur": 0.046082,
       "closed_trades": 4,
       "drawdown": 0.015254320639221164,
       "mean_net_eur_per_closed_trade": 0.01152,
-      "research_candidate": false
-    },
-    {
-      "pair": "ETHEUR",
-      "strategy": "momentum",
-      "net_eur": -0.047042,
-      "closed_trades": 13,
-      "drawdown": 0.1056592805215737,
-      "mean_net_eur_per_closed_trade": -0.003619,
       "research_candidate": false
     },
     {
@@ -100,5 +100,5 @@
     "Mean net gain is not a win rate or proof of repeatability.",
     "Costs assumed by backtest.py; no automatic promotion."
   ],
-  "generated_at": "2026-12-19T19:52:01.065120+00:00"
+  "generated_at": "2026-12-19T23:08:31.799074+00:00"
 }
