@@ -1,8 +1,8 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1797755245,
+  "updated": 1797778509,
   "sources": {
-    "forward": "stale",
+    "forward": "fresh",
     "swarm": "fresh",
     "evolution": "fresh",
     "copy_radar": "stale",
@@ -11,10 +11,6 @@
     "quantum_gauss": "fresh"
   },
   "tasks": [
-    {
-      "owner": "forward",
-      "reason": "stale_report"
-    },
     {
       "owner": "copy_radar",
       "reason": "stale_report"
@@ -38,19 +34,13 @@
   ],
   "candidates": [
     {
-      "source": "Quantum Gauss",
-      "model": "120",
-      "status": "calibration_research_only",
-      "brier": 0.2491532797211316
-    },
-    {
       "source": "Darwin",
       "pair": "XBTEUR",
       "genome": [
-        "trend",
-        10,
-        0.015,
-        "short",
+        "breakout",
+        20,
+        0.01,
+        "both",
         "calm"
       ],
       "status": "exploratory_prospective_test"
