@@ -263,10 +263,16 @@
       "family": "breakout",
       "cutoff": 1797652800,
       "status": "pending"
+    },
+    {
+      "pair": "XBTEUR",
+      "family": "momentum",
+      "cutoff": 1797843600,
+      "status": "pending"
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-21T05:49:57.483364+00:00",
+  "updated": "2026-12-21T10:51:15.040688+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
