@@ -209,7 +209,42 @@
       "pair": "XBTEUR",
       "family": "momentum",
       "cutoff": 1797213600,
-      "status": "pending"
+      "status": "completed",
+      "results": {
+        "original": {
+          "initial": 20.0,
+          "final": 18.145971406958036,
+          "net_return": -0.09270142965209816,
+          "max_drawdown": 0.09270142965209816,
+          "executions": 24
+        },
+        "filtered": {
+          "initial": 20.0,
+          "final": 18.145971406958036,
+          "net_return": -0.09270142965209816,
+          "max_drawdown": 0.09270142965209816,
+          "executions": 24
+        },
+        "cash": {
+          "initial": 20.0,
+          "final": 20.0,
+          "net_return": 0.0,
+          "max_drawdown": 0.0,
+          "executions": 0
+        },
+        "buy_hold": {
+          "initial": 20.0,
+          "final": 19.345698176049986,
+          "net_return": -0.03271509119750071,
+          "max_drawdown": 0.09376842176686273,
+          "executions": 2
+        }
+      },
+      "decision": "reject_or_insufficient_trades",
+      "validated": false,
+      "threshold_hourly_volatility": 0.015,
+      "first": 1797217200,
+      "last": 1797818400
     },
     {
       "pair": "SOLEUR",
@@ -231,7 +266,7 @@
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-20T23:39:33.865148+00:00",
+  "updated": "2026-12-21T05:49:57.483364+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
