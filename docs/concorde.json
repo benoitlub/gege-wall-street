@@ -1,6 +1,6 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1797923194,
+  "updated": 1797952085,
   "sources": {
     "forward": "stale",
     "swarm": "fresh",
@@ -42,9 +42,9 @@
       "pair": "XBTEUR",
       "genome": [
         "breakout",
-        10,
+        30,
         0.01,
-        "short",
+        "both",
         "calm"
       ],
       "status": "exploratory_prospective_test"
@@ -53,11 +53,11 @@
       "source": "Darwin",
       "pair": "ETHEUR",
       "genome": [
-        "reversal",
+        "breakout",
         5,
         0.015,
-        "short",
-        "volatile"
+        "both",
+        "calm"
       ],
       "status": "exploratory_prospective_test"
     },
@@ -65,11 +65,11 @@
       "source": "Darwin",
       "pair": "SOLEUR",
       "genome": [
-        "trend",
-        40,
-        0.0075,
-        "long",
-        "volatile"
+        "breakout",
+        15,
+        0.015,
+        "both",
+        "all"
       ],
       "status": "exploratory_prospective_test"
     }
