@@ -1,6 +1,6 @@
 {
   "mode": "historical_research_only",
-  "source_timestamp": "2026-12-22T11:43:08.347252+00:00",
+  "source_timestamp": "2026-12-22T19:24:36.632898+00:00",
   "capital_eur": 20,
   "milestones_eur": [
     20.01,
@@ -40,21 +40,21 @@
       "research_candidate": false
     },
     {
+      "pair": "ETHEUR",
+      "strategy": "momentum",
+      "net_eur": -1.292018,
+      "closed_trades": 11,
+      "drawdown": 0.0945519742451566,
+      "mean_net_eur_per_closed_trade": -0.117456,
+      "research_candidate": false
+    },
+    {
       "pair": "SOLEUR",
       "strategy": "breakout",
       "net_eur": -1.408587,
       "closed_trades": 13,
       "drawdown": 0.07692241963370416,
       "mean_net_eur_per_closed_trade": -0.108353,
-      "research_candidate": false
-    },
-    {
-      "pair": "ETHEUR",
-      "strategy": "momentum",
-      "net_eur": -1.446964,
-      "closed_trades": 12,
-      "drawdown": 0.09455197424515582,
-      "mean_net_eur_per_closed_trade": -0.12058,
       "research_candidate": false
     },
     {
@@ -78,19 +78,19 @@
     {
       "pair": "SOLEUR",
       "strategy": "momentum",
-      "net_eur": -2.275048,
-      "closed_trades": 18,
-      "drawdown": 0.11556242997293797,
-      "mean_net_eur_per_closed_trade": -0.126392,
+      "net_eur": -2.668688,
+      "closed_trades": 19,
+      "drawdown": 0.13343440396420192,
+      "mean_net_eur_per_closed_trade": -0.140457,
       "research_candidate": false
     },
     {
       "pair": "XBTEUR",
       "strategy": "momentum",
-      "net_eur": -2.331076,
-      "closed_trades": 13,
-      "drawdown": 0.11812428588366508,
-      "mean_net_eur_per_closed_trade": -0.179314,
+      "net_eur": -2.732157,
+      "closed_trades": 15,
+      "drawdown": 0.14144260787416785,
+      "mean_net_eur_per_closed_trade": -0.182144,
       "research_candidate": false
     }
   ],
@@ -100,5 +100,5 @@
     "Mean net gain is not a win rate or proof of repeatability.",
     "Costs assumed by backtest.py; no automatic promotion."
   ],
-  "generated_at": "2026-12-22T11:43:09.081414+00:00"
+  "generated_at": "2026-12-22T19:24:38.036855+00:00"
 }
