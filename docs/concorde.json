@@ -1,6 +1,6 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1798007961,
+  "updated": 1798036043,
   "sources": {
     "forward": "fresh",
     "swarm": "fresh",
@@ -37,7 +37,7 @@
       "source": "Quantum Gauss",
       "model": "120",
       "status": "calibration_research_only",
-      "brier": 0.24632483384603493
+      "brier": 0.248893114694449
     },
     {
       "source": "Darwin",
@@ -55,11 +55,11 @@
       "source": "Darwin",
       "pair": "ETHEUR",
       "genome": [
-        "breakout",
+        "reversal",
         5,
         0.015,
-        "both",
-        "calm"
+        "short",
+        "volatile"
       ],
       "status": "exploratory_prospective_test"
     },
@@ -67,11 +67,11 @@
       "source": "Darwin",
       "pair": "SOLEUR",
       "genome": [
-        "breakout",
-        15,
-        0.015,
-        "both",
-        "all"
+        "trend",
+        40,
+        0.0075,
+        "long",
+        "volatile"
       ],
       "status": "exploratory_prospective_test"
     }
