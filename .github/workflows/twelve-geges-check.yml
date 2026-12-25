@@ -1,0 +1,38 @@
+name: Twelve Geges evidence check
+on:
+  push:
+    branches:
+      - feat/twelve-geges-research
+  pull_request:
+    paths:
+      - twelve_geges.py
+      - test_twelve_geges.py
+      - .github/workflows/twelve-geges-check.yml
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m unittest test_twelve_geges
+          python twelve_geges.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          r=json.loads(Path('docs/twelve_geges.json').read_text())
+          assert len(r['agents'])==12
+          assert r['decision']=='abstain'
+          assert not any(r[k] for k in ('real_orders','paper_orders','automatic_promotion'))
+          print(json.dumps({k:v['status'] for k,v in r['agents'].items()},ensure_ascii=False))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: twelve-geges-evidence
+          path: |
+            docs/twelve_geges.json
+            docs/twelve_geges_memory.json
