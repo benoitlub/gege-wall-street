@@ -1,0 +1,149 @@
+{
+  "mode": "research_memory_only",
+  "agents": {
+    "Radar": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "observed",
+          "data_at": 1798179949,
+          "source": "forward"
+        }
+      ],
+      "availability_samples": 1,
+      "predictive_skill": "not_evaluated"
+    },
+    "Sonar": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "stale",
+          "data_at": null,
+          "source": "copy_radar"
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    },
+    "Early Bird": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "stale",
+          "data_at": null,
+          "source": "early_bird"
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    },
+    "Sherlock": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "stale",
+          "data_at": null,
+          "source": "net_gain"
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    },
+    "Darwin": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "observed",
+          "data_at": 1798108723,
+          "source": "evolution"
+        }
+      ],
+      "availability_samples": 1,
+      "predictive_skill": "not_evaluated"
+    },
+    "Gauss": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "observed",
+          "data_at": 1798180657,
+          "source": "quantum_gauss"
+        }
+      ],
+      "availability_samples": 1,
+      "predictive_skill": "not_evaluated"
+    },
+    "Cortex": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "stale",
+          "data_at": null,
+          "source": "cortex_local"
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    },
+    "Copy Hunter": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "blocked",
+          "data_at": 1798180657,
+          "source": "copy_hunter"
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    },
+    "Sceptique": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "observed",
+          "data_at": 1798180657,
+          "source": "prospective_genes"
+        }
+      ],
+      "availability_samples": 1,
+      "predictive_skill": "not_evaluated"
+    },
+    "Comptable": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "observed",
+          "data_at": 1798179950,
+          "source": "swarm"
+        }
+      ],
+      "availability_samples": 1,
+      "predictive_skill": "not_evaluated"
+    },
+    "Cerbère": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "veto",
+          "data_at": null,
+          "source": null
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    },
+    "Concorde": {
+      "observations": [
+        {
+          "at": 1798180657,
+          "status": "abstain",
+          "data_at": null,
+          "source": null
+        }
+      ],
+      "availability_samples": 0,
+      "predictive_skill": "not_evaluated"
+    }
+  }
+}

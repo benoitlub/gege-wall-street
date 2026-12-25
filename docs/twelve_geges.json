@@ -1,0 +1,121 @@
+{
+  "updated": 1798180657,
+  "mode": "research_only",
+  "agents": {
+    "Radar": {
+      "source": "forward",
+      "status": "observed",
+      "authority": "research_only",
+      "data_at": 1798179949,
+      "source_status": null,
+      "errors": {},
+      "evidence": {
+        "mode": "paper_only"
+      }
+    },
+    "Sonar": {
+      "source": "copy_radar",
+      "status": "stale",
+      "authority": "research_only"
+    },
+    "Early Bird": {
+      "source": "early_bird",
+      "status": "stale",
+      "authority": "research_only"
+    },
+    "Sherlock": {
+      "source": "net_gain",
+      "status": "stale",
+      "authority": "research_only"
+    },
+    "Darwin": {
+      "source": "evolution",
+      "status": "observed",
+      "authority": "research_only",
+      "data_at": 1798108723,
+      "source_status": null,
+      "errors": {},
+      "evidence": {
+        "mode": "research_only"
+      }
+    },
+    "Gauss": {
+      "source": "quantum_gauss",
+      "status": "observed",
+      "authority": "research_only",
+      "data_at": 1798180657,
+      "source_status": "completed",
+      "errors": {},
+      "evidence": {
+        "mode": "probability_research_only"
+      }
+    },
+    "Cortex": {
+      "source": "cortex_local",
+      "status": "stale",
+      "authority": "research_only"
+    },
+    "Copy Hunter": {
+      "source": "copy_hunter",
+      "status": "blocked",
+      "authority": "research_only",
+      "data_at": 1798180657,
+      "source_status": "blocked_missing_verified_feed",
+      "errors": {},
+      "evidence": {
+        "signals": 0,
+        "quotes": 0,
+        "mode": "paper_replay_only"
+      }
+    },
+    "Sceptique": {
+      "source": "prospective_genes",
+      "status": "observed",
+      "authority": "research_only",
+      "data_at": 1798180657,
+      "source_status": null,
+      "errors": {},
+      "evidence": {
+        "mode": "independent_paper_only"
+      }
+    },
+    "Comptable": {
+      "source": "swarm",
+      "status": "observed",
+      "authority": "research_only",
+      "data_at": 1798179950,
+      "source_status": null,
+      "errors": {},
+      "evidence": {
+        "mode": "independent_paper_only",
+        "planned_strategies": 216
+      }
+    },
+    "Cerbère": {
+      "status": "veto",
+      "reason": "Research adapters cannot authorize orders",
+      "blockers": [
+        "Sonar",
+        "Early Bird",
+        "Sherlock",
+        "Cortex",
+        "Copy Hunter"
+      ]
+    },
+    "Concorde": {
+      "status": "abstain",
+      "reason": "No independently validated executable consensus",
+      "blockers": [
+        "Sonar",
+        "Early Bird",
+        "Sherlock",
+        "Cortex",
+        "Copy Hunter"
+      ]
+    }
+  },
+  "decision": "abstain",
+  "real_orders": false,
+  "paper_orders": false,
+  "automatic_promotion": false
+}
