@@ -45,11 +45,11 @@ def advance(state, forward):
             cost = (ask-bid)/ask+2*FEE
             # Fixed experimental heuristic, not a calibrated forecast.
             strength = min(1., max(0., (abs(score)-cost)/.03))
-            budget = state["capital"] * strength
+            budget = state["capital"] * strength / (1+FEE)
             verdict = review.get("verdict")
             if verdict == "PASS":
                 long, short = budget*.75, budget*.25
-            elif verdict in ("VETO","REJECT","BLOCK"):
+            elif verdict == "SKIP" and review.get("reason") == "trend_score_below_existing_desk_minimum":
                 long, short = 0., budget
             else:
                 long, short = 0., 0.
