@@ -24,6 +24,19 @@ def coordinate(now):
         for name,m in quantum.get("models",{}).items():
             if m.get("predictions",0)>=100 and m.get("beats_coinflip") is True:candidates.append({"source":"Quantum Gauss","model":name,"status":"calibration_research_only","brier":m["brier"]})
     task("Quantum Gauss","exact_settlement_reference_and_contract_quotes_required")
+    from learning_report import build
+    learning=build(Path("docs"),now)
+    gauss=learning["roles"]["Gauss"]
+    ensemble=gauss.get("models",{}).get("ensemble",{})
+    if ensemble.get("status")=="under_review":
+        candidates.append({"source":"Gauss prospective ensemble","status":"future_evidence_review_only",
+                           "resolved":ensemble["resolved"],"brier":ensemble["brier"]})
+    else:
+        task("Gauss","continue_frozen_forecasts_no_promotion")
+    for role in ("Darwin","Comptable"):
+        for review in learning["roles"][role].get("review_candidates",[]):
+            candidates.append({"source":role,"strategy":review["strategy"],"status":"independent_paper_review_only",
+                               "net_eur":review["net_eur"],"closed":review["closed"]})
     for pair,a in data["evolution"].get("assets",{}).items():
         if isinstance(a.get("genome"), list):
             candidates.append({"source":"Darwin","pair":pair,"genome":a["genome"],"status":"requires_fresh_prospective_test" if a.get("candidate") is True else "exploratory_prospective_test"})

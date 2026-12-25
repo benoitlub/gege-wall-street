@@ -1,5 +1,5 @@
 """Probability research only: no orders, no prediction-market account."""
-import math,json,time,os,urllib.request
+import math,json,time,os,urllib.request,sys
 from pathlib import Path
 
 def probability(spot,strike,u,d,p,n):
@@ -39,11 +39,19 @@ def collect():
     if not rows or time.time()-int(rows[-1][0])>300:raise ValueError("Stale candles")
     return rows
 
-def main():
+def main(prospective=False):
     report={"mode":"probability_research_only","updated":int(time.time()),"status":"error","limitations":["Kraken BTC/USD proxy, not actual market settlement reference","No contract quotes or fees; no profitability estimate","Rolling sample overlaps earlier runs","Independent identical steps are a simplifying assumption"]}
     try:
         rows=collect();prices=[float(r[4]) for r in rows]
         report.update(status="completed",candles=len(rows),first=int(rows[0][0]),last=int(rows[-1][0]),models={str(w):evaluate(prices,w) for w in (60,120,240)})
-    except Exception as e:report["error"]=type(e).__name__
+        if prospective:
+            from prospective_learning import update_ledger
+            report["prospective"]=update_ledger(rows,int(time.time()))
+            report["prospective_status"]="completed"
+    except Exception as e:
+        report["error"]=type(e).__name__
+        if prospective: report["prospective_status"]="error"
+        if report["status"]!="completed": report["status"]="error"
     p=Path("docs/quantum_gauss.json");tmp=p.with_suffix(".tmp");tmp.write_text(json.dumps(report,indent=2));os.replace(tmp,p)
-if __name__=="__main__":main()
+    return report["status"]=="completed" and (not prospective or report.get("prospective_status")=="completed")
+if __name__=="__main__":raise SystemExit(0 if main("--prospective" in sys.argv) else 1)

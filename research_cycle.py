@@ -3,10 +3,10 @@ import json,subprocess,sys,time,os
 from pathlib import Path
 def main():
     stages=[]
-    for name in ("swarm","copy_hunter","quantum_gauss","concorde","prospective_genes"):
+    for name in ("swarm","copy_hunter","quantum_gauss","prospective_genes","concorde"):
         start=int(time.time())
         try:
-            r=subprocess.run([sys.executable,name+".py"],timeout=120,capture_output=True,text=True)
+            r=subprocess.run([sys.executable,name+".py"]+(["--prospective"] if name=="quantum_gauss" else []),timeout=120,capture_output=True,text=True)
             stages.append({"stage":name,"started":start,"ended":int(time.time()),"status":"exit_ok" if r.returncode==0 else "failed","returncode":r.returncode})
         except (OSError,subprocess.TimeoutExpired) as e:
             stages.append({"stage":name,"started":start,"ended":int(time.time()),"status":"failed","error":type(e).__name__})
