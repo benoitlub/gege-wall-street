@@ -1,0 +1,26 @@
+name: EMA ATR research exam
+on:
+  push:
+    branches:
+      - feat/ema-atr-exam
+  pull_request:
+    paths:
+      - ema_atr_exam.py
+      - test_ema_atr_exam.py
+      - .github/workflows/ema-atr-check.yml
+permissions:
+  contents: read
+jobs:
+  exam:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest test_ema_atr_exam
+      - run: python ema_atr_exam.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ema-atr-exam
+          path: docs/ema_atr_exam.json
