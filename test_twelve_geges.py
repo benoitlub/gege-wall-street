@@ -1,6 +1,6 @@
 import json,tempfile,unittest
 from pathlib import Path
-from twelve_geges import report,ROLES
+from twelve_geges import report,ROLES,remember
 class TwelveTest(unittest.TestCase):
     def test_missing(self):
         with tempfile.TemporaryDirectory() as d:
@@ -22,3 +22,15 @@ class TwelveTest(unittest.TestCase):
             self.assertEqual(r["agents"]["Sonar"]["status"],"blocked")
             self.assertEqual(r["agents"]["Early Bird"]["status"],"observed")
             self.assertEqual(r["agents"]["Cerbère"]["status"],"veto")
+    def test_memory_bounded_and_idempotent(self):
+        with tempfile.TemporaryDirectory() as d:
+            m={}
+            for t in range(200):
+                r=report(t,Path(d))
+                m=remember(r,m)
+                m=remember(r,m)
+            self.assertEqual(len(m["agents"]),12)
+            for a in m["agents"].values():
+                self.assertEqual(len(a["observations"]),168)
+                self.assertEqual(a["observations"][-1]["at"],199)
+                self.assertEqual(a["predictive_skill"],"not_evaluated")
