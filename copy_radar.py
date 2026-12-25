@@ -4,11 +4,20 @@ from pathlib import Path
 from decimal import Decimal
 RPC="https://api.mainnet-beta.solana.com"
 USDC="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"
+RPC_FALLBACK="https://solana-rpc.publicnode.com"
 def rpc(method,params):
-    req=urllib.request.Request(RPC,data=json.dumps({"jsonrpc":"2.0","id":1,"method":method,"params":params}).encode(),headers={"Content-Type":"application/json","User-Agent":"GegeResearch/1"})
-    with urllib.request.urlopen(req,timeout=12) as response:d=json.load(response)
-    if "error" in d:raise RuntimeError("RPC error")
-    return d["result"]
+    failures=[]
+    for endpoint in (RPC,RPC_FALLBACK):
+        try:
+            req=urllib.request.Request(endpoint,data=json.dumps({"jsonrpc":"2.0","id":1,"method":method,"params":params}).encode(),headers={"Content-Type":"application/json","User-Agent":"GegeResearch/1"})
+            with urllib.request.urlopen(req,timeout=8) as response:d=json.load(response)
+            if "error" in d:
+                raise RuntimeError("RPC code "+str(d["error"].get("code","unknown")))
+            if "result" not in d:raise RuntimeError("Missing RPC result")
+            return d["result"]
+        except (OSError,ValueError,RuntimeError,TypeError) as e:
+            failures.append(endpoint+": "+type(e).__name__+" "+str(getattr(e,"code",str(e) if isinstance(e,RuntimeError) else "")))
+    raise RuntimeError("; ".join(failures))
 def balances(rows):
     out={}
     for b in rows:
@@ -46,7 +55,7 @@ def main():
                 seen.add(key)
                 time.sleep(.4)
         except Exception as e:
-            errors.append({"type":type(e).__name__,"http_status":getattr(e,"code",None)});break
+            errors.append({"type":type(e).__name__,"http_status":getattr(e,"code",None),"detail":str(e)[:400] if isinstance(e,RuntimeError) else type(e).__name__});break
     d["seen"]=sorted(seen)[-5000:]
     d["observations"]=dict(sorted(d["observations"].items(),key=lambda x:x[1]["observed_at"])[-2000:])
     d.update(updated=now,checked_pools=checked,rpc_calls=calls,errors=errors,status="provider_error" if errors else "observing" if checked else "no_recent_pools",mode="discovery_only",limitations=["USDC net balance changes are not verified swaps or profits","No verified leaderboard or executable quotes","Polling misses transactions; no second-level timing","No signals authorized for Copy Hunter"])
