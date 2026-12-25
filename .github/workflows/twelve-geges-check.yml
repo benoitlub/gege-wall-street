@@ -33,4 +33,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: twelve-geges-evidence
-          path: docs/twelve_geges.json
+          path: |
+            docs/twelve_geges.json
+            docs/twelve_geges_memory.json
