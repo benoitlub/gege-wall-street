@@ -26,10 +26,11 @@ jobs:
           from pathlib import Path
           radar=json.loads(Path('docs/copy_radar.json').read_text())
           memory=json.loads(Path('docs/copy_memory.json').read_text())
-          print(json.dumps({k:radar.get(k) for k in ('status','checked_pools','rpc_calls','errors')}))
+          print(json.dumps({k:radar.get(k) for k in ('status','checked_pools','rpc_calls','decoded_transactions','unsupported_transactions','errors')}))
           print(json.dumps({'candidates':len(radar['observations']),'wallets':len(memory['wallets']),'qualified_leaders':memory['qualified_leaders'],'memory_errors':memory['errors']}))
           assert radar['checked_pools']>0 and radar['rpc_calls']>0
           assert not radar['errors'] and not memory['errors']
+          assert radar.get('decoded_transactions',0)>0, 'No supported transactions decoded'
           assert memory['qualified_leaders']==0
           PY
       - uses: actions/upload-artifact@v4
