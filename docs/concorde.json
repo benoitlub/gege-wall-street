@@ -1,8 +1,8 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1798180657,
+  "updated": 1798202855,
   "sources": {
-    "forward": "fresh",
+    "forward": "stale",
     "swarm": "fresh",
     "evolution": "fresh",
     "copy_radar": "stale",
@@ -11,6 +11,10 @@
     "quantum_gauss": "fresh"
   },
   "tasks": [
+    {
+      "owner": "forward",
+      "reason": "stale_report"
+    },
     {
       "owner": "copy_radar",
       "reason": "stale_report"
@@ -30,6 +34,10 @@
     {
       "owner": "Quantum Gauss",
       "reason": "exact_settlement_reference_and_contract_quotes_required"
+    },
+    {
+      "owner": "Gauss",
+      "reason": "continue_frozen_forecasts_no_promotion"
     }
   ],
   "candidates": [
@@ -38,7 +46,7 @@
       "pair": "XBTEUR",
       "genome": [
         "breakout",
-        40,
+        30,
         0.01,
         "both",
         "calm"
@@ -49,11 +57,11 @@
       "source": "Darwin",
       "pair": "ETHEUR",
       "genome": [
-        "trend",
-        5,
-        0.015,
-        "both",
-        "calm"
+        "breakout",
+        30,
+        0.0025,
+        "long",
+        "all"
       ],
       "status": "exploratory_prospective_test"
     },
@@ -61,11 +69,11 @@
       "source": "Darwin",
       "pair": "SOLEUR",
       "genome": [
-        "trend",
-        40,
-        0.0075,
+        "breakout",
+        20,
+        0.005,
         "long",
-        "volatile"
+        "all"
       ],
       "status": "exploratory_prospective_test"
     }

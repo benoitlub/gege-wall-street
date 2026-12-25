@@ -1,117 +1,267 @@
 {
-  "updated": 1798180657,
+  "updated": 1798202855,
   "mode": "research_only",
   "agents": {
     "Radar": {
       "source": "forward",
-      "status": "observed",
+      "status": "stale",
       "authority": "research_only",
-      "data_at": 1798179949,
-      "source_status": null,
-      "errors": {},
-      "evidence": {
-        "mode": "paper_only"
+      "learning": {
+        "status": "paper_execution_observed",
+        "metric": "realized independent paper ledger",
+        "capital_eur": 19.77380598,
+        "data_at": 1798195616,
+        "closed": 45,
+        "predictive_skill": "not_evaluated",
+        "note": "Accounting result does not measure forecast skill."
       }
     },
     "Sonar": {
       "source": "copy_radar",
       "status": "stale",
-      "authority": "research_only"
+      "authority": "research_only",
+      "learning": {
+        "status": "not_evaluated",
+        "predictive_skill": "not_evaluated",
+        "metric": "No timestamped outcome-verifiable forecast; do not score availability."
+      }
     },
     "Early Bird": {
       "source": "early_bird",
       "status": "stale",
-      "authority": "research_only"
+      "authority": "research_only",
+      "learning": {
+        "status": "not_evaluated",
+        "predictive_skill": "not_evaluated",
+        "metric": "No timestamped outcome-verifiable forecast; do not score availability."
+      }
     },
     "Sherlock": {
       "source": "net_gain",
       "status": "stale",
-      "authority": "research_only"
+      "authority": "research_only",
+      "learning": {
+        "status": "historical_only",
+        "metric": "historical cost-adjusted research",
+        "data_at": "2026-12-25T10:46:37.468744+00:00",
+        "research_candidates": 0,
+        "predictive_skill": "not_evaluated"
+      }
     },
     "Darwin": {
       "source": "evolution",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798108723,
+      "data_at": 1798195593,
       "source_status": null,
       "errors": {},
       "evidence": {
         "mode": "research_only"
+      },
+      "learning": {
+        "status": "prospective_trials_observed",
+        "metric": "frozen prospective genes",
+        "data_at": 1798202855,
+        "trials": 19,
+        "positive_trials": 0,
+        "trial_closures": 6,
+        "review_candidates": [],
+        "best": {
+          "strategy": "ETHEUR:reversal:5:0.015:both:volatile",
+          "equity_eur": 20.0,
+          "net_eur": 0.0,
+          "closed": 0,
+          "drawdown": 0,
+          "research_review": false
+        },
+        "note": "Independent virtual trials; balances must never be added into one portfolio. Review candidates are not validated.",
+        "historical_tested": 1421,
+        "predictive_skill": "not_evaluated"
       }
     },
     "Gauss": {
       "source": "quantum_gauss",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798180657,
+      "data_at": 1798202854,
       "source_status": "completed",
       "errors": {},
       "evidence": {
         "mode": "probability_research_only"
+      },
+      "learning": {
+        "status": "prospective_scoring",
+        "metric": "Brier loss on frozen future observations",
+        "predictive_skill": "collecting",
+        "mode": "prospective_probability_only",
+        "updated": 1798202855,
+        "source": "Kraken XBT/USD minute close",
+        "horizon_seconds": 300,
+        "models": {
+          "60": {
+            "resolved": 0,
+            "brier": null,
+            "correct_non_abstaining": 0,
+            "status": "collecting"
+          },
+          "120": {
+            "resolved": 0,
+            "brier": null,
+            "correct_non_abstaining": 0,
+            "status": "collecting"
+          },
+          "240": {
+            "resolved": 0,
+            "brier": null,
+            "correct_non_abstaining": 0,
+            "status": "collecting"
+          },
+          "coinflip": {
+            "resolved": 0,
+            "brier": null,
+            "correct_non_abstaining": 0,
+            "status": "collecting"
+          },
+          "ensemble": {
+            "resolved": 0,
+            "brier": null,
+            "correct_non_abstaining": 0,
+            "status": "collecting"
+          }
+        },
+        "weights_next": {
+          "60": 0.25,
+          "120": 0.25,
+          "240": 0.25,
+          "coinflip": 0.25
+        },
+        "resolved_rounds": 0,
+        "pending_rounds": 1,
+        "expired_rounds": 0,
+        "review_threshold": 30,
+        "automatic_promotion": false,
+        "real_orders": false,
+        "paper_orders": false,
+        "limitations": [
+          "Out-of-sample timestamped BTC/USD direction only; no simulated or real trade or economic edge implied",
+          "One non-overlapping forecast per eligible collection; missed targets are not interpolated",
+          "Adaptive weights use only already resolved Brier evidence, not rolling retrospective rankings",
+          "Thirty outcomes are a review threshold, not proof; correlated market outcomes and model selection remain risks"
+        ]
       }
     },
     "Cortex": {
       "source": "cortex_local",
       "status": "stale",
-      "authority": "research_only"
+      "authority": "research_only",
+      "learning": {
+        "status": "not_evaluated",
+        "predictive_skill": "not_evaluated",
+        "metric": "No timestamped outcome-verifiable forecast; do not score availability."
+      }
     },
     "Copy Hunter": {
       "source": "copy_hunter",
       "status": "blocked",
       "authority": "research_only",
-      "data_at": 1798180657,
+      "data_at": 1798202854,
       "source_status": "blocked_missing_verified_feed",
       "errors": {},
       "evidence": {
         "signals": 0,
         "quotes": 0,
         "mode": "paper_replay_only"
+      },
+      "learning": {
+        "status": "not_evaluated",
+        "predictive_skill": "not_evaluated",
+        "metric": "No timestamped outcome-verifiable forecast; do not score availability."
       }
     },
     "Sceptique": {
       "source": "prospective_genes",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798180657,
+      "data_at": 1798202855,
       "source_status": null,
       "errors": {},
       "evidence": {
         "mode": "independent_paper_only"
+      },
+      "learning": {
+        "status": "validation_review",
+        "metric": "prospective candidate review",
+        "data_at": 1798202855,
+        "under_review": 0,
+        "rejected": 0,
+        "testing": 19,
+        "predictive_skill": "not_evaluated"
       }
     },
     "Comptable": {
       "source": "swarm",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798179950,
+      "data_at": 1798202854,
       "source_status": null,
       "errors": {},
       "evidence": {
         "mode": "independent_paper_only",
         "planned_strategies": 216
+      },
+      "learning": {
+        "status": "paper_trials_observed",
+        "metric": "independent paper trials",
+        "data_at": 1798202854,
+        "trials": 216,
+        "positive_trials": 1,
+        "trial_closures": 15093,
+        "review_candidates": [],
+        "best": {
+          "strategy": "SOLEUR:breakout:20:0.01",
+          "equity_eur": 20.002481173113566,
+          "net_eur": 0.00248117311356566,
+          "closed": 11,
+          "drawdown": 0.0020351778062722703,
+          "research_review": false
+        },
+        "note": "Independent virtual trials; balances must never be added into one portfolio. Review candidates are not validated.",
+        "predictive_skill": "not_evaluated"
       }
     },
     "Cerbère": {
       "status": "veto",
       "reason": "Research adapters cannot authorize orders",
       "blockers": [
+        "Radar",
         "Sonar",
         "Early Bird",
         "Sherlock",
         "Cortex",
         "Copy Hunter"
-      ]
+      ],
+      "learning": {
+        "status": "not_evaluated",
+        "predictive_skill": "not_evaluated",
+        "metric": "No timestamped outcome-verifiable forecast; do not score availability."
+      }
     },
     "Concorde": {
       "status": "abstain",
       "reason": "No independently validated executable consensus",
       "blockers": [
+        "Radar",
         "Sonar",
         "Early Bird",
         "Sherlock",
         "Cortex",
         "Copy Hunter"
-      ]
+      ],
+      "learning": {
+        "status": "not_evaluated",
+        "predictive_skill": "not_evaluated",
+        "metric": "No timestamped outcome-verifiable forecast; do not score availability."
+      }
     }
   },
   "decision": "abstain",
