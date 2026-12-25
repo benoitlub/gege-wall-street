@@ -1,0 +1,41 @@
+name: Geges persistence acceptance
+on:
+  pull_request:
+    paths:
+      - .github/workflows/concorde.yml
+      - .github/workflows/geges-persistence-check.yml
+  push:
+    branches:
+      - feat/geges-persistent-cycle
+permissions:
+  contents: read
+jobs:
+  persistence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m unittest test_twelve_geges
+          python twelve_geges.py
+          cp docs/twelve_geges_memory.json /tmp/geges-first.json
+          sleep 2
+          python twelve_geges.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          a=json.loads(Path('/tmp/geges-first.json').read_text())['agents']
+          b=json.loads(Path('docs/twelve_geges_memory.json').read_text())['agents']
+          assert len(a)==len(b)==12
+          for role in a:
+              assert b[role]['observations'][:-1]==a[role]['observations'][-167:]
+              assert b[role]['observations'][-1]['at']>a[role]['observations'][-1]['at']
+              assert b[role]['predictive_skill']=='not_evaluated'
+          print('12 memories persisted across two processes')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: geges-persistence-evidence
+          path: docs/twelve_geges_memory.json
