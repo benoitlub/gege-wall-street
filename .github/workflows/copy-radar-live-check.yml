@@ -1,0 +1,41 @@
+name: Copy Radar live handoff
+on:
+  push:
+    branches:
+      - test/copy-radar-live-handoff
+  pull_request:
+    paths:
+      - .github/workflows/copy-radar-live-check.yml
+permissions:
+  contents: read
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python early_bird.py
+          python copy_radar.py
+          python copy_memory.py
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          radar=json.loads(Path('docs/copy_radar.json').read_text())
+          memory=json.loads(Path('docs/copy_memory.json').read_text())
+          print(json.dumps({k:radar.get(k) for k in ('status','checked_pools','rpc_calls','errors')}))
+          print(json.dumps({'candidates':len(radar['observations']),'wallets':len(memory['wallets']),'qualified_leaders':memory['qualified_leaders'],'memory_errors':memory['errors']}))
+          assert radar['checked_pools']>0 and radar['rpc_calls']>0
+          assert not radar['errors'] and not memory['errors']
+          assert memory['qualified_leaders']==0
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: copy-radar-live-evidence
+          path: |
+            docs/copy_radar.json
+            docs/copy_memory.json
