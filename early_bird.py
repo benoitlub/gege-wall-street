@@ -12,8 +12,14 @@ def main():
     profiles=get("token-profiles/latest/v1")
     for item in profiles:
         a=item.get("tokenAddress")
-        if item.get("chainId")=="solana" and a and a.isalnum() and a not in tokens and len(tokens)<1000:
-            tokens[a]={"detected":now,"samples":[]}
+        if item.get("chainId")!="solana" or not a or not a.isalnum() or a in tokens:
+            continue
+        if len(tokens)>=1000:
+            expired=[k for k,t in tokens.items() if now-t["detected"]>90000]
+            if not expired:
+                continue
+            del tokens[min(expired,key=lambda k:tokens[k]["detected"])]
+        tokens[a]={"detected":now,"samples":[]}
     due=[(a,t) for a,t in tokens.items() if now-t["detected"]<=90000 and (not t["samples"] or now-t["samples"][-1]["time"]>=300)]
     for i in range(0,len(due),30):
         batch=due[i:i+30]

@@ -1,0 +1,42 @@
+name: Early Bird live acceptance
+on:
+  pull_request:
+    paths:
+      - early_bird.py
+      - .github/workflows/early-bird-live-check.yml
+  push:
+    branches:
+      - fix/early-bird-rolling-cohort
+permissions:
+  contents: read
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          cp docs/early_bird.json /tmp/early-bird-before.json
+          python early_bird.py
+          python - <<'PY'
+          import json,time
+          from pathlib import Path
+          before=json.loads(Path('/tmp/early-bird-before.json').read_text())['tokens']
+          after=json.loads(Path('docs/early_bird.json').read_text())['tokens']
+          now=int(time.time())
+          new=set(after)-set(before)
+          active={k for k,t in before.items() if now-t['detected']<=90000}
+          observed=[k for k in new if any(s.get('status')=='observed' for s in after[k]['samples'])]
+          print(json.dumps({'before':len(before),'after':len(after),'new':len(new),'observed_new':len(observed),'active_preserved':active<=set(after)}))
+          assert len(after)<=1000
+          assert active<=set(after)
+          assert new and observed, 'No newly observed live pair; acceptance not demonstrated'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: early-bird-live-observations
+          path: docs/early_bird.json
