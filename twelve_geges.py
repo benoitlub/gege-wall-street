@@ -8,6 +8,8 @@ ROLES={
 "Cortex":("cortex_local",7200),"Copy Hunter":("copy_hunter",7200),
 "Sceptique":("prospective_genes",7200),"Comptable":("swarm",7200)}
 def report(now,root=Path("docs")):
+    from learning_report import build
+    learning=build(root,now)
     agents={}
     for role,(source,age) in ROLES.items():
         item={"source":source,"status":"missing","authority":"research_only"}
@@ -31,6 +33,8 @@ def report(now,root=Path("docs")):
     blockers=[r for r,a in agents.items() if a["status"]!="observed"]
     agents["Cerbère"]={"status":"veto","reason":"Research adapters cannot authorize orders","blockers":blockers}
     agents["Concorde"]={"status":"abstain","reason":"No independently validated executable consensus","blockers":blockers}
+    for role,item in agents.items():
+        item["learning"]=learning["roles"].get(role,{"predictive_skill":"not_evaluated"})
     return {"updated":now,"mode":"research_only","agents":agents,"decision":"abstain","real_orders":False,"paper_orders":False,"automatic_promotion":False}
 def remember(report,previous):
     """Bounded observation history; availability is not predictive skill."""
@@ -44,7 +48,9 @@ def remember(report,previous):
             rows.append(record)
         history["observations"]=rows[-168:]
         history["availability_samples"]=sum(x["status"]=="observed" for x in history["observations"])
-        history["predictive_skill"]="not_evaluated"
+        evidence=item.get("learning",{})
+        history["predictive_skill"]=evidence.get("predictive_skill","not_evaluated")
+        history["learning"]=evidence
     return previous
 def main():
     p=Path("docs/twelve_geges.json")
@@ -57,4 +63,7 @@ def main():
     mt=m.with_suffix(".tmp")
     mt.write_text(json.dumps(remember(current,previous),ensure_ascii=False,indent=2))
     os.replace(mt,m)
+    from collection import save
+    from learning_report import build
+    save(Path("docs/learning.json"),build(Path("docs"),current["updated"]))
 if __name__=="__main__":main()
