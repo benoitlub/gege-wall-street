@@ -1,0 +1,351 @@
+{
+  "mode": "offline_historical_research_only",
+  "version": "wall-feuch-v1",
+  "real_orders": false,
+  "paper_orders": false,
+  "automatic_promotion": false,
+  "source": {
+    "XBTEUR": {
+      "sha256_canonical_json": "e8a10aa23dde398305685555cd9a5f2a4c3524e608955c0c1049fabfa0dfde16",
+      "candles": 720,
+      "first": 1795647600,
+      "last_close": 1798239600
+    },
+    "ETHEUR": {
+      "sha256_canonical_json": "b56a2a580d961ccc18a9ec5829e158353db1f20e0e67db7c98341e3e5add7e28",
+      "candles": 720,
+      "first": 1795647600,
+      "last_close": 1798239600
+    },
+    "SOLEUR": {
+      "sha256_canonical_json": "59f190e460541ed77a88f71678593479314e91c08a55fc2819d09446e77bd462",
+      "candles": 720,
+      "first": 1795647600,
+      "last_close": 1798239600
+    },
+    "XRPEUR": {
+      "sha256_canonical_json": "7305f216a932207944f45da2544cacec4d18812f48ba15256c3efad81c93f4fb",
+      "candles": 720,
+      "first": 1795647600,
+      "last_close": 1798239600
+    },
+    "LINKEUR": {
+      "sha256_canonical_json": "8b9544fdc4b3cd9dfb21755c41b50061ca2270cc4008524c93d436c4655d0853",
+      "candles": 720,
+      "first": 1795647600,
+      "last_close": 1798239600
+    },
+    "AVAXEUR": {
+      "sha256_canonical_json": "2a21ad987a07713ed017185bfed54f12cf8c1a11f834302e9c07cd6204403850",
+      "candles": 720,
+      "first": 1795647600,
+      "last_close": 1798239600
+    }
+  },
+  "blocks": [
+    {
+      "split": "discovery",
+      "first": 1795647600,
+      "last_close": 1796454000
+    },
+    {
+      "split": "holdout_a",
+      "first": 1796540400,
+      "last_close": 1797346800
+    },
+    {
+      "split": "holdout_b",
+      "first": 1797433200,
+      "last_close": 1798239600
+    }
+  ],
+  "skipped_incomparable": {
+    "discovery": 0,
+    "holdout_a": 0,
+    "holdout_b": 0
+  },
+  "blind_commitment": "b6dfbc45405977896156caea59a77a2ee66bb1ca7d1ee5b584000bebef1c5c50",
+  "prediction_commitment": "dd78370c747ce09b745b2109fc810c81feafdd337cb5c5853cd7d64184c8cc99",
+  "candidate_counts": [
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6
+  ],
+  "limitations": [
+    "Fixed small EUR crypto universe; not 100 charts, stocks or microcaps.",
+    "Hourly close-to-close labels, not executable trades or net returns.",
+    "Disjoint windows, but market serial dependence can invalidate nominal p-values.",
+    "Conditional winner test; no-winner false picks tracked separately.",
+    "No historical order book: liquidity must abstain. Accumulation is a candle proxy.",
+    "No external timestamp or adversarial isolation; historical recognition remains possible."
+  ],
+  "splits": {
+    "discovery": {
+      "exams": 4,
+      "unique": 0,
+      "no_winner": 4,
+      "ambiguous": 0,
+      "roles": {
+        "volume": {
+          "picks": 2,
+          "abstentions": 2,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 2,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "breakout": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "momentum": {
+          "picks": 3,
+          "abstentions": 1,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 3,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "accumulation": {
+          "picks": 3,
+          "abstentions": 1,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 3,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "relative_strength": {
+          "picks": 2,
+          "abstentions": 2,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 2,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "liquidity": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        }
+      }
+    },
+    "holdout_a": {
+      "exams": 4,
+      "unique": 0,
+      "no_winner": 2,
+      "ambiguous": 2,
+      "roles": {
+        "volume": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "breakout": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "momentum": {
+          "picks": 4,
+          "abstentions": 0,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 2,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "accumulation": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "relative_strength": {
+          "picks": 2,
+          "abstentions": 2,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 1,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "liquidity": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        }
+      }
+    },
+    "holdout_b": {
+      "exams": 4,
+      "unique": 0,
+      "no_winner": 3,
+      "ambiguous": 1,
+      "roles": {
+        "volume": {
+          "picks": 2,
+          "abstentions": 2,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 2,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "breakout": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "momentum": {
+          "picks": 2,
+          "abstentions": 2,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 2,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "accumulation": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "relative_strength": {
+          "picks": 3,
+          "abstentions": 1,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 2,
+          "coverage_unique": null,
+          "passes": false
+        },
+        "liquidity": {
+          "picks": 0,
+          "abstentions": 4,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": null,
+          "passes": false
+        }
+      }
+    }
+  }
+}

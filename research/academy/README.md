@@ -1,0 +1,40 @@
+# Académie Wall Feuch — v1
+
+## Audit du dépôt (main 82b96de)
+
+- `historical_lab.py` / `ema_atr_exam.py` exploitent les bougies Kraken, mais leurs rapports conservent surtout des agrégats, pas une base brute réutilisable.
+- `quantum_gauss.py` fournit des probabilités historiques et `gauss_prospective.json` des prédictions prospectives; leurs fenêtres glissantes peuvent se chevaucher.
+- `forward.json` contient des observations et décisions paper irrégulières; `early_bird.json` contient des observations de tokens, pas des OHLC horaires homogènes; `copy_memory.json` n'établit pas de transactions vérifiées.
+- `twelve_geges.py` recense les preuves disponibles par agent, mais un résultat comptable paper n'est pas une mesure de capacité prédictive. L'issue #24 impose une qualification prospective avant toute décision humaine sur le réel.
+
+L'Académie est indépendante : aucun import de Forward, Swarm, Concorde, trésorerie, carnet d'ordres, exécution ou promotion. Aucun scheduler ni changement de règles du championnat. Les six spécialités sont des règles déterministes de recherche, pas six agents LLM autonomes.
+
+## Protocole préétabli v1
+
+- Univers fixe, Kraken spot EUR: BTC, ETH, SOL, XRP, LINK, AVAX. Six marchés, pas 100; aucun faux leurre. Collecte publique horaire, dernière bougie non terminée retirée, erreurs/gaps/doublons/données futures refusés.
+- Comparaison simultanée, mêmes heures, même devise, plus grand groupe de volatilités historiques compatibles (ratio max 4), minimum trois actifs. Cohorte sélectionnée **avant** de consulter le résultat. Ce n'est pas un appariement de capitalisations ni de profondeur.
+- 24 bougies visibles, puis 24 heures invisibles. OHLC divisés par l'ouverture initiale, volumes par la moyenne passée; aucune date, aucun symbole, aucun prix ou volume absolu; identifiants aléatoires renouvelés et ordre mélangé. La normalisation ne garantit pas la non-réidentification de séries publiques.
+- Une victoire unique requiert +2% de clôture à clôture, deuxième candidat sous +2%, écart d'au moins 0,5 point. Si aucun n'atteint +2%: sans gagnant. Sinon ambigu: non noté pour le test de classement, mais les abstentions restent comptées. Il ne faut pas fabriquer un gagnant ni sélectionner uniquement les journées gagnantes.
+- Blocs chronologiques discovery, holdout A, holdout B séparés par un embargo de 24h; fenêtres de 48h sans recouvrement, y compris les cibles. Toutes les prédictions verrouillées avant le dévoilement. Aucun ajustement du seuil à partir du premier rapport.
+- Radar volume (accélération du volume), Early Bird breakout (compression et cassure), Sonar momentum (accélération), Sherlock accumulation (proxy de pression volume/bougie), Gauss force relative (performance passée face aux pairs), Copy Hunter liquidité (abstention faute de profondeur historique). Seuils et écarts minimum fixes dans le code; aucune valeur inventée. L'accumulation n'observe pas des flux acheteurs réels.
+- Statistiques: tentatives sur gagnant unique, réussites, abstentions, couverture, faux choix sur jours sans gagnant, espérance uniforme 1/N, queue de Poisson-binomiale et intervalle de Wilson nominal. Le hasard conditionnel ne représente pas les coûts de trading; dépendances temporelles et cross-market limitent l'inférence. Aucun résultat n'est une preuve de rentabilité.
+- Mémoire partagée JSON accessible en lecture, ne propose une leçon que si la même règle passe **les deux** holdouts: au moins 20 tentatives, couverture ≥25%, p nominal ≤0,05/12, au moins 10 examens sans gagnant et ≤10% de faux choix sur ceux-ci. Ce sont des garde-fous de recherche, pas une qualification au réel. Aucune leçon n'est inscrite si les preuves manquent. Un nouveau batch exige une période entièrement postérieure au dernier bloc déjà dévoilé; ne jamais réutiliser découverte/holdouts révélés. Pas d'agrégation automatique entre batches ni de modification des stratégies.
+
+## Usage local isolé
+
+Créer deux emplacements séparés, un réservé à l'examinateur (raw + key) et un pour les règles aveugles (blind + lock). Utiliser un timestamp UTC entier fixé avant collecte. Ne pas mettre de clé API.
+
+```sh
+python wall_feuch_academy.py collect /private/raw --as-of "$UTC_EPOCH"
+python wall_feuch_academy.py prepare /private/raw /blind/exam.json /private/key.json --as-of "$UTC_EPOCH"
+python wall_feuch_academy.py lock /blind/exam.json /blind/locked.json
+python wall_feuch_academy.py grade /blind/exam.json /private/key.json /blind/locked.json /private/report.json /private/shared-memory.json
+```
+
+Le paquet aveugle contient l'engagement SHA-256 du corrigé salé; le verrou contient l'empreinte du paquet et des décisions. Création exclusive, pas de réécriture; le correcteur vérifie les empreintes, la règle fixe et toutes les prédictions avant de noter. Cela protège contre les modifications accidentelles, pas contre un opérateur qui contrôle la machine et recrée les fichiers. Séparation logique uniquement; pour une certification future, utiliser deux comptes/processus réellement isolés, stockage append-only et horodatage externe, plus un jeu non utilisé lors du développement. Le script ne lit pas la mémoire pour ajuster les règles. Les rapports agrégés de cette PR sont partageables; aucun corrigé ni paquet aveugle n'est publié.
+
+## Premier essai réel
+
+Six réponses publiques Kraken, 720 bougies clôturées chacune. Douze examens à six candidats, quatre dans chaque période; neuf sans gagnant, trois ambigus, zéro gagnant unique. Le test de classement est donc **non évaluable** (pas un score de zéro); aucun apprentissage prédictif validé. Liquidité s'abstient 12/12. Le seuil de 2% est conservé même si les données ne permettent pas d'évaluer ce test; un éventuel protocole v2 devra être déclaré avant de collecter de nouvelles périodes. Par défaut, la CLI exclut toute période jusqu'à la fin du premier rapport archivé. Fournir aussi chaque nouveau rapport dévoilé via `--after-report chemin.json`; les tests unitaires auditent le batch archivé sans en faire une nouvelle preuve. Le retour Kraken est limité à ~720 heures; archiver régulièrement de nouvelles bougies et chercher des données historiques fiables plus longues avant d'envisager 100 candidats ou la puissance statistique minimale. Les empreintes de réponses sont dans le rapport; les réponses brutes du batch clos ont été archivées dans `first-source.json.gz` pour audit, jamais à réutiliser comme examen aveugle.
+
+Ce premier lot est une démonstration historique du pipeline, pas un test externe prospectif ni une garantie de gains. Aucun ordre réel ou simulé créé.
