@@ -20,7 +20,6 @@ jobs:
       - run: python -m unittest discover
       - run: python research_cycle.py
       - run: python twelve_geges.py
-        if: success() || failure()
       - run: |
           git config user.name "Concorde"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
