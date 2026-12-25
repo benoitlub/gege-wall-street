@@ -32,9 +32,29 @@ def report(now,root=Path("docs")):
     agents["Cerbère"]={"status":"veto","reason":"Research adapters cannot authorize orders","blockers":blockers}
     agents["Concorde"]={"status":"abstain","reason":"No independently validated executable consensus","blockers":blockers}
     return {"updated":now,"mode":"research_only","agents":agents,"decision":"abstain","real_orders":False,"paper_orders":False,"automatic_promotion":False}
+def remember(report,previous):
+    """Bounded observation history; availability is not predictive skill."""
+    if previous.get("mode")!="research_memory_only":
+        previous={"mode":"research_memory_only","agents":{}}
+    for role,item in report["agents"].items():
+        history=previous["agents"].setdefault(role,{"observations":[]})
+        record={"at":report["updated"],"status":item["status"],"data_at":item.get("data_at"),"source":item.get("source")}
+        rows=history["observations"]
+        if not rows or record["at"]>rows[-1]["at"]:
+            rows.append(record)
+        history["observations"]=rows[-168:]
+        history["availability_samples"]=sum(x["status"]=="observed" for x in history["observations"])
+        history["predictive_skill"]="not_evaluated"
+    return previous
 def main():
     p=Path("docs/twelve_geges.json")
     tmp=p.with_suffix(".tmp")
-    tmp.write_text(json.dumps(report(int(time.time())),ensure_ascii=False,indent=2))
+    current=report(int(time.time()))
+    tmp.write_text(json.dumps(current,ensure_ascii=False,indent=2))
     os.replace(tmp,p)
+    m=Path("docs/twelve_geges_memory.json")
+    previous=json.loads(m.read_text()) if m.exists() else {}
+    mt=m.with_suffix(".tmp")
+    mt.write_text(json.dumps(remember(current,previous),ensure_ascii=False,indent=2))
+    os.replace(mt,m)
 if __name__=="__main__":main()
