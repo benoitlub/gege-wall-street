@@ -1,6 +1,8 @@
 """Structural fixtures only. Market observations are kept separate."""
-import copy
 import math
+import copy
+import tempfile
+from pathlib import Path
 import unittest
 from unittest.mock import patch
 
@@ -68,6 +70,27 @@ class WideTests(unittest.TestCase):
             expected={v["pair"] for v in target["truth"].values()}
             new_used={r["pair"] for v in new["answers"].values() if v["origin"]==first for r in v["truth"].values()}
             self.assertFalse(expected&new_used)
+
+    def test_replay_manifest_is_not_mutated(self):
+        from test_academy_archive import archive_fixture
+        with tempfile.TemporaryDirectory() as directory:
+            p=Path(directory)
+            raw,check=archive_fixture(symbol="BTCEUR",month="2026-01")
+            name="BTCEUR-1h-2026-01.zip"
+            (p/name).write_bytes(raw)
+            (p/(name+".CHECKSUM")).write_bytes(check)
+            with patch.multiple(w,SYMBOLS=("BTCEUR",),MONTHS=("2026-01",)):
+                _,source,_=w.load(directory)
+                before=copy.deepcopy(source)
+                _,replayed,_=w.load(directory,expected=source)
+                self.assertEqual(source,before)
+                self.assertEqual(replayed,before)
+                self.assertEqual(len(replayed["BTCEUR"]["files"]),1)
+
+    def test_aggregate_comparison(self):
+        self.assertTrue(w.same_aggregate({"p":.1+.2,"n":3},{"p":.3,"n":3}))
+        self.assertFalse(w.same_aggregate({"p":.3,"n":3},{"p":.3,"n":4}))
+        self.assertFalse(w.same_aggregate({"p":.3},{"p":.3001}))
 
     def test_manifest_has_fixed_universe_and_disjoint_period(self):
         self.assertEqual(len(w.SYMBOLS),36)

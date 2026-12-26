@@ -57,8 +57,8 @@ def load(directory,expected=None):
             name=filename(symbol,month)
             if expected is not None:
                 url=archive.url_for(symbol,month,SYMBOLS)
-                files=expected.get(symbol,{}).get("files",[])
-                declared=next((x for x in files if x["url"]==url),None)
+                expected_files=expected.get(symbol,{}).get("files",[])
+                declared=next((x for x in expected_files if x["url"]==url),None)
                 if declared is None:
                     continue
             try:
@@ -195,6 +195,19 @@ def grade(blind,key,locked):
     return report,memory
 
 
+def same_aggregate(left,right):
+    """Integer counts and labels exact; allow only machine-rounding float differences."""
+    if type(left) is not type(right):
+        return False
+    if isinstance(left,dict):
+        return set(left)==set(right) and all(same_aggregate(left[k],right[k]) for k in left)
+    if isinstance(left,list):
+        return len(left)==len(right) and all(same_aggregate(x,y) for x,y in zip(left,right))
+    if isinstance(left,float):
+        return a.math.isclose(left,right,rel_tol=1e-12,abs_tol=1e-15)
+    return left==right
+
+
 def audit(directory,report):
     if report.get("archive_id")!=ARCHIVE_ID:
         raise ValueError("unexpected archive report")
@@ -209,7 +222,7 @@ def audit(directory,report):
         raise ValueError("future isolation audit failed")
     replay,memory=grade(blind,key,a.lock(blind))
     for field in ("splits","regimes","regime_labels","covered_windows","missing_target_cohorts"):
-        if replay[field]!=report[field]:
+        if not same_aggregate(replay[field],report[field]):
             raise ValueError("aggregate replay mismatch: "+field)
     if memory["lessons"]:
         raise ValueError("archive unexpectedly qualified")

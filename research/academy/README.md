@@ -71,3 +71,11 @@ Les trois blocs et pauses sont inchangés dans leur principe; période 2025 disj
 python academy_wide.py collect /private/wide-2025
 python academy_wide.py audit /private/wide-2025 research/academy/wide-2025-report.json
 ```
+
+### Résultats observés (lot clos, non réutilisable en examen)
+
+- 36 marchés recherchés, 30 disposant de séries vérifiées; 359 mois-actifs complets, 72 absents et un fichier rejeté par contrôle de complétude/cohérence. 262 056 bougies sur l'année 2025.
+- 721 examens, dont 105 gagnants uniques, 326 sans gagnant et 290 ambigus. 180 fenêtres temporelles distinctes, 60 par bloc. Les examens d'une même fenêtre ne sont pas indépendants. Les trois régimes apparaissent dans chaque bloc. Aucun candidat n'a été remplacé sur la base de sa cible.
+- Holdouts : volume 8/40, momentum 9/24, accumulation 7/37, force relative 13/49; cassure et liquidité 0 tentative sur gagnant unique. Ces résultats conditionnels n'incluent pas les nombreux faux choix les jours sans gagnant; aucun spécialiste ne passe les critères. Pas de leçon qualifiée.
+- Audit reproductible : 359 SHA-256 fournisseur vérifiés, 721 examens inchangés après perturbation de toutes les cibles, scores agrégés identiques à la précision numérique près. Correction de la comparaison flottante (tolérance 1e-12 relative / 1e-15 absolue, comptes exacts) et de la copie du manifeste durant la reproduction; aucune modification des signaux, décisions initiales ou seuils. Les 359 URL et empreintes sont conservées dans le rapport; les archives brutes restent disponibles auprès du fournisseur.
+- Total des trois lots : 310 152 bougies, 883 examens et 122 gagnants uniques, couvrant janvier 2025 à décembre 2026 avec des périodes distinctes et un trou en novembre 2026. Ne pas additionner ces résultats comme s'ils étaient des essais indépendants ni revendiquer trois années de données. Le lot 2024 reste à collecter pour l'objectif de profondeur; aucune interaction avec le championnat.
