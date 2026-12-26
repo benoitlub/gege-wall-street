@@ -1,12 +1,12 @@
 {
   "mode": "research_learning_only",
-  "updated": 1798265878,
+  "updated": 1798291722,
   "roles": {
     "Radar": {
       "status": "paper_execution_observed",
       "metric": "realized independent paper ledger",
       "capital_eur": 19.76906489,
-      "data_at": 1798265140,
+      "data_at": 1798280182,
       "closed": 47,
       "predictive_skill": "not_evaluated",
       "note": "Accounting result does not measure forecast skill."
@@ -14,10 +14,10 @@
     "Comptable": {
       "status": "paper_trials_observed",
       "metric": "independent paper trials",
-      "data_at": 1798265140,
+      "data_at": 1798291722,
       "trials": 216,
       "positive_trials": 1,
-      "trial_closures": 15617,
+      "trial_closures": 16010,
       "review_candidates": [],
       "best": {
         "strategy": "SOLEUR:breakout:20:0.01",
@@ -33,7 +33,7 @@
     "Darwin": {
       "status": "prospective_trials_observed",
       "metric": "frozen prospective genes",
-      "data_at": 1798265877,
+      "data_at": 1798291722,
       "trials": 21,
       "positive_trials": 0,
       "trial_closures": 6,
@@ -47,13 +47,13 @@
         "research_review": false
       },
       "note": "Independent virtual trials; balances must never be added into one portfolio. Review candidates are not validated.",
-      "historical_tested": 1421,
+      "historical_tested": 1436,
       "predictive_skill": "not_evaluated"
     },
     "Sceptique": {
       "status": "validation_review",
       "metric": "prospective candidate review",
-      "data_at": 1798265877,
+      "data_at": 1798291722,
       "under_review": 0,
       "rejected": 0,
       "testing": 21,
@@ -62,7 +62,7 @@
     "Sherlock": {
       "status": "historical_only",
       "metric": "historical cost-adjusted research",
-      "data_at": "2026-12-26T06:05:22.077449+00:00",
+      "data_at": "2026-12-26T10:16:04.648543+00:00",
       "research_candidates": 0,
       "predictive_skill": "not_evaluated"
     },
@@ -71,48 +71,48 @@
       "metric": "Brier loss on frozen future observations",
       "predictive_skill": "collecting",
       "mode": "prospective_probability_only",
-      "updated": 1798265877,
+      "updated": 1798291722,
       "source": "Kraken XBT/USD minute close",
       "horizon_seconds": 300,
       "models": {
         "60": {
-          "resolved": 4,
-          "brier": 0.29101771400744636,
+          "resolved": 5,
+          "brier": 0.3169525628717442,
           "correct_non_abstaining": 1,
           "status": "collecting"
         },
         "120": {
-          "resolved": 4,
-          "brier": 0.25506647783348235,
+          "resolved": 5,
+          "brier": 0.2740560455069473,
           "correct_non_abstaining": 2,
           "status": "collecting"
         },
         "240": {
-          "resolved": 4,
-          "brier": 0.24705076687757865,
+          "resolved": 5,
+          "brier": 0.26602919958904137,
           "correct_non_abstaining": 1,
           "status": "collecting"
         },
         "coinflip": {
-          "resolved": 4,
+          "resolved": 5,
           "brier": 0.25,
           "correct_non_abstaining": 0,
           "status": "collecting"
         },
         "ensemble": {
-          "resolved": 4,
-          "brier": 0.25965352879931486,
+          "resolved": 5,
+          "brier": 0.2740944500456068,
           "correct_non_abstaining": 1,
           "status": "collecting"
         }
       },
       "weights_next": {
-        "60": 0.1944331687699917,
-        "120": 0.25922551266055405,
-        "240": 0.2763930856260614,
-        "coinflip": 0.2699482329433929
+        "60": 0.16252251804774293,
+        "120": 0.24958055739743298,
+        "240": 0.2704399825229623,
+        "coinflip": 0.31745694203186176
       },
-      "resolved_rounds": 4,
+      "resolved_rounds": 5,
       "pending_rounds": 1,
       "expired_rounds": 0,
       "review_threshold": 30,
