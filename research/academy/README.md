@@ -38,3 +38,23 @@ Le paquet aveugle contient l'engagement SHA-256 du corrigé salé; le verrou con
 Six réponses publiques Kraken, 720 bougies clôturées chacune. Douze examens à six candidats, quatre dans chaque période; neuf sans gagnant, trois ambigus, zéro gagnant unique. Le test de classement est donc **non évaluable** (pas un score de zéro); aucun apprentissage prédictif validé. Liquidité s'abstient 12/12. Le seuil de 2% est conservé même si les données ne permettent pas d'évaluer ce test; un éventuel protocole v2 devra être déclaré avant de collecter de nouvelles périodes. Par défaut, la CLI exclut toute période jusqu'à la fin du premier rapport archivé. Fournir aussi chaque nouveau rapport dévoilé via `--after-report chemin.json`; les tests unitaires auditent le batch archivé sans en faire une nouvelle preuve. Le retour Kraken est limité à ~720 heures; archiver régulièrement de nouvelles bougies et chercher des données historiques fiables plus longues avant d'envisager 100 candidats ou la puissance statistique minimale. Les empreintes de réponses sont dans le rapport; les réponses brutes du batch clos ont été archivées dans `first-source.json.gz` pour audit, jamais à réutiliser comme examen aveugle.
 
 Ce premier lot est une démonstration historique du pipeline, pas un test externe prospectif ni une garantie de gains. Aucun ordre réel ou simulé créé.
+
+## Enrichissement : archive publique Binance, janvier–octobre 2026
+
+Le second lot est un **audit rétrospectif séparé**, plus ancien que le lot Kraken et hors qualification. La règle v1 pour les futurs examens (périodes postérieures au dernier bloc révélé) reste intacte. Aucune modification des seuils, des six spécialités ou des portefeuilles. Univers identique en EUR spot, autre plateforme : ne pas agréger les scores.
+
+- 60 ZIP horaires (six marchés × dix mois complets), 60 fichiers CHECKSUM récupérés via `data.binance.vision`, 43 776 bougies réelles fermées et contiguës, 7 296 par actif, du 1er janvier au 1er novembre 2026 UTC exclu.
+- Vérification SHA-256 du fournisseur, nom exact, contenu CSV unique, couverture complète du mois, unité temporelle ms/µs, heure d'ouverture et de clôture exactes, cohérence OHLC et volumes. Aucun gap comblé, aucune bougie simulée. La source publique peut être révisée : le manifeste doit alors signaler une différence et la reproduction s'arrête.
+- Les URL et empreintes des 60 ZIP figurent dans `binance-archive-report.json`, pas les réponses brutes (recollecte vérifiable à la demande).
+- Les 150 examens comptent 4 à 6 candidats comparables. Sur 150 : 17 gagnants uniques, 95 sans gagnant, 38 ambigus. 50 examens par bloc, sans recouvrement. Le taux de réussite conditionnel ne mesure pas un gain net. Aucun spécialiste ne satisfait les deux holdouts; la mémoire reste vide. La liquidité reste non évaluable (pas de carnet historique).
+- Audit réel : toutes les cibles cachées ont été perturbées dans une copie réservée au test, sans modifier une seule courbe visible ni un groupe de candidats. Les résultats agrégés réels sont reproduits par le moteur. Ces données modifiées ne sont jamais notées comme observations.
+- Un lot antérieur ne peut pas être promu, même si les critères statistiques nominaux étaient satisfaits. Son objectif est le diagnostic de recherche; la mémoire qualifiée reste indépendante. Le garde-fou du correcteur s'appuie sur le but inclus dans le corrigé engagé.
+
+Recollecte et audit reproductible (sans lancer de nouvel examen ni dupliquer le lot révélé) :
+
+```sh
+python academy_archive.py collect /private/binance-raw
+python academy_archive.py audit /private/binance-raw research/academy/binance-archive-report.json
+```
+
+`academy_archive.py prepare` refuse un lot dont les dates chevauchent la source Kraken ou un rapport déjà publié (dont ce lot Binance); les audits de reproduction ne sont pas de nouvelles preuves. Le correcteur dédié inscrit un rapport historique et une mémoire explicitement non qualifiante. Les archives sont publiques et leurs empreintes attestent l'intégrité, pas une certification indépendante des cours. Les contrôles sont locaux; pas de preuve prédictive prospective ni de garantie financière.

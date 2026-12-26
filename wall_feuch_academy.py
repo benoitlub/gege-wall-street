@@ -92,6 +92,24 @@ def prepare(payloads, as_of, seed=None, not_before=None):
     if set(payloads) != set(PAIRS):
         raise ValueError("incomplete or unexpected fixed universe")
     series = {p: validate_rows(payload, as_of) for p,payload in payloads.items()}
+    source = {p:{"sha256_canonical_json":digest(payloads[p]),"candles":len(series[p]),
+                 "first":series[p][0][0],"last_close":series[p][-1][0]+STEP} for p in PAIRS}
+    return prepare_series(series, source, as_of, seed=seed, not_before=not_before)
+
+
+def prepare_series(series, source, as_of, seed=None, not_before=None, purpose=None):
+    """Common exam engine for strictly validated provider-specific series."""
+    if set(series) != set(PAIRS) or set(source) != set(PAIRS):
+        raise ValueError("incomplete or unexpected fixed universe")
+    for rows in series.values():
+        if not rows or any(len(r)!=6 or r[0]%STEP or r[0]+STEP>as_of
+                           or not all(math.isfinite(x) for x in r)
+                           or min(r[1:5])<=0 or r[5]<0
+                           or r[3]>min(r[1],r[4]) or r[2]<max(r[1],r[4])
+                           for r in rows):
+            raise ValueError("invalid or future candle")
+        if any(b[0]-a[0]!=STEP for a,b in zip(rows,rows[1:])):
+            raise ValueError("gap, duplicate or unordered candle")
     common = sorted(set.intersection(*(set(r[0] for r in rows) for rows in series.values())))
     if not_before is not None:
         common = [t for t in common if t >= not_before]
@@ -136,8 +154,9 @@ def prepare(payloads, as_of, seed=None, not_before=None):
     rng.shuffle(exams)
     key = {"version":VERSION,"salt":secrets.token_hex(32),"answers":answers,
            "blocks":blocks,"skipped":skipped,"as_of":as_of,
-           "source":{p:{"sha256_canonical_json":digest(payloads[p]),"candles":len(series[p]),
-                        "first":series[p][0][0],"last_close":series[p][-1][0]+STEP} for p in PAIRS}}
+           "source":source}
+    if purpose is not None:
+        key["purpose"] = purpose
     blind = {"version":VERSION,"lookback_hours":LOOKBACK,"horizon_hours":HORIZON,
              "commitment":digest(key),"exams":exams}
     return blind,key
@@ -293,6 +312,9 @@ def grade(blind,key,locked):
         if all(report["splits"][s]["roles"][role]["passes"] for s in SPLITS[1:]):
             memory["lessons"].append({"role":role,"hypothesis":"fixed blind ranking rule",
                 "status":"replicated_historical_only","evidence":{s:report["splits"][s]["roles"][role] for s in SPLITS[1:]}})
+    if key.get("purpose") == "older_retrospective_audit":
+        report.update(qualification_eligible=False,historical_gate_candidates=memory["lessons"])
+        memory.update(lessons=[],qualification_eligible=False,reason="older retrospective audit only")
     return report,memory
 
 
