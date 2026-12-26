@@ -35,15 +35,15 @@ def bounds(month):
     return begin,begin+calendar.monthrange(y,m)[1]*24*3600
 
 
-def filename(symbol,month):
-    if symbol not in SYMBOLS.values():
+def filename(symbol,month,allowed_symbols=None):
+    if symbol not in (SYMBOLS.values() if allowed_symbols is None else allowed_symbols):
         raise ValueError("unexpected symbol")
     bounds(month)
     return f"{symbol}-1h-{month}.zip"
 
 
-def url_for(symbol,month):
-    return f"{ROOT}/{symbol}/1h/{filename(symbol,month)}"
+def url_for(symbol,month,allowed_symbols=None):
+    return f"{ROOT}/{symbol}/1h/{filename(symbol,month,allowed_symbols)}"
 
 
 def sha(data):
@@ -59,8 +59,8 @@ def verified_checksum(data, checksum, expected_name):
     return fields[0].lower()
 
 
-def parse_month(data, checksum, symbol, month):
-    name=filename(symbol,month)
+def parse_month(data, checksum, symbol, month, allowed_symbols=None):
+    name=filename(symbol,month,allowed_symbols)
     digest=verified_checksum(data,checksum,name)
     first,last=bounds(month)
     with zipfile.ZipFile(io.BytesIO(data)) as archive:
@@ -89,7 +89,7 @@ def parse_month(data, checksum, symbol, month):
                 or taker_base>v+1e-8 or taker_quote>quote+1e-8):
             raise ValueError("invalid spot candle")
         rows.append((t,o,h,l,c,v))
-    return rows,{"url":url_for(symbol,month),"sha256":digest,"candles":len(rows),
+    return rows,{"url":url_for(symbol,month,allowed_symbols),"sha256":digest,"candles":len(rows),
                  "first":first,"last_close":last}
 
 

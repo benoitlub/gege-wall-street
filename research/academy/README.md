@@ -58,3 +58,16 @@ python academy_archive.py audit /private/binance-raw research/academy/binance-ar
 ```
 
 `academy_archive.py prepare` refuse un lot dont les dates chevauchent la source Kraken ou un rapport déjà publié (dont ce lot Binance); les audits de reproduction ne sont pas de nouvelles preuves. Le correcteur dédié inscrit un rapport historique et une mémoire explicitement non qualifiante. Les archives sont publiques et leurs empreintes attestent l'intégrité, pas une certification indépendante des cours. Les contrôles sont locaux; pas de preuve prédictive prospective ni de garantie financière.
+
+## Promotion diversifiée : 2025, univers spot EUR élargi
+
+Protocole `binance-eur-wide-2025-v1` : période fixe du 1er janvier au 31 décembre 2025 UTC, 36 symboles candidats déclarés dans `academy_wide.py`, dont certains aujourd'hui non cotés. Pas de filtrage en fonction des performances observées. Les mois absents, incomplets ou non vérifiables sont exclus et inventoriés; le biais de sélection lié à la disponibilité/listing demeure. Aucune bougie fabriquée ni aucun remplissage de trou.
+
+Les mêmes seuils v1 et spécialités sont conservés. Pour exploiter davantage d'actifs sans imposer un nombre excessif de gagnants simultanés, les candidats disponibles sur les 24 heures passées sont classés par volatilité et répartis en cohortes distinctes de 3 à 8 candidats (ratio maximum de volatilité 4). Un candidat ne figure qu'une fois par fenêtre; une cohorte dont une cible est manquante est intégralement écartée, sans refaire les groupes. Les cohortes d'une même fenêtre restent **corrélées**, donc leur nombre n'est pas assimilable à celui d'observations indépendantes. Les régimes hausse/baisse/stable sont définis par la médiane des rendements passés (seuil ±1%), jamais par les rendements futurs.
+
+Les trois blocs et pauses sont inchangés dans leur principe; période 2025 disjointe des archives Kraken et Binance 2026. Rapport et mémoire d'audit uniquement, jamais qualifiants. Le moteur de classement n'a reçu aucune modification de seuils. L'audit reconstitue exactement le manifeste publié (même si d'autres archives deviennent accessibles ensuite) et perturbe les cibles pour contrôler les fuites temporelles; la commande de préparation refuse les périodes déjà révélées.
+
+```sh
+python academy_wide.py collect /private/wide-2025
+python academy_wide.py audit /private/wide-2025 research/academy/wide-2025-report.json
+```
