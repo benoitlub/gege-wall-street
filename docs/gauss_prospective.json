@@ -3,8 +3,8 @@
   "mode": "prospective_probability_only",
   "source": "Kraken XBT/USD minute close",
   "horizon_seconds": 300,
-  "last_origin": 1798324200,
-  "updated": 1798324214,
+  "last_origin": 1798336800,
+  "updated": 1798336827,
   "rounds": {
     "1798202820": {
       "origin": 1798202820,
@@ -185,35 +185,58 @@
         "240": 0.25059322697233555,
         "coinflip": 0.33452784789779527
       },
+      "status": "resolved",
+      "resolved_at": 1798336827,
+      "target_price": 49040.2,
+      "actual_up": 0
+    },
+    "1798336800": {
+      "origin": 1798336800,
+      "issued_at": 1798336827,
+      "target": 1798337100,
+      "spot": 49245.3,
+      "forecasts": {
+        "60": 0.5,
+        "120": 0.4387005890403492,
+        "240": 0.4845069543697293,
+        "coinflip": 0.5,
+        "ensemble": 0.4821745417816215
+      },
+      "weights": {
+        "60": 0.23044702150746635,
+        "120": 0.22401301407307678,
+        "240": 0.26422128392914335,
+        "coinflip": 0.28131868049031356
+      },
       "status": "pending"
     }
   },
   "expired": 0,
   "scores": {
     "60": {
-      "n": 7,
-      "brier_sum": 1.9762570201277294,
-      "correct": 2
+      "n": 8,
+      "brier_sum": 2.099733563301671,
+      "correct": 3
     },
     "120": {
-      "n": 7,
-      "brier_sum": 2.001953680710084,
-      "correct": 2
+      "n": 8,
+      "brier_sum": 2.1138919861491545,
+      "correct": 3
     },
     "240": {
-      "n": 7,
-      "brier_sum": 1.8944445567809227,
-      "correct": 1
+      "n": 8,
+      "brier_sum": 2.0313505861246393,
+      "correct": 2
     },
     "coinflip": {
-      "n": 7,
-      "brier_sum": 1.75,
+      "n": 8,
+      "brier_sum": 2.0,
       "correct": 0
     },
     "ensemble": {
-      "n": 7,
-      "brier_sum": 1.8944778294795497,
-      "correct": 2
+      "n": 8,
+      "brier_sum": 2.0563803550438506,
+      "correct": 3
     }
   },
   "real_orders": false,
