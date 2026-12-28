@@ -1,12 +1,12 @@
 {
-  "updated": 1798404560,
+  "updated": 1798417239,
   "mode": "research_only",
   "agents": {
     "Radar": {
       "source": "forward",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798404204,
+      "data_at": 1798416233,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -15,9 +15,9 @@
       "learning": {
         "status": "paper_execution_observed",
         "metric": "realized independent paper ledger",
-        "capital_eur": 19.76906489,
-        "data_at": 1798404204,
-        "closed": 47,
+        "capital_eur": 19.75937371,
+        "data_at": 1798416233,
+        "closed": 48,
         "predictive_skill": "not_evaluated",
         "note": "Accounting result does not measure forecast skill."
       }
@@ -26,12 +26,12 @@
       "source": "copy_radar",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798402532,
+      "data_at": 1798416323,
       "source_status": "observing",
       "errors": [],
       "evidence": {
         "checked_pools": 4,
-        "rpc_calls": 24,
+        "rpc_calls": 23,
         "mode": "discovery_only"
       },
       "learning": {
@@ -44,7 +44,7 @@
       "source": "early_bird",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798402420,
+      "data_at": 1798416216,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -81,7 +81,7 @@
       "learning": {
         "status": "prospective_trials_observed",
         "metric": "frozen prospective genes",
-        "data_at": 1798404560,
+        "data_at": 1798417238,
         "trials": 21,
         "positive_trials": 0,
         "trial_closures": 6,
@@ -103,7 +103,7 @@
       "source": "quantum_gauss",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798404559,
+      "data_at": 1798417238,
       "source_status": "completed",
       "errors": {},
       "evidence": {
@@ -114,48 +114,48 @@
         "metric": "Brier loss on frozen future observations",
         "predictive_skill": "collecting",
         "mode": "prospective_probability_only",
-        "updated": 1798404559,
+        "updated": 1798417238,
         "source": "Kraken XBT/USD minute close",
         "horizon_seconds": 300,
         "models": {
           "60": {
-            "resolved": 11,
-            "brier": 0.27124337113989294,
-            "correct_non_abstaining": 3,
+            "resolved": 12,
+            "brier": 0.26474990727360287,
+            "correct_non_abstaining": 4,
             "status": "collecting"
           },
           "120": {
-            "resolved": 11,
-            "brier": 0.2737547405510044,
-            "correct_non_abstaining": 3,
+            "resolved": 12,
+            "brier": 0.2681157374725966,
+            "correct_non_abstaining": 4,
             "status": "collecting"
           },
           "240": {
-            "resolved": 11,
-            "brier": 0.26314860144109375,
-            "correct_non_abstaining": 2,
+            "resolved": 12,
+            "brier": 0.2589530310203129,
+            "correct_non_abstaining": 3,
             "status": "collecting"
           },
           "coinflip": {
-            "resolved": 11,
+            "resolved": 12,
             "brier": 0.25,
             "correct_non_abstaining": 0,
             "status": "collecting"
           },
           "ensemble": {
-            "resolved": 11,
-            "brier": 0.2633676247287983,
-            "correct_non_abstaining": 3,
+            "resolved": 12,
+            "brier": 0.2596965284360328,
+            "correct_non_abstaining": 4,
             "status": "collecting"
           }
         },
         "weights_next": {
-          "60": 0.2111066720206209,
-          "120": 0.19975935823418098,
-          "240": 0.25225702134185574,
-          "coinflip": 0.3368769484033423
+          "60": 0.22239932791997127,
+          "120": 0.20514039854108074,
+          "240": 0.2555963827756393,
+          "coinflip": 0.3168638907633087
         },
-        "resolved_rounds": 11,
+        "resolved_rounds": 12,
         "pending_rounds": 1,
         "expired_rounds": 0,
         "review_threshold": 30,
@@ -184,7 +184,7 @@
       "source": "copy_hunter",
       "status": "blocked",
       "authority": "research_only",
-      "data_at": 1798404559,
+      "data_at": 1798417238,
       "source_status": "blocked_missing_verified_feed",
       "errors": {},
       "evidence": {
@@ -202,7 +202,7 @@
       "source": "prospective_genes",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798404560,
+      "data_at": 1798417238,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -211,7 +211,7 @@
       "learning": {
         "status": "validation_review",
         "metric": "prospective candidate review",
-        "data_at": 1798404560,
+        "data_at": 1798417238,
         "under_review": 0,
         "rejected": 0,
         "testing": 21,
@@ -222,7 +222,7 @@
       "source": "swarm",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798402439,
+      "data_at": 1798416233,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -232,10 +232,10 @@
       "learning": {
         "status": "paper_trials_observed",
         "metric": "independent paper trials",
-        "data_at": 1798402439,
+        "data_at": 1798416233,
         "trials": 216,
         "positive_trials": 1,
-        "trial_closures": 16389,
+        "trial_closures": 16483,
         "review_candidates": [],
         "best": {
           "strategy": "SOLEUR:breakout:20:0.01",
