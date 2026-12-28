@@ -1,0 +1,220 @@
+{
+  "mode": "paper_sizing_replay_only",
+  "base_commit": "9c3ff25ca1e00ab2c494b6537d4ea648cb84415a",
+  "source_event_count": 285,
+  "source_last_event_utc": "2026-12-28T07:39:06+00:00",
+  "source_sha256": "91391b55e44a62bf7bf6cd7d82c8ddc875bbef9c287803847c9ba3118caabaee",
+  "historical_diagnostic": {
+    "start_utc": "2026-12-24T23:00:00+00:00",
+    "end_exclusive_utc": null,
+    "cash_observations": 38,
+    "portfolios": {
+      "Original": {
+        "initial_eur": "20",
+        "allocation_pct": "2.00",
+        "realized_equity_eur": "19.98676677",
+        "cash_benchmark_eur": "20",
+        "net_eur": "-0.01323323",
+        "return_pct": "-0.0661661500",
+        "realized_drawdown_pct": "0.07274491080242486695767140822",
+        "closed_trades": 4,
+        "winning_trades": 1,
+        "max_daily_gross_loss_eur": "0.00969118",
+        "daily_loss_1pct_breach": false,
+        "cumulative_gross_loss_5pct_breach": false,
+        "open_position_not_marked": false,
+        "open_budget_eur": null,
+        "trades": [
+          {
+            "pair": "SOLEUR",
+            "opened": "2026-12-25T09:35:30+00:00",
+            "closed": "2026-12-25T10:46:56+00:00",
+            "size_eur": "0.40",
+            "net_eur": "0.00131671"
+          },
+          {
+            "pair": "ETHEUR",
+            "opened": "2026-12-25T14:22:11+00:00",
+            "closed": "2026-12-25T14:57:10+00:00",
+            "size_eur": "0.40",
+            "net_eur": "-0.00470704"
+          },
+          {
+            "pair": "ETHEUR",
+            "opened": "2026-12-25T15:41:38+00:00",
+            "closed": "2026-12-25T16:51:08+00:00",
+            "size_eur": "0.39",
+            "net_eur": "-0.00015172"
+          },
+          {
+            "pair": "SOLEUR",
+            "opened": "2026-12-27T20:13:59+00:00",
+            "closed": "2026-12-28T00:03:53+00:00",
+            "size_eur": "0.39",
+            "net_eur": "-0.00969118"
+          }
+        ]
+      },
+      "XL": {
+        "initial_eur": "100",
+        "allocation_pct": "2.00",
+        "realized_equity_eur": "99.93282431",
+        "cash_benchmark_eur": "100",
+        "net_eur": "-0.06717569",
+        "return_pct": "-0.0671756900",
+        "realized_drawdown_pct": "0.07375440432716303819236647882",
+        "closed_trades": 4,
+        "winning_trades": 1,
+        "max_daily_gross_loss_eur": "0.04944986",
+        "daily_loss_1pct_breach": false,
+        "cumulative_gross_loss_5pct_breach": false,
+        "open_position_not_marked": false,
+        "open_budget_eur": null,
+        "trades": [
+          {
+            "pair": "SOLEUR",
+            "opened": "2026-12-25T09:35:30+00:00",
+            "closed": "2026-12-25T10:46:56+00:00",
+            "size_eur": "2.00",
+            "net_eur": "0.00658357"
+          },
+          {
+            "pair": "ETHEUR",
+            "opened": "2026-12-25T14:22:11+00:00",
+            "closed": "2026-12-25T14:57:10+00:00",
+            "size_eur": "2.00",
+            "net_eur": "-0.02353521"
+          },
+          {
+            "pair": "ETHEUR",
+            "opened": "2026-12-25T15:41:38+00:00",
+            "closed": "2026-12-25T16:51:08+00:00",
+            "size_eur": "1.99",
+            "net_eur": "-0.00077419"
+          },
+          {
+            "pair": "SOLEUR",
+            "opened": "2026-12-27T20:13:59+00:00",
+            "closed": "2026-12-28T00:03:53+00:00",
+            "size_eur": "1.99",
+            "net_eur": "-0.04944986"
+          }
+        ]
+      },
+      "Flex": {
+        "initial_eur": "100",
+        "allocation_pct": "10.00",
+        "realized_equity_eur": "99.66311200",
+        "cash_benchmark_eur": "100",
+        "net_eur": "-0.33688800",
+        "return_pct": "-0.33688800",
+        "realized_drawdown_pct": "0.3696841380039149058979318588",
+        "closed_trades": 4,
+        "winning_trades": 1,
+        "max_daily_gross_loss_eur": "0.24824329",
+        "daily_loss_1pct_breach": false,
+        "cumulative_gross_loss_5pct_breach": false,
+        "open_position_not_marked": false,
+        "open_budget_eur": null,
+        "trades": [
+          {
+            "pair": "SOLEUR",
+            "opened": "2026-12-25T09:35:30+00:00",
+            "closed": "2026-12-25T10:46:56+00:00",
+            "size_eur": "10.00",
+            "net_eur": "0.03291783"
+          },
+          {
+            "pair": "ETHEUR",
+            "opened": "2026-12-25T14:22:11+00:00",
+            "closed": "2026-12-25T14:57:10+00:00",
+            "size_eur": "10.00",
+            "net_eur": "-0.11767605"
+          },
+          {
+            "pair": "ETHEUR",
+            "opened": "2026-12-25T15:41:38+00:00",
+            "closed": "2026-12-25T16:51:08+00:00",
+            "size_eur": "9.99",
+            "net_eur": "-0.00388649"
+          },
+          {
+            "pair": "SOLEUR",
+            "opened": "2026-12-27T20:13:59+00:00",
+            "closed": "2026-12-28T00:03:53+00:00",
+            "size_eur": "9.99",
+            "net_eur": "-0.24824329"
+          }
+        ]
+      }
+    }
+  },
+  "prospective_locked": {
+    "start_utc": "2026-12-28T11:00:00+00:00",
+    "end_exclusive_utc": "2027-01-04T11:00:00+00:00",
+    "cash_observations": 0,
+    "portfolios": {
+      "Original": {
+        "initial_eur": "20",
+        "allocation_pct": "2.00",
+        "realized_equity_eur": "20",
+        "cash_benchmark_eur": "20",
+        "net_eur": "0",
+        "return_pct": "0",
+        "realized_drawdown_pct": "0",
+        "closed_trades": 0,
+        "winning_trades": 0,
+        "max_daily_gross_loss_eur": "0",
+        "daily_loss_1pct_breach": false,
+        "cumulative_gross_loss_5pct_breach": false,
+        "open_position_not_marked": false,
+        "open_budget_eur": null,
+        "trades": []
+      },
+      "XL": {
+        "initial_eur": "100",
+        "allocation_pct": "2.00",
+        "realized_equity_eur": "100",
+        "cash_benchmark_eur": "100",
+        "net_eur": "0",
+        "return_pct": "0",
+        "realized_drawdown_pct": "0",
+        "closed_trades": 0,
+        "winning_trades": 0,
+        "max_daily_gross_loss_eur": "0",
+        "daily_loss_1pct_breach": false,
+        "cumulative_gross_loss_5pct_breach": false,
+        "open_position_not_marked": false,
+        "open_budget_eur": null,
+        "trades": []
+      },
+      "Flex": {
+        "initial_eur": "100",
+        "allocation_pct": "10.00",
+        "realized_equity_eur": "100",
+        "cash_benchmark_eur": "100",
+        "net_eur": "0",
+        "return_pct": "0",
+        "realized_drawdown_pct": "0",
+        "closed_trades": 0,
+        "winning_trades": 0,
+        "max_daily_gross_loss_eur": "0",
+        "daily_loss_1pct_breach": false,
+        "cumulative_gross_loss_5pct_breach": false,
+        "open_position_not_marked": false,
+        "open_budget_eur": null,
+        "trades": []
+      }
+    }
+  },
+  "limitations": [
+    "Recorded Forward entries/exits only; no independent signals.",
+    "Historical diagnostic is retrospective; not evidence of prospective profitability.",
+    "Prospective window fixed; no backdating/reset. Pre-window entries excluded.",
+    "Observed ask/bid and assumed 0.3% fee each side; no extra slippage or venue minimum.",
+    "Reinvested realized P&L, no Treasury reserves or payouts.",
+    "Risk caps are proportional diagnostic flags, not vetoes. No intraperiod marking.",
+    "Open positions are unmarked; end-exclusive window excludes later exits.",
+    "No network/orders or changes to Forward. Re-run manually on newer unmodified ledger."
+  ]
+}
