@@ -1,6 +1,6 @@
 {
   "mode": "probability_research_only",
-  "updated": 1798480650,
+  "updated": 1798537534,
   "status": "completed",
   "limitations": [
     "Kraken BTC/USD proxy, not actual market settlement reference",
@@ -9,99 +9,99 @@
     "Independent identical steps are a simplifying assumption"
   ],
   "candles": 720,
-  "first": 1798437420,
-  "last": 1798480560,
+  "first": 1798494300,
+  "last": 1798537440,
   "models": {
     "60": {
       "predictions": 131,
-      "brier": 0.27105301813896554,
+      "brier": 0.2687503769658722,
       "baseline_brier": 0.25,
       "beats_coinflip": false,
       "calibration": [
         {
           "bin": 1,
-          "count": 3,
-          "predicted": 0.1749245339421114,
-          "observed": 0.6666666666666666
+          "count": 1,
+          "predicted": 0.13284305916022446,
+          "observed": 1.0
         },
         {
           "bin": 2,
-          "count": 2,
-          "predicted": 0.21936489773133683,
-          "observed": 0.0
+          "count": 6,
+          "predicted": 0.2819918760427091,
+          "observed": 0.3333333333333333
         },
         {
           "bin": 3,
-          "count": 15,
-          "predicted": 0.3630235166596452,
-          "observed": 0.6
+          "count": 23,
+          "predicted": 0.35165867680447993,
+          "observed": 0.6086956521739131
         },
         {
           "bin": 4,
-          "count": 57,
-          "predicted": 0.4402996638427562,
-          "observed": 0.45614035087719296
+          "count": 35,
+          "predicted": 0.4337506103980718,
+          "observed": 0.4
         },
         {
           "bin": 5,
-          "count": 34,
-          "predicted": 0.5398580512959552,
-          "observed": 0.4117647058823529
+          "count": 49,
+          "predicted": 0.5423972495797755,
+          "observed": 0.5918367346938775
         },
         {
           "bin": 6,
-          "count": 15,
-          "predicted": 0.635003907963134,
-          "observed": 0.4666666666666667
+          "count": 13,
+          "predicted": 0.6417324324964601,
+          "observed": 0.5384615384615384
         },
         {
           "bin": 7,
-          "count": 2,
-          "predicted": 0.704607656720243,
+          "count": 3,
+          "predicted": 0.7184688781026024,
           "observed": 0.0
         },
         {
           "bin": 8,
-          "count": 3,
-          "predicted": 0.8554417139369588,
-          "observed": 0.6666666666666666
+          "count": 1,
+          "predicted": 0.8125,
+          "observed": 0.0
         }
       ],
       "latest": [
         {
           "index": 665,
-          "probability_up": 0.46977903745731064,
+          "probability_up": 0.5,
           "actual_up": 0
         },
         {
           "index": 670,
-          "probability_up": 0.4396837553792634,
+          "probability_up": 0.5,
           "actual_up": 1
         },
         {
           "index": 675,
-          "probability_up": 0.46977903745731064,
-          "actual_up": 0
+          "probability_up": 0.5901609516817315,
+          "actual_up": 1
         },
         {
           "index": 680,
-          "probability_up": 0.5302209625426895,
+          "probability_up": 0.5901609516817315,
           "actual_up": 1
         },
         {
           "index": 685,
-          "probability_up": 0.8320112601313255,
-          "actual_up": 1
+          "probability_up": 0.6196317609977328,
+          "actual_up": 0
         },
         {
           "index": 690,
-          "probability_up": 0.8671569408397755,
+          "probability_up": 0.5901609516817315,
           "actual_up": 0
         },
         {
           "index": 695,
-          "probability_up": 0.5603162446207364,
-          "actual_up": 0
+          "probability_up": 0.5302209625426895,
+          "actual_up": 1
         },
         {
           "index": 700,
@@ -110,39 +110,45 @@
         },
         {
           "index": 705,
-          "probability_up": 0.5,
-          "actual_up": 1
+          "probability_up": 0.5901609516817315,
+          "actual_up": 0
         },
         {
           "index": 710,
-          "probability_up": 0.46977903745731064,
+          "probability_up": 0.5901609516817315,
           "actual_up": 0
         }
       ]
     },
     "120": {
       "predictions": 119,
-      "brier": 0.25835022424670057,
+      "brier": 0.25471423302403073,
       "baseline_brier": 0.25,
       "beats_coinflip": false,
       "calibration": [
         {
           "bin": 3,
-          "count": 2,
-          "predicted": 0.39335876395224695,
-          "observed": 0.5
+          "count": 25,
+          "predicted": 0.3545372673908975,
+          "observed": 0.44
         },
         {
           "bin": 4,
-          "count": 60,
-          "predicted": 0.44715264586654874,
-          "observed": 0.5333333333333333
+          "count": 49,
+          "predicted": 0.4503020702095552,
+          "observed": 0.4897959183673469
         },
         {
           "bin": 5,
-          "count": 57,
-          "predicted": 0.5330852095284352,
-          "observed": 0.38596491228070173
+          "count": 41,
+          "predicted": 0.5470634347935943,
+          "observed": 0.5609756097560976
+        },
+        {
+          "bin": 6,
+          "count": 4,
+          "predicted": 0.6178215224032813,
+          "observed": 0.25
         }
       ],
       "latest": [
@@ -153,119 +159,125 @@
         },
         {
           "index": 670,
-          "probability_up": 0.4387005890403492,
+          "probability_up": 0.42349923576092,
           "actual_up": 1
         },
         {
           "index": 675,
-          "probability_up": 0.46928431625347594,
-          "actual_up": 0
+          "probability_up": 0.4387005890403492,
+          "actual_up": 1
         },
         {
           "index": 680,
-          "probability_up": 0.4846339008534208,
+          "probability_up": 0.4387005890403492,
           "actual_up": 1
         },
         {
           "index": 685,
-          "probability_up": 0.5,
-          "actual_up": 1
+          "probability_up": 0.46928431625347594,
+          "actual_up": 0
         },
         {
           "index": 690,
-          "probability_up": 0.5,
+          "probability_up": 0.45396773410685337,
           "actual_up": 0
         },
         {
           "index": 695,
-          "probability_up": 0.4846339008534208,
-          "actual_up": 0
+          "probability_up": 0.42349923576092,
+          "actual_up": 1
         },
         {
           "index": 700,
-          "probability_up": 0.46928431625347594,
+          "probability_up": 0.4387005890403492,
           "actual_up": 1
         },
         {
           "index": 705,
-          "probability_up": 0.45396773410685337,
-          "actual_up": 1
+          "probability_up": 0.46928431625347594,
+          "actual_up": 0
         },
         {
           "index": 710,
-          "probability_up": 0.45396773410685337,
+          "probability_up": 0.4846339008534208,
           "actual_up": 0
         }
       ]
     },
     "240": {
       "predictions": 95,
-      "brier": 0.2565000429082725,
+      "brier": 0.2560843620497564,
       "baseline_brier": 0.25,
       "beats_coinflip": false,
       "calibration": [
         {
+          "bin": 3,
+          "count": 10,
+          "predicted": 0.3857315878583516,
+          "observed": 0.7
+        },
+        {
           "bin": 4,
-          "count": 52,
-          "predicted": 0.4717364178225147,
-          "observed": 0.5769230769230769
+          "count": 48,
+          "predicted": 0.45740120282608676,
+          "observed": 0.5
         },
         {
           "bin": 5,
-          "count": 43,
-          "predicted": 0.5081054731929092,
-          "observed": 0.3023255813953488
+          "count": 37,
+          "predicted": 0.5205052972440711,
+          "observed": 0.40540540540540543
         }
       ],
       "latest": [
         {
           "index": 665,
-          "probability_up": 0.4458853504119339,
+          "probability_up": 0.3924931105142378,
           "actual_up": 0
         },
         {
           "index": 670,
-          "probability_up": 0.43819692370544,
+          "probability_up": 0.3849661894579554,
           "actual_up": 1
         },
         {
           "index": 675,
-          "probability_up": 0.4535885444625605,
-          "actual_up": 0
+          "probability_up": 0.40763262644211673,
+          "actual_up": 1
         },
         {
           "index": 680,
-          "probability_up": 0.4535885444625605,
+          "probability_up": 0.40763262644211673,
           "actual_up": 1
         },
         {
           "index": 685,
-          "probability_up": 0.4458853504119339,
-          "actual_up": 1
+          "probability_up": 0.40763262644211673,
+          "actual_up": 0
         },
         {
           "index": 690,
-          "probability_up": 0.4535885444625605,
+          "probability_up": 0.40763262644211673,
           "actual_up": 0
         },
         {
           "index": 695,
-          "probability_up": 0.4458853504119339,
-          "actual_up": 0
+          "probability_up": 0.40763262644211673,
+          "actual_up": 1
         },
         {
           "index": 700,
-          "probability_up": 0.43819692370544,
+          "probability_up": 0.40004926871575175,
           "actual_up": 1
         },
         {
           "index": 705,
-          "probability_up": 0.4228727344696408,
-          "actual_up": 1
+          "probability_up": 0.41524113479580993,
+          "actual_up": 0
         },
         {
           "index": 710,
-          "probability_up": 0.4305253566142212,
+          "probability_up": 0.40763262644211673,
           "actual_up": 0
         }
       ]
@@ -273,7 +285,7 @@
   },
   "prospective": {
     "mode": "prospective_probability_only",
-    "updated": 1798480650,
+    "updated": 1798537534,
     "source": "Kraken XBT/USD minute close",
     "horizon_seconds": 300,
     "models": {
@@ -316,7 +328,7 @@
     },
     "resolved_rounds": 14,
     "pending_rounds": 1,
-    "expired_rounds": 0,
+    "expired_rounds": 1,
     "review_threshold": 30,
     "automatic_promotion": false,
     "real_orders": false,

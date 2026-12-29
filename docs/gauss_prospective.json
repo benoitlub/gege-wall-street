@@ -3,8 +3,8 @@
   "mode": "prospective_probability_only",
   "source": "Kraken XBT/USD minute close",
   "horizon_seconds": 300,
-  "last_origin": 1798480620,
-  "updated": 1798480650,
+  "last_origin": 1798537500,
+  "updated": 1798537534,
   "rounds": {
     "1798202820": {
       "origin": 1798202820,
@@ -346,10 +346,32 @@
         "240": 0.22936999463054286,
         "coinflip": 0.29510167236327534
       },
+      "status": "expired",
+      "resolved_at": 1798537534,
+      "reason": "exact_target_candle_unavailable"
+    },
+    "1798537500": {
+      "origin": 1798537500,
+      "issued_at": 1798537534,
+      "target": 1798537800,
+      "spot": 48598.4,
+      "forecasts": {
+        "60": 0.4396837553792634,
+        "120": 0.46928431625347594,
+        "240": 0.40004926871575175,
+        "coinflip": 0.5,
+        "ensemble": 0.4543768954722258
+      },
+      "weights": {
+        "60": 0.27334711578747994,
+        "120": 0.20218121721870194,
+        "240": 0.22936999463054286,
+        "coinflip": 0.29510167236327534
+      },
       "status": "pending"
     }
   },
-  "expired": 0,
+  "expired": 1,
   "scores": {
     "60": {
       "n": 14,

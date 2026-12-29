@@ -1,16 +1,24 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1798480651,
+  "updated": 1798537534,
   "sources": {
     "forward": "fresh",
     "swarm": "fresh",
     "evolution": "fresh",
-    "copy_radar": "fresh",
-    "copy_memory": "fresh",
+    "copy_radar": "stale",
+    "copy_memory": "stale",
     "copy_hunter": "fresh",
     "quantum_gauss": "fresh"
   },
   "tasks": [
+    {
+      "owner": "copy_radar",
+      "reason": "stale_report"
+    },
+    {
+      "owner": "copy_memory",
+      "reason": "stale_report"
+    },
     {
       "owner": "Memory",
       "reason": "verified_complete_wallet_history_required"

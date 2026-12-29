@@ -1,12 +1,12 @@
 {
-  "updated": 1798480651,
+  "updated": 1798537534,
   "mode": "research_only",
   "agents": {
     "Radar": {
       "source": "forward",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798477191,
+      "data_at": 1798536273,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -15,25 +15,17 @@
       "learning": {
         "status": "paper_execution_observed",
         "metric": "realized independent paper ledger",
-        "capital_eur": 19.75937371,
-        "data_at": 1798477191,
-        "closed": 48,
+        "capital_eur": 19.74941532,
+        "data_at": 1798536273,
+        "closed": 50,
         "predictive_skill": "not_evaluated",
         "note": "Accounting result does not measure forecast skill."
       }
     },
     "Sonar": {
       "source": "copy_radar",
-      "status": "observed",
+      "status": "stale",
       "authority": "research_only",
-      "data_at": 1798477316,
-      "source_status": "observing",
-      "errors": [],
-      "evidence": {
-        "checked_pools": 4,
-        "rpc_calls": 18,
-        "mode": "discovery_only"
-      },
       "learning": {
         "status": "not_evaluated",
         "predictive_skill": "not_evaluated",
@@ -42,14 +34,8 @@
     },
     "Early Bird": {
       "source": "early_bird",
-      "status": "observed",
+      "status": "stale",
       "authority": "research_only",
-      "data_at": 1798477170,
-      "source_status": null,
-      "errors": {},
-      "evidence": {
-        "mode": "observation_only"
-      },
       "learning": {
         "status": "not_evaluated",
         "predictive_skill": "not_evaluated",
@@ -63,7 +49,7 @@
       "learning": {
         "status": "historical_only",
         "metric": "historical cost-adjusted research",
-        "data_at": "2026-12-28T11:49:50.282833+00:00",
+        "data_at": "2026-12-29T03:01:40.539292+00:00",
         "research_candidates": 0,
         "predictive_skill": "not_evaluated"
       }
@@ -81,7 +67,7 @@
       "learning": {
         "status": "prospective_trials_observed",
         "metric": "frozen prospective genes",
-        "data_at": 1798480650,
+        "data_at": 1798537534,
         "trials": 21,
         "positive_trials": 0,
         "trial_closures": 6,
@@ -103,7 +89,7 @@
       "source": "quantum_gauss",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798480650,
+      "data_at": 1798537534,
       "source_status": "completed",
       "errors": {},
       "evidence": {
@@ -114,7 +100,7 @@
         "metric": "Brier loss on frozen future observations",
         "predictive_skill": "collecting",
         "mode": "prospective_probability_only",
-        "updated": 1798480650,
+        "updated": 1798537534,
         "source": "Kraken XBT/USD minute close",
         "horizon_seconds": 300,
         "models": {
@@ -157,7 +143,7 @@
         },
         "resolved_rounds": 14,
         "pending_rounds": 1,
-        "expired_rounds": 0,
+        "expired_rounds": 1,
         "review_threshold": 30,
         "automatic_promotion": false,
         "real_orders": false,
@@ -184,7 +170,7 @@
       "source": "copy_hunter",
       "status": "blocked",
       "authority": "research_only",
-      "data_at": 1798480650,
+      "data_at": 1798537533,
       "source_status": "blocked_missing_verified_feed",
       "errors": {},
       "evidence": {
@@ -202,7 +188,7 @@
       "source": "prospective_genes",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798480650,
+      "data_at": 1798537534,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -211,7 +197,7 @@
       "learning": {
         "status": "validation_review",
         "metric": "prospective candidate review",
-        "data_at": 1798480650,
+        "data_at": 1798537534,
         "under_review": 0,
         "rejected": 0,
         "testing": 21,
@@ -222,7 +208,7 @@
       "source": "swarm",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798480650,
+      "data_at": 1798536273,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -232,10 +218,10 @@
       "learning": {
         "status": "paper_trials_observed",
         "metric": "independent paper trials",
-        "data_at": 1798480650,
+        "data_at": 1798536273,
         "trials": 216,
         "positive_trials": 1,
-        "trial_closures": 16885,
+        "trial_closures": 17176,
         "review_candidates": [],
         "best": {
           "strategy": "SOLEUR:breakout:20:0.01",
@@ -253,6 +239,8 @@
       "status": "veto",
       "reason": "Research adapters cannot authorize orders",
       "blockers": [
+        "Sonar",
+        "Early Bird",
         "Sherlock",
         "Cortex",
         "Copy Hunter"
@@ -267,6 +255,8 @@
       "status": "abstain",
       "reason": "No independently validated executable consensus",
       "blockers": [
+        "Sonar",
+        "Early Bird",
         "Sherlock",
         "Cortex",
         "Copy Hunter"

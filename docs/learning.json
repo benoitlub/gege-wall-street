@@ -1,23 +1,23 @@
 {
   "mode": "research_learning_only",
-  "updated": 1798480651,
+  "updated": 1798537534,
   "roles": {
     "Radar": {
       "status": "paper_execution_observed",
       "metric": "realized independent paper ledger",
-      "capital_eur": 19.75937371,
-      "data_at": 1798477191,
-      "closed": 48,
+      "capital_eur": 19.74941532,
+      "data_at": 1798536273,
+      "closed": 50,
       "predictive_skill": "not_evaluated",
       "note": "Accounting result does not measure forecast skill."
     },
     "Comptable": {
       "status": "paper_trials_observed",
       "metric": "independent paper trials",
-      "data_at": 1798480650,
+      "data_at": 1798536273,
       "trials": 216,
       "positive_trials": 1,
-      "trial_closures": 16885,
+      "trial_closures": 17176,
       "review_candidates": [],
       "best": {
         "strategy": "SOLEUR:breakout:20:0.01",
@@ -33,7 +33,7 @@
     "Darwin": {
       "status": "prospective_trials_observed",
       "metric": "frozen prospective genes",
-      "data_at": 1798480650,
+      "data_at": 1798537534,
       "trials": 21,
       "positive_trials": 0,
       "trial_closures": 6,
@@ -53,7 +53,7 @@
     "Sceptique": {
       "status": "validation_review",
       "metric": "prospective candidate review",
-      "data_at": 1798480650,
+      "data_at": 1798537534,
       "under_review": 0,
       "rejected": 0,
       "testing": 21,
@@ -62,7 +62,7 @@
     "Sherlock": {
       "status": "historical_only",
       "metric": "historical cost-adjusted research",
-      "data_at": "2026-12-28T11:49:50.282833+00:00",
+      "data_at": "2026-12-29T03:01:40.539292+00:00",
       "research_candidates": 0,
       "predictive_skill": "not_evaluated"
     },
@@ -71,7 +71,7 @@
       "metric": "Brier loss on frozen future observations",
       "predictive_skill": "collecting",
       "mode": "prospective_probability_only",
-      "updated": 1798480650,
+      "updated": 1798537534,
       "source": "Kraken XBT/USD minute close",
       "horizon_seconds": 300,
       "models": {
@@ -114,7 +114,7 @@
       },
       "resolved_rounds": 14,
       "pending_rounds": 1,
-      "expired_rounds": 0,
+      "expired_rounds": 1,
       "review_threshold": 30,
       "automatic_promotion": false,
       "real_orders": false,
