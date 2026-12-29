@@ -1,15 +1,15 @@
 {
   "mode": "research_only",
-  "updated": 1798458585,
+  "updated": 1798543057,
   "assets": {
     "XBTEUR": {
       "archived_exclusions": 0,
-      "tested": 461,
+      "tested": 463,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.03660126275732001
+          "best_training_score": -0.03728498229687194
         },
         {
           "generation": 2,
@@ -18,17 +18,17 @@
         },
         {
           "generation": 3,
-          "unique": 178,
+          "unique": 184,
           "best_training_score": -0.018297165465766874
         },
         {
           "generation": 4,
-          "unique": 221,
+          "unique": 226,
           "best_training_score": -0.018297165465766874
         },
         {
           "generation": 5,
-          "unique": 259,
+          "unique": 264,
           "best_training_score": -0.018297165465766874
         },
         {
@@ -38,59 +38,59 @@
         },
         {
           "generation": 7,
-          "unique": 334,
-          "best_training_score": -0.014205286676664208
+          "unique": 327,
+          "best_training_score": -0.018297165465766874
         },
         {
           "generation": 8,
-          "unique": 357,
-          "best_training_score": -0.014205286676664208
+          "unique": 351,
+          "best_training_score": -0.018297165465766874
         },
         {
           "generation": 9,
-          "unique": 387,
-          "best_training_score": -0.014205286676664208
+          "unique": 383,
+          "best_training_score": -0.018297165465766874
         },
         {
           "generation": 10,
-          "unique": 416,
-          "best_training_score": -0.014205286676664208
+          "unique": 415,
+          "best_training_score": -0.018297165465766874
         },
         {
           "generation": 11,
           "unique": 440,
-          "best_training_score": -0.014205286676664208
+          "best_training_score": -0.018297165465766874
         },
         {
           "generation": 12,
-          "unique": 461,
-          "best_training_score": -0.014205286676664208
+          "unique": 463,
+          "best_training_score": -0.018297165465766874
         }
       ],
       "genome": [
-        "breakout",
-        40,
+        "reversal",
+        10,
         0.01,
-        "both",
-        "calm"
+        "short",
+        "volatile"
       ],
       "training": {
-        "equity": 20.010367193680963,
-        "drawdown": 0.0006143120089406873,
-        "closed": 11,
+        "equity": 20.00084099875336,
+        "drawdown": 0.0004784541054781988,
+        "closed": 10,
         "wins": 5
       },
       "validation": {
-        "equity": 19.997552791244104,
-        "drawdown": 0.00012236043779478845,
-        "closed": 2,
+        "equity": 20.0,
+        "drawdown": 0,
+        "closed": 0,
         "wins": 0
       },
       "holdout": {
-        "equity": 19.98823918620967,
-        "drawdown": 0.0007526603706716761,
-        "closed": 3,
-        "wins": 1
+        "equity": 20.0,
+        "drawdown": 0,
+        "closed": 0,
+        "wins": 0
       },
       "candidate": false,
       "decision": "cash",
@@ -102,66 +102,66 @@
     },
     "ETHEUR": {
       "archived_exclusions": 0,
-      "tested": 478,
+      "tested": 486,
       "generations": [
         {
           "generation": 1,
           "unique": 64,
-          "best_training_score": -0.04609960490662246
+          "best_training_score": -0.03898942899417435
         },
         {
           "generation": 2,
-          "unique": 135,
+          "unique": 131,
           "best_training_score": -0.03234988555130247
         },
         {
           "generation": 3,
-          "unique": 185,
+          "unique": 183,
           "best_training_score": -0.03234988555130247
         },
         {
           "generation": 4,
-          "unique": 229,
+          "unique": 225,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 5,
-          "unique": 269,
+          "unique": 266,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 6,
-          "unique": 306,
+          "unique": 307,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 7,
-          "unique": 340,
+          "unique": 343,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 8,
-          "unique": 371,
+          "unique": 380,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 9,
-          "unique": 403,
+          "unique": 413,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 10,
-          "unique": 430,
+          "unique": 439,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 11,
-          "unique": 456,
+          "unique": 466,
           "best_training_score": -0.03145928540043297
         },
         {
           "generation": 12,
-          "unique": 478,
+          "unique": 486,
           "best_training_score": -0.03145928540043297
         }
       ],
@@ -170,25 +170,25 @@
         30,
         0.0025,
         "long",
-        "calm"
+        "all"
       ],
       "training": {
-        "equity": 19.98099732375568,
-        "drawdown": 0.0009501338122159808,
+        "equity": 19.989682912010412,
+        "drawdown": 0.0007963764649081551,
         "closed": 13,
-        "wins": 3
-      },
-      "validation": {
-        "equity": 19.98350532042457,
-        "drawdown": 0.001116273401087664,
-        "closed": 12,
         "wins": 4
       },
+      "validation": {
+        "equity": 19.971122113088764,
+        "drawdown": 0.001735253109226953,
+        "closed": 15,
+        "wins": 5
+      },
       "holdout": {
-        "equity": 19.972042727355984,
-        "drawdown": 0.001470220222798746,
-        "closed": 10,
-        "wins": 2
+        "equity": 19.984426505523874,
+        "drawdown": 0.0007786747238063274,
+        "closed": 7,
+        "wins": 1
       },
       "candidate": false,
       "decision": "cash",
@@ -224,22 +224,22 @@
         },
         {
           "generation": 5,
-          "unique": 264,
+          "unique": 263,
           "best_training_score": -0.039128155919664565
         },
         {
           "generation": 6,
-          "unique": 296,
+          "unique": 295,
           "best_training_score": -0.030268548708808574
         },
         {
           "generation": 7,
-          "unique": 337,
+          "unique": 333,
           "best_training_score": -0.030268548708808574
         },
         {
           "generation": 8,
-          "unique": 366,
+          "unique": 364,
           "best_training_score": -0.030268548708808574
         },
         {
@@ -249,12 +249,12 @@
         },
         {
           "generation": 10,
-          "unique": 424,
+          "unique": 423,
           "best_training_score": -0.030268548708808574
         },
         {
           "generation": 11,
-          "unique": 446,
+          "unique": 445,
           "best_training_score": -0.030268548708808574
         },
         {
@@ -277,16 +277,16 @@
         "wins": 4
       },
       "validation": {
-        "equity": 19.995805956225333,
-        "drawdown": 0.00020970218873339608,
-        "closed": 1,
-        "wins": 0
+        "equity": 19.985913054182387,
+        "drawdown": 0.000704347290880647,
+        "closed": 3,
+        "wins": 1
       },
       "holdout": {
-        "equity": 19.990105022958716,
-        "drawdown": 0.0005743877904959005,
-        "closed": 2,
-        "wins": 1
+        "equity": 20.0,
+        "drawdown": 0,
+        "closed": 0,
+        "wins": 0
       },
       "candidate": false,
       "decision": "cash",
