@@ -1,24 +1,16 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1798537534,
+  "updated": 1798565763,
   "sources": {
     "forward": "fresh",
     "swarm": "fresh",
     "evolution": "fresh",
-    "copy_radar": "stale",
-    "copy_memory": "stale",
+    "copy_radar": "fresh",
+    "copy_memory": "fresh",
     "copy_hunter": "fresh",
     "quantum_gauss": "fresh"
   },
   "tasks": [
-    {
-      "owner": "copy_radar",
-      "reason": "stale_report"
-    },
-    {
-      "owner": "copy_memory",
-      "reason": "stale_report"
-    },
     {
       "owner": "Memory",
       "reason": "verified_complete_wallet_history_required"
@@ -41,11 +33,11 @@
       "source": "Darwin",
       "pair": "XBTEUR",
       "genome": [
-        "breakout",
-        40,
+        "reversal",
+        10,
         0.01,
-        "both",
-        "calm"
+        "short",
+        "volatile"
       ],
       "status": "exploratory_prospective_test"
     },
@@ -57,7 +49,7 @@
         30,
         0.0025,
         "long",
-        "calm"
+        "all"
       ],
       "status": "exploratory_prospective_test"
     },
