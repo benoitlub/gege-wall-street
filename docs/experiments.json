@@ -414,7 +414,42 @@
       "pair": "SOLEUR",
       "family": "momentum",
       "cutoff": 1797980400,
-      "status": "pending"
+      "status": "completed",
+      "results": {
+        "original": {
+          "initial": 20.0,
+          "final": 17.89704669709476,
+          "net_return": -0.10514766514526208,
+          "max_drawdown": 0.10907246002663551,
+          "executions": 28
+        },
+        "filtered": {
+          "initial": 20.0,
+          "final": 17.89704669709476,
+          "net_return": -0.10514766514526208,
+          "max_drawdown": 0.10907246002663551,
+          "executions": 28
+        },
+        "cash": {
+          "initial": 20.0,
+          "final": 20.0,
+          "net_return": 0.0,
+          "max_drawdown": 0.0,
+          "executions": 0
+        },
+        "buy_hold": {
+          "initial": 20.0,
+          "final": 19.998588005252643,
+          "net_return": -7.059973736789349e-05,
+          "max_drawdown": 0.0610634648370495,
+          "executions": 2
+        }
+      },
+      "decision": "reject_or_insufficient_trades",
+      "validated": false,
+      "threshold_hourly_volatility": 0.015,
+      "first": 1797984000,
+      "last": 1798585200
     },
     {
       "pair": "SOLEUR",
@@ -430,7 +465,7 @@
     }
   ],
   "mode": "research_only",
-  "updated": "2026-12-29T22:15:25.365032+00:00",
+  "updated": "2026-12-30T06:42:06.133383+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
