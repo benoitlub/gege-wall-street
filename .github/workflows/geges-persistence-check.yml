@@ -26,13 +26,24 @@ jobs:
           python - <<'PY'
           import json
           from pathlib import Path
+          from prospective_learning import summary, load_state
           a=json.loads(Path('/tmp/geges-first.json').read_text())['agents']
           b=json.loads(Path('docs/twelve_geges_memory.json').read_text())['agents']
+          report=json.loads(Path('docs/learning.json').read_text())
+          ledger=Path('docs/gauss_prospective.json')
+          expected_gauss=summary(load_state(ledger))['models']['ensemble']['status'] if ledger.exists() else 'not_evaluated'
           assert len(a)==len(b)==12
+          assert set(a)==set(b)==set(report['roles'])
+          assert report['real_orders'] is report['paper_orders'] is report['automatic_promotion'] is False
           for role in a:
               assert b[role]['observations'][:-1]==a[role]['observations'][-167:]
               assert b[role]['observations'][-1]['at']>a[role]['observations'][-1]['at']
-              assert b[role]['predictive_skill']=='not_evaluated'
+              # Availability never creates predictive skill. Only Gauss has a scored frozen ledger.
+              expected=expected_gauss if role=='Gauss' else 'not_evaluated'
+              assert report['roles'][role]['predictive_skill']==expected, role
+              assert b[role]['predictive_skill']==expected, role
+              assert b[role]['learning']==report['roles'][role], role
+              assert b[role]['availability_samples']==sum(x['status']=='observed' for x in b[role]['observations']), role
           print('12 memories persisted across two processes')
           PY
       - uses: actions/upload-artifact@v4
