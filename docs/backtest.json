@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-30T16:14:11.680917+00:00",
+  "timestamp": "2026-12-30T22:11:40.084363+00:00",
   "mode": "historical_research_only",
   "interval_minutes": 60,
   "assets": {
     "XBTEUR": {
       "candles": 720,
-      "first": 1796054400,
-      "last": 1798642800,
+      "first": 1796076000,
+      "last": 1798664400,
       "spot": {
         "momentum": {
           "initial": 20.0,
-          "final": 16.71606257152083,
-          "net_return": -0.16419687142395856,
-          "max_drawdown": 0.16419687142395856,
+          "final": 16.54750920092879,
+          "net_return": -0.17262453995356053,
+          "max_drawdown": 0.17262453995356053,
           "executions": 42
         },
         "reversal": {
@@ -24,10 +24,10 @@
         },
         "breakout": {
           "initial": 20.0,
-          "final": 17.869929701122818,
-          "net_return": -0.10650351494385912,
-          "max_drawdown": 0.10650351494385912,
-          "executions": 28
+          "final": 17.71948870450467,
+          "net_return": -0.11402556477476655,
+          "max_drawdown": 0.11402556477476655,
+          "executions": 30
         },
         "cash": {
           "initial": 20.0,
@@ -38,8 +38,8 @@
         },
         "buy_hold": {
           "initial": 20.0,
-          "final": 21.70870495253352,
-          "net_return": 0.08543524762667598,
+          "final": 21.84332076818284,
+          "net_return": 0.09216603840914184,
           "max_drawdown": 0.04697073849652911,
           "executions": 2
         }
@@ -47,11 +47,11 @@
       "directional_hypothetical": {
         "adaptive": {
           "initial": 20.0,
-          "final": 18.7293809646794,
-          "net_return": -0.06353095176602996,
-          "max_drawdown": 0.07194849119115088,
-          "executions": 16,
-          "adverse_bars": 25,
+          "final": 18.687861515156012,
+          "net_return": -0.06560692424219938,
+          "max_drawdown": 0.0706466427240835,
+          "executions": 14,
+          "adverse_bars": 24,
           "liquidated": false,
           "short_enabled": true,
           "model": "hypothetical_constant_notional_per_bar",
@@ -63,9 +63,9 @@
         },
         "long": {
           "initial": 20.0,
-          "final": 21.708509313684978,
-          "net_return": 0.0854254656842488,
-          "max_drawdown": 0.04697073849652933,
+          "final": 21.843123916176584,
+          "net_return": 0.09215619580882928,
+          "max_drawdown": 0.04697073849652911,
           "executions": 2,
           "adverse_bars": 98,
           "liquidated": false,
@@ -79,9 +79,9 @@
         },
         "short": {
           "initial": 20.0,
-          "final": 17.698248659946824,
-          "net_return": -0.11508756700265876,
-          "max_drawdown": 0.12663200657702067,
+          "final": 17.587412990776624,
+          "net_return": -0.12062935046116885,
+          "max_drawdown": 0.12542317236156708,
           "executions": 2,
           "adverse_bars": 118,
           "liquidated": false,
@@ -130,25 +130,25 @@
           },
           {
             "strategy": "buy_hold",
-            "score": -0.008506229366382234,
-            "net_return": 0.08543524762667598,
+            "score": -0.0017754385839163778,
+            "net_return": 0.09216603840914184,
             "max_drawdown": 0.04697073849652911,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
             "strategy": "breakout",
-            "score": -0.31951054483157737,
-            "net_return": -0.10650351494385912,
-            "max_drawdown": 0.10650351494385912,
-            "executions": 28,
+            "score": -0.34207669432429966,
+            "net_return": -0.11402556477476655,
+            "max_drawdown": 0.11402556477476655,
+            "executions": 30,
             "eligible_for_further_research": false
           },
           {
             "strategy": "momentum",
-            "score": -0.49259061427187567,
-            "net_return": -0.16419687142395856,
-            "max_drawdown": 0.16419687142395856,
+            "score": -0.5178736198606816,
+            "net_return": -0.17262453995356053,
+            "max_drawdown": 0.17262453995356053,
             "executions": 42,
             "eligible_for_further_research": false
           }
@@ -174,25 +174,25 @@
           },
           {
             "strategy": "long",
-            "score": -0.008516011308809857,
-            "net_return": 0.0854254656842488,
-            "max_drawdown": 0.04697073849652933,
+            "score": -0.0017852811842289373,
+            "net_return": 0.09215619580882928,
+            "max_drawdown": 0.04697073849652911,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
             "strategy": "adaptive",
-            "score": -0.20742793414833172,
-            "net_return": -0.06353095176602996,
-            "max_drawdown": 0.07194849119115088,
-            "executions": 16,
+            "score": -0.20690020969036638,
+            "net_return": -0.06560692424219938,
+            "max_drawdown": 0.0706466427240835,
+            "executions": 14,
             "eligible_for_further_research": false
           },
           {
             "strategy": "short",
-            "score": -0.3683515801567001,
-            "net_return": -0.11508756700265876,
-            "max_drawdown": 0.12663200657702067,
+            "score": -0.371475695184303,
+            "net_return": -0.12062935046116885,
+            "max_drawdown": 0.12542317236156708,
             "executions": 2,
             "eligible_for_further_research": false
           }
@@ -209,13 +209,13 @@
     },
     "ETHEUR": {
       "candles": 720,
-      "first": 1796054400,
-      "last": 1798642800,
+      "first": 1796076000,
+      "last": 1798664400,
       "spot": {
         "momentum": {
           "initial": 20.0,
-          "final": 17.628711631365185,
-          "net_return": -0.1185644184317407,
+          "final": 17.555345090202614,
+          "net_return": -0.12223274548986929,
           "max_drawdown": 0.13327459988730295,
           "executions": 36
         },
@@ -228,9 +228,9 @@
         },
         "breakout": {
           "initial": 20.0,
-          "final": 17.464328893713468,
-          "net_return": -0.1267835553143266,
-          "max_drawdown": 0.1267835553143266,
+          "final": 17.39164647474545,
+          "net_return": -0.1304176762627275,
+          "max_drawdown": 0.1304176762627275,
           "executions": 30
         },
         "cash": {
@@ -242,8 +242,8 @@
         },
         "buy_hold": {
           "initial": 20.0,
-          "final": 21.397389246181135,
-          "net_return": 0.06986946230905677,
+          "final": 21.31542543244163,
+          "net_return": 0.06577127162208152,
           "max_drawdown": 0.049288010414176076,
           "executions": 2
         }
@@ -251,11 +251,11 @@
       "directional_hypothetical": {
         "adaptive": {
           "initial": 20.0,
-          "final": 17.45187991493017,
-          "net_return": -0.12740600425349147,
-          "max_drawdown": 0.12980224493009673,
+          "final": 17.21475498711807,
+          "net_return": -0.13926225064409647,
+          "max_drawdown": 0.13926225064409647,
           "executions": 22,
-          "adverse_bars": 41,
+          "adverse_bars": 40,
           "liquidated": false,
           "short_enabled": true,
           "model": "hypothetical_constant_notional_per_bar",
@@ -267,9 +267,9 @@
         },
         "long": {
           "initial": 20.0,
-          "final": 21.397196412909757,
-          "net_return": 0.0698598206454879,
-          "max_drawdown": 0.049288010414175853,
+          "final": 21.31523333782816,
+          "net_return": 0.06576166689140805,
+          "max_drawdown": 0.049288010414175076,
           "executions": 2,
           "adverse_bars": 99,
           "liquidated": false,
@@ -283,9 +283,9 @@
         },
         "short": {
           "initial": 20.0,
-          "final": 17.956614903303425,
-          "net_return": -0.10216925483482875,
-          "max_drawdown": 0.11348827875715184,
+          "final": 18.024443410829093,
+          "net_return": -0.0987778294585453,
+          "max_drawdown": 0.11348827875715228,
           "executions": 2,
           "adverse_bars": 117,
           "liquidated": false,
@@ -334,26 +334,26 @@
           },
           {
             "strategy": "buy_hold",
-            "score": -0.028706558519295378,
-            "net_return": 0.06986946230905677,
+            "score": -0.032804749206270634,
+            "net_return": 0.06577127162208152,
             "max_drawdown": 0.049288010414176076,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
-            "strategy": "breakout",
-            "score": -0.38035066594297984,
-            "net_return": -0.1267835553143266,
-            "max_drawdown": 0.1267835553143266,
-            "executions": 30,
+            "strategy": "momentum",
+            "score": -0.3887819452644752,
+            "net_return": -0.12223274548986929,
+            "max_drawdown": 0.13327459988730295,
+            "executions": 36,
             "eligible_for_further_research": false
           },
           {
-            "strategy": "momentum",
-            "score": -0.3851136182063466,
-            "net_return": -0.1185644184317407,
-            "max_drawdown": 0.13327459988730295,
-            "executions": 36,
+            "strategy": "breakout",
+            "score": -0.39125302878818247,
+            "net_return": -0.1304176762627275,
+            "max_drawdown": 0.1304176762627275,
+            "executions": 30,
             "eligible_for_further_research": false
           }
         ],
@@ -378,25 +378,25 @@
           },
           {
             "strategy": "long",
-            "score": -0.028716200182863805,
-            "net_return": 0.0698598206454879,
-            "max_drawdown": 0.049288010414175853,
+            "score": -0.0328143539369421,
+            "net_return": 0.06576166689140805,
+            "max_drawdown": 0.049288010414175076,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
             "strategy": "short",
-            "score": -0.3291458123491324,
-            "net_return": -0.10216925483482875,
-            "max_drawdown": 0.11348827875715184,
+            "score": -0.32575438697284986,
+            "net_return": -0.0987778294585453,
+            "max_drawdown": 0.11348827875715228,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
             "strategy": "adaptive",
-            "score": -0.38701049411368493,
-            "net_return": -0.12740600425349147,
-            "max_drawdown": 0.12980224493009673,
+            "score": -0.4177867519322894,
+            "net_return": -0.13926225064409647,
+            "max_drawdown": 0.13926225064409647,
             "executions": 22,
             "eligible_for_further_research": false
           }
@@ -413,22 +413,22 @@
     },
     "SOLEUR": {
       "candles": 720,
-      "first": 1796054400,
-      "last": 1798642800,
+      "first": 1796076000,
+      "last": 1798664400,
       "spot": {
         "momentum": {
           "initial": 20.0,
-          "final": 16.326002745513122,
-          "net_return": -0.1836998627243439,
-          "max_drawdown": 0.1836998627243439,
+          "final": 16.23922385069289,
+          "net_return": -0.1880388074653554,
+          "max_drawdown": 0.1880388074653554,
           "executions": 44
         },
         "reversal": {
           "initial": 20.0,
-          "final": 20.0,
-          "net_return": 0.0,
-          "max_drawdown": 0.0,
-          "executions": 0
+          "final": 19.930661895984823,
+          "net_return": -0.003466905200758874,
+          "max_drawdown": 0.005982041910185587,
+          "executions": 2
         },
         "breakout": {
           "initial": 20.0,
@@ -446,20 +446,20 @@
         },
         "buy_hold": {
           "initial": 20.0,
-          "final": 20.821070163143112,
-          "net_return": 0.041053508157155694,
-          "max_drawdown": 0.06106346483704972,
+          "final": 20.616121012865186,
+          "net_return": 0.030806050643259253,
+          "max_drawdown": 0.06106346483704961,
           "executions": 2
         }
       },
       "directional_hypothetical": {
         "adaptive": {
           "initial": 20.0,
-          "final": 17.353606492832593,
-          "net_return": -0.1323196753583703,
-          "max_drawdown": 0.14002965296186443,
+          "final": 17.236515357369232,
+          "net_return": -0.13817423213153845,
+          "max_drawdown": 0.13817423213153845,
           "executions": 18,
-          "adverse_bars": 33,
+          "adverse_bars": 32,
           "liquidated": false,
           "short_enabled": true,
           "model": "hypothetical_constant_notional_per_bar",
@@ -471,11 +471,11 @@
         },
         "long": {
           "initial": 20.0,
-          "final": 20.820882523659332,
-          "net_return": 0.0410441261829666,
-          "max_drawdown": 0.06106346483704894,
+          "final": 20.61593522038312,
+          "net_return": 0.03079676101915596,
+          "max_drawdown": 0.0610634648370495,
           "executions": 2,
-          "adverse_bars": 106,
+          "adverse_bars": 105,
           "liquidated": false,
           "short_enabled": true,
           "model": "hypothetical_constant_notional_per_bar",
@@ -487,11 +487,11 @@
         },
         "short": {
           "initial": 20.0,
-          "final": 18.43271558558364,
-          "net_return": -0.07836422072081795,
-          "max_drawdown": 0.1015868956381516,
+          "final": 18.615702139480753,
+          "net_return": -0.0692148930259624,
+          "max_drawdown": 0.10158689563815237,
           "executions": 2,
-          "adverse_bars": 109,
+          "adverse_bars": 110,
           "liquidated": false,
           "short_enabled": true,
           "model": "hypothetical_constant_notional_per_bar",
@@ -521,14 +521,6 @@
       "darwin_spot": {
         "ranking": [
           {
-            "strategy": "reversal",
-            "score": 0.0,
-            "net_return": 0.0,
-            "max_drawdown": 0.0,
-            "executions": 0,
-            "eligible_for_further_research": false
-          },
-          {
             "strategy": "cash",
             "score": 0.0,
             "net_return": 0.0,
@@ -537,10 +529,18 @@
             "eligible_for_further_research": false
           },
           {
+            "strategy": "reversal",
+            "score": -0.015430989021130048,
+            "net_return": -0.003466905200758874,
+            "max_drawdown": 0.005982041910185587,
+            "executions": 2,
+            "eligible_for_further_research": false
+          },
+          {
             "strategy": "buy_hold",
-            "score": -0.08107342151694374,
-            "net_return": 0.041053508157155694,
-            "max_drawdown": 0.06106346483704972,
+            "score": -0.09132087903083996,
+            "net_return": 0.030806050643259253,
+            "max_drawdown": 0.06106346483704961,
             "executions": 2,
             "eligible_for_further_research": false
           },
@@ -554,9 +554,9 @@
           },
           {
             "strategy": "momentum",
-            "score": -0.5510995881730317,
-            "net_return": -0.1836998627243439,
-            "max_drawdown": 0.1836998627243439,
+            "score": -0.5641164223960662,
+            "net_return": -0.1880388074653554,
+            "max_drawdown": 0.1880388074653554,
             "executions": 44,
             "eligible_for_further_research": false
           }
@@ -582,25 +582,25 @@
           },
           {
             "strategy": "long",
-            "score": -0.08108280349113128,
-            "net_return": 0.0410441261829666,
-            "max_drawdown": 0.06106346483704894,
+            "score": -0.09133016865494303,
+            "net_return": 0.03079676101915596,
+            "max_drawdown": 0.0610634648370495,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
             "strategy": "short",
-            "score": -0.28153801199712114,
-            "net_return": -0.07836422072081795,
-            "max_drawdown": 0.1015868956381516,
+            "score": -0.27238868430226715,
+            "net_return": -0.0692148930259624,
+            "max_drawdown": 0.10158689563815237,
             "executions": 2,
             "eligible_for_further_research": false
           },
           {
             "strategy": "adaptive",
-            "score": -0.41237898128209916,
-            "net_return": -0.1323196753583703,
-            "max_drawdown": 0.14002965296186443,
+            "score": -0.41452269639461536,
+            "net_return": -0.13817423213153845,
+            "max_drawdown": 0.13817423213153845,
             "executions": 18,
             "eligible_for_further_research": false
           }
