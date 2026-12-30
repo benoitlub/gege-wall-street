@@ -2445,40 +2445,47 @@
       "price": 55.8,
       "signal": 0,
       "action": "cash"
+    },
+    {
+      "pair": "SOLEUR",
+      "timestamp": 1798599551,
+      "price": 55.87,
+      "signal": 0,
+      "action": "cash"
     }
   ],
-  "last": 1798584552,
+  "last": 1798599551,
   "position": null,
   "observations": {
     "XBTEUR": {
-      "bid": 45253.2,
-      "ask": 45253.3,
-      "score": -0.006819225372977189,
+      "bid": 45336.8,
+      "ask": 45339.2,
+      "score": -0.00046615888500722846,
       "signal": 0,
-      "candle_at": 1798581600,
-      "data_at": 1798584551,
-      "collected_at": 1798584551
+      "candle_at": 1798596000,
+      "data_at": 1798599551,
+      "collected_at": 1798599551
     },
     "ETHEUR": {
-      "bid": 1444.96,
-      "ask": 1445.13,
-      "score": -0.009224217459029793,
+      "bid": 1452.43,
+      "ask": 1452.56,
+      "score": -0.001622453151923664,
       "signal": 0,
-      "candle_at": 1798581600,
-      "data_at": 1798584552,
-      "collected_at": 1798584552
+      "candle_at": 1798596000,
+      "data_at": 1798599551,
+      "collected_at": 1798599551
     },
     "SOLEUR": {
-      "bid": 55.79,
-      "ask": 55.8,
-      "score": -0.005723688917507297,
+      "bid": 55.86,
+      "ask": 55.87,
+      "score": 0.000841946867778498,
       "signal": 0,
-      "candle_at": 1798581600,
-      "data_at": 1798584552,
-      "collected_at": 1798584552
+      "candle_at": 1798596000,
+      "data_at": 1798599551,
+      "collected_at": 1798599551
     }
   },
-  "observed_at": 1798584552,
+  "observed_at": 1798599551,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -2492,133 +2499,8 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1798584552,
+    "timestamp": 1798599551,
     "candidates": [
-      {
-        "address": "EvJvZwQ7kMtmeVR6qyTNLfU9Zji1d69Yt4veMgaYpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "6jQc5gPrhEQwQFztyvhNMTdJABNmdzYVWu95cKaVpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "3C8UW8bKui6pvow7k62e1BDVeSmTPpq39nue5okvpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "4CntWZjD2BEbqNuqAeVriTv8PhuRT3RQiQtVFhoTpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "3PmHqRt4trxaW43C9ZWsayu2ceBdtdtDBpLhaeofpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "2Pe4VPiPGRaznKb4bJPCcz5K9pXhU7GB4YY7FToeofeR",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "HGzBcTN2CSZUSLbMxELjzz53vkPqHrGz99wN1Yn1pump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "9nu476w6Dt6fnxqMUpAT3kPE41QcKSR5gZiie77Zpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "BYmCLSsv9kSpDX6KAMKcfULo5z2aAhZX1BgdJjj2fYvc",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "7pvTkBUVr4ubQs6owhELEae53jXZcKMuSJkSWfEnpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "9VMo8AnnCUtpF8UJLswK79wRdK5N7EBodBvAua9ppump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "Grq4VwKNmYBHhay3Zq6Xcs12ALrCZC33x4qHKSsdpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "8LCkjZuqDJMt2KsVHwTjHJEzkXqwf98F2KGNk7F3pump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "2thMpTR9yHixm31cZigRffpLyccvhU9B19QCKioqBryK",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "Cv1wSqNg8L5PxDrdUV85Z7xPDCgYeGwDj49xG4BpYAWE",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "7qA88brwKDj29wfUvvJFn5xD5xBnzmz2p3hvfjqKpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "B6HPizALK4hdZcdVta6oZPTJH67Kgk6UCVrvhxe1pump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "HMtKRnSNNNytqjYrW46DbBD8pHhuD13osr5jMA6mpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "6xsghHvAe5a6NAcCriVsyeWbDYoHn9xNsx4sGfVwpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "3eQRA8aSJSUSpAi3ERT1DpaUpbzGqmoXLReDbBPgtxsv",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "5LtyufBm7UZiqURbKRNPSHjTBvtRjgF1kXuHxLGBpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "9QjeTY2GMZrFswdjrkSBNK8KxeFi4p5CNExN7r2zpump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "shitwBX8trhKjHWoi2LcQjYmjHV1uQiVZoDCkBQSdR7",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "2BK97foTcR57c1io3QKMvydzFYFoKyNgQmWxVEXgETCH",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
-      {
-        "address": "HF9q2my2WfM7HP8k7s2sX8fGrgcQvjbrsqCTZCW4pump",
-        "decision": "skip",
-        "reason": "Security or AI evidence incomplete"
-      },
       {
         "address": "717ydTUNUsCTjksiLBdFS7G28ibtx2QqdcKSNUsJpump",
         "decision": "skip",
@@ -2983,23 +2865,146 @@
         "address": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
         "decision": "skip",
         "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "HGvXN3ext7uXVAZEe1R9MvXQnSbh74YL6jGKz8acpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "FeFTFZAeQNMLHDzuGpWHUzfey87nbxbuxkY2Q1khbond",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "Cb6aro3dt6axTgqrYogMHsHHDf7stCfPLovMxpJ5pump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "FiR2sj3Y7Bee5Yej5TkDKD5FfYn6kDUBM5sxJy5upump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "9CXkNLZuLMCtnuVRpAQ1apWiEYUAC8QSx3h7HGKopump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "D2VzHA4exKjtGdS2o4UHJzTPHhCoKdLVDEkFjMLPDqs7",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "8Zw5QeV6uhjSqp7Wngu6sKXAH3KE3jRJxU3n5Kpfpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "GStktw8W5raASsbC3bh5h4sqeSgpCP5XTWTv96vopump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "G6PTsJo7EjJysfRkUgwBRpixLRUCSa4QSosPhZ2Apump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "5hA6zSNjFJpYHskw5Nrf73d99q1rNV38iEWfAS3tpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "4J3pGYYtoUv6eXfk3mN9t2mKxB3draV3fYLtNxW2pump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "BQbQpzYiRkUFCAr4nA5CeRAFQEL1eFPXRGY9Shimpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "GKKRM2KXhtybeimnkHTRk9AyY5tfK8Cwj5LKw1z2cWm9",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "C7nrqmtKYWGM5ZUqgitxDvP4zGcjjZaJ5TMZR6Btpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "5cR3u3ax99cVMWmkRBGHByueAhPaLohU2La6qzuBpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "C29tJH12Szo6bCCeRvbXecsk9wNofcAsQW1As6Rspump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "8z55XXNPSr6XDAuEyDgaVYgqvMmeVAgpTexAXLGzpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "6khVD5sUsCn4n7VFgyQGtBkfKVj4QmXPC8qXtRrhpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "DHcsQ1J38XspZSDnUgiXvASdUKGt7BSDiMj9QU1vpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "8UZ98KASE4x9QaUZFiT1hM6EdPjjRP96zCDYwxapump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "BJ8X5b9HjN3oinCupfNRyCJR7NQYKtZkGdPnK6m5pump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "3SqUDibFnXK9NFiqYeeXn85nYacYGSSSTi5EoyRdBZ4K",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "BTRjU8Z8cAxaWgeC9j2wbFtZMJ1eBcmFDXAjwmXqpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "12XJCbYGnbKjBM9WmYFpioDdGA9TTPJzt8HYqiyKpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
+      },
+      {
+        "address": "4W4tVm9EFc4aqDu7HxcDKqVNfNogsrVrLX2WY3ozpump",
+        "decision": "skip",
+        "reason": "Security or AI evidence incomplete"
       }
     ],
     "approved_orders": 0
   },
   "desk_audit": [
-    {
-      "version": 1,
-      "timestamp": 1796892821,
-      "mode": "paper_only",
-      "decision": "reject",
-      "stages": [
-        {
-          "role": "Scout",
-          "passed": false
-        }
-      ]
-    },
     {
       "version": 1,
       "timestamp": 1796927529,
@@ -6571,60 +6576,72 @@
           "passed": false
         }
       ]
+    },
+    {
+      "version": 1,
+      "timestamp": 1798599551,
+      "mode": "paper_only",
+      "decision": "reject",
+      "stages": [
+        {
+          "role": "Scout",
+          "passed": false
+        }
+      ]
     }
   ],
   "collection": {
     "version": 1,
-    "attempted_at": 1798584552,
-    "last_success_at": 1798584552,
+    "attempted_at": 1798599551,
+    "last_success_at": 1798599551,
     "status": "ok",
     "assets": {
       "XBTEUR": {
         "status": "ok",
-        "last_success_at": 1798584551,
-        "data_at": 1798584551,
-        "age_seconds": 1
+        "last_success_at": 1798599551,
+        "data_at": 1798599551,
+        "age_seconds": 0
       },
       "ETHEUR": {
         "status": "ok",
-        "last_success_at": 1798584552,
-        "data_at": 1798584552,
+        "last_success_at": 1798599551,
+        "data_at": 1798599551,
         "age_seconds": 0
       },
       "SOLEUR": {
         "status": "ok",
-        "last_success_at": 1798584552,
-        "data_at": 1798584552,
+        "last_success_at": 1798599551,
+        "data_at": 1798599551,
         "age_seconds": 0
       }
     },
     "last_valid": {
       "XBTEUR": {
-        "bid": 45253.2,
-        "ask": 45253.3,
-        "score": -0.006819225372977189,
+        "bid": 45336.8,
+        "ask": 45339.2,
+        "score": -0.00046615888500722846,
         "signal": 0,
-        "candle_at": 1798581600,
-        "data_at": 1798584551,
-        "collected_at": 1798584551
+        "candle_at": 1798596000,
+        "data_at": 1798599551,
+        "collected_at": 1798599551
       },
       "ETHEUR": {
-        "bid": 1444.96,
-        "ask": 1445.13,
-        "score": -0.009224217459029793,
+        "bid": 1452.43,
+        "ask": 1452.56,
+        "score": -0.001622453151923664,
         "signal": 0,
-        "candle_at": 1798581600,
-        "data_at": 1798584552,
-        "collected_at": 1798584552
+        "candle_at": 1798596000,
+        "data_at": 1798599551,
+        "collected_at": 1798599551
       },
       "SOLEUR": {
-        "bid": 55.79,
-        "ask": 55.8,
-        "score": -0.005723688917507297,
+        "bid": 55.86,
+        "ask": 55.87,
+        "score": 0.000841946867778498,
         "signal": 0,
-        "candle_at": 1798581600,
-        "data_at": 1798584552,
-        "collected_at": 1798584552
+        "candle_at": 1798596000,
+        "data_at": 1798599551,
+        "collected_at": 1798599551
       }
     }
   },
@@ -6636,18 +6653,18 @@
   "shadow_skeptic": {
     "version": 1,
     "mode": "paper_shadow_only",
-    "timestamp": 1798584552,
-    "timestamp_utc": "2026-12-29T22:49:12+00:00",
+    "timestamp": 1798599551,
+    "timestamp_utc": "2026-12-30T02:59:11+00:00",
     "desk_decision": "reject",
     "entries": {
       "XBTEUR": {
-        "candle_closed_at": "2026-12-29T22:00:00+00:00",
-        "quote_at": "2026-12-29T22:49:11+00:00",
+        "candle_closed_at": "2026-12-30T02:00:00+00:00",
+        "quote_at": "2026-12-30T02:59:11+00:00",
         "economics": {
           "assumed_fee_each_side_pct": "0.300",
-          "spread_pct_of_ask": 0.000221,
-          "immediate_net_pct": -0.598425,
-          "hypothetical_adverse_bid": "33939.975",
+          "spread_pct_of_ask": 0.005293,
+          "immediate_net_pct": -0.603467,
+          "hypothetical_adverse_bid": "34004.400",
           "hypothetical_adverse_net_pct": -25.448654,
           "hypothetical_target": null,
           "reward_to_risk": null
@@ -6656,13 +6673,13 @@
         "reason": "no_positive_paper_entry_signal"
       },
       "ETHEUR": {
-        "candle_closed_at": "2026-12-29T22:00:00+00:00",
-        "quote_at": "2026-12-29T22:49:12+00:00",
+        "candle_closed_at": "2026-12-30T02:00:00+00:00",
+        "quote_at": "2026-12-30T02:59:11+00:00",
         "economics": {
           "assumed_fee_each_side_pct": "0.300",
-          "spread_pct_of_ask": 0.011764,
-          "immediate_net_pct": -0.609899,
-          "hypothetical_adverse_bid": "1083.8475",
+          "spread_pct_of_ask": 0.00895,
+          "immediate_net_pct": -0.607102,
+          "hypothetical_adverse_bid": "1089.4200",
           "hypothetical_adverse_net_pct": -25.448654,
           "hypothetical_target": null,
           "reward_to_risk": null
@@ -6671,13 +6688,13 @@
         "reason": "no_positive_paper_entry_signal"
       },
       "SOLEUR": {
-        "candle_closed_at": "2026-12-29T22:00:00+00:00",
-        "quote_at": "2026-12-29T22:49:12+00:00",
+        "candle_closed_at": "2026-12-30T02:00:00+00:00",
+        "quote_at": "2026-12-30T02:59:11+00:00",
         "economics": {
           "assumed_fee_each_side_pct": "0.300",
-          "spread_pct_of_ask": 0.017921,
-          "immediate_net_pct": -0.616019,
-          "hypothetical_adverse_bid": "41.850",
+          "spread_pct_of_ask": 0.017899,
+          "immediate_net_pct": -0.615997,
+          "hypothetical_adverse_bid": "41.9025",
           "hypothetical_adverse_net_pct": -25.448654,
           "hypothetical_target": null,
           "reward_to_risk": null
@@ -6688,60 +6705,6 @@
     }
   },
   "shadow_skeptic_history": [
-    {
-      "version": 1,
-      "mode": "paper_shadow_only",
-      "timestamp": 1797976530,
-      "timestamp_utc": "2026-12-22T21:55:30+00:00",
-      "desk_decision": "reject",
-      "entries": {
-        "XBTEUR": {
-          "candle_closed_at": "2026-12-22T21:00:00+00:00",
-          "quote_at": "2026-12-22T21:55:30+00:00",
-          "economics": {
-            "assumed_fee_each_side_pct": "0.300",
-            "spread_pct_of_ask": 0.030255,
-            "immediate_net_pct": -0.628279,
-            "hypothetical_adverse_bid": "33713.475",
-            "hypothetical_adverse_net_pct": -25.448654,
-            "hypothetical_target": null,
-            "reward_to_risk": null
-          },
-          "verdict": "SKIP",
-          "reason": "no_positive_paper_entry_signal"
-        },
-        "ETHEUR": {
-          "candle_closed_at": "2026-12-22T21:00:00+00:00",
-          "quote_at": "2026-12-22T21:55:30+00:00",
-          "economics": {
-            "assumed_fee_each_side_pct": "0.300",
-            "spread_pct_of_ask": 0.053132,
-            "immediate_net_pct": -0.65102,
-            "hypothetical_adverse_bid": "1086.9075",
-            "hypothetical_adverse_net_pct": -25.448654,
-            "hypothetical_target": null,
-            "reward_to_risk": null
-          },
-          "verdict": "SKIP",
-          "reason": "no_positive_paper_entry_signal"
-        },
-        "SOLEUR": {
-          "candle_closed_at": "2026-12-22T21:00:00+00:00",
-          "quote_at": "2026-12-22T21:55:30+00:00",
-          "economics": {
-            "assumed_fee_each_side_pct": "0.300",
-            "spread_pct_of_ask": 0.017479,
-            "immediate_net_pct": -0.61558,
-            "hypothetical_adverse_bid": "42.9075",
-            "hypothetical_adverse_net_pct": -25.448654,
-            "hypothetical_target": null,
-            "reward_to_risk": null
-          },
-          "verdict": "SKIP",
-          "reason": "no_positive_paper_entry_signal"
-        }
-      }
-    },
     {
       "version": 1,
       "mode": "paper_shadow_only",
@@ -12127,6 +12090,60 @@
             "spread_pct_of_ask": 0.017921,
             "immediate_net_pct": -0.616019,
             "hypothetical_adverse_bid": "41.850",
+            "hypothetical_adverse_net_pct": -25.448654,
+            "hypothetical_target": null,
+            "reward_to_risk": null
+          },
+          "verdict": "SKIP",
+          "reason": "no_positive_paper_entry_signal"
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mode": "paper_shadow_only",
+      "timestamp": 1798599551,
+      "timestamp_utc": "2026-12-30T02:59:11+00:00",
+      "desk_decision": "reject",
+      "entries": {
+        "XBTEUR": {
+          "candle_closed_at": "2026-12-30T02:00:00+00:00",
+          "quote_at": "2026-12-30T02:59:11+00:00",
+          "economics": {
+            "assumed_fee_each_side_pct": "0.300",
+            "spread_pct_of_ask": 0.005293,
+            "immediate_net_pct": -0.603467,
+            "hypothetical_adverse_bid": "34004.400",
+            "hypothetical_adverse_net_pct": -25.448654,
+            "hypothetical_target": null,
+            "reward_to_risk": null
+          },
+          "verdict": "SKIP",
+          "reason": "no_positive_paper_entry_signal"
+        },
+        "ETHEUR": {
+          "candle_closed_at": "2026-12-30T02:00:00+00:00",
+          "quote_at": "2026-12-30T02:59:11+00:00",
+          "economics": {
+            "assumed_fee_each_side_pct": "0.300",
+            "spread_pct_of_ask": 0.00895,
+            "immediate_net_pct": -0.607102,
+            "hypothetical_adverse_bid": "1089.4200",
+            "hypothetical_adverse_net_pct": -25.448654,
+            "hypothetical_target": null,
+            "reward_to_risk": null
+          },
+          "verdict": "SKIP",
+          "reason": "no_positive_paper_entry_signal"
+        },
+        "SOLEUR": {
+          "candle_closed_at": "2026-12-30T02:00:00+00:00",
+          "quote_at": "2026-12-30T02:59:11+00:00",
+          "economics": {
+            "assumed_fee_each_side_pct": "0.300",
+            "spread_pct_of_ask": 0.017899,
+            "immediate_net_pct": -0.615997,
+            "hypothetical_adverse_bid": "41.9025",
             "hypothetical_adverse_net_pct": -25.448654,
             "hypothetical_target": null,
             "reward_to_risk": null
