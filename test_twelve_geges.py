@@ -34,3 +34,24 @@ class TwelveTest(unittest.TestCase):
                 self.assertEqual(len(a["observations"]),168)
                 self.assertEqual(a["observations"][-1]["at"],199)
                 self.assertEqual(a["predictive_skill"],"not_evaluated")
+
+    def test_gauss_memory_reports_scored_ledger_not_availability(self):
+        from prospective_learning import new_state, summary
+
+        with tempfile.TemporaryDirectory() as d:
+            root=Path(d)
+            state=new_state()
+            (root/"gauss_prospective.json").write_text(json.dumps(state))
+            # The empty but valid frozen ledger has no resolved forecasts.
+            # Its status is collecting, not a claim of predictive skill.
+            expected=summary(state)["models"]["ensemble"]["status"]
+            self.assertEqual(expected,"collecting")
+            r=report(100000,root)
+            self.assertEqual(r["agents"]["Gauss"]["status"],"missing")
+            m=remember(r,{})
+            self.assertEqual(m["agents"]["Gauss"]["predictive_skill"],expected)
+            self.assertEqual(m["agents"]["Gauss"]["learning"],r["agents"]["Gauss"]["learning"])
+            self.assertEqual(m["agents"]["Gauss"]["availability_samples"],0)
+            for role,agent in m["agents"].items():
+                if role!="Gauss":
+                    self.assertEqual(agent["predictive_skill"],"not_evaluated")
