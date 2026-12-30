@@ -4,7 +4,10 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: concorde
+  # Concorde, Forward and Quantum Gauss share persistent paper JSON files.
+  # Keep queued work rather than replacing pending runs across workflows.
+  group: gege-paper-state-${{ github.ref }}
+  queue: max
   cancel-in-progress: false
 jobs:
   research:
@@ -12,6 +15,9 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Re-read the current branch once the shared state lock is held.
+          ref: ${{ github.ref }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
