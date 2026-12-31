@@ -1,23 +1,17 @@
 {
-  "updated": 1798700075,
+  "updated": 1798729142,
   "mode": "research_only",
   "agents": {
     "Radar": {
       "source": "forward",
-      "status": "observed",
+      "status": "stale",
       "authority": "research_only",
-      "data_at": 1798699151,
-      "source_status": null,
-      "errors": {},
-      "evidence": {
-        "mode": "paper_only"
-      },
       "learning": {
         "status": "paper_execution_observed",
         "metric": "realized independent paper ledger",
-        "capital_eur": 19.74575709,
-        "data_at": 1798699151,
-        "closed": 52,
+        "capital_eur": 19.74330987,
+        "data_at": 1798718087,
+        "closed": 53,
         "predictive_skill": "not_evaluated",
         "note": "Accounting result does not measure forecast skill."
       }
@@ -49,7 +43,7 @@
       "learning": {
         "status": "historical_only",
         "metric": "historical cost-adjusted research",
-        "data_at": "2026-12-31T06:38:54.995360+00:00",
+        "data_at": "2026-12-31T11:14:33.317727+00:00",
         "research_candidates": 0,
         "predictive_skill": "not_evaluated"
       }
@@ -58,7 +52,7 @@
       "source": "evolution",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798628128,
+      "data_at": 1798715669,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -67,7 +61,7 @@
       "learning": {
         "status": "prospective_trials_observed",
         "metric": "frozen prospective genes",
-        "data_at": 1798700074,
+        "data_at": 1798729142,
         "trials": 21,
         "positive_trials": 1,
         "trial_closures": 13,
@@ -81,7 +75,7 @@
           "research_review": false
         },
         "note": "Independent virtual trials; balances must never be added into one portfolio. Review candidates are not validated.",
-        "historical_tested": 1414,
+        "historical_tested": 1359,
         "predictive_skill": "not_evaluated"
       }
     },
@@ -89,7 +83,7 @@
       "source": "quantum_gauss",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798700074,
+      "data_at": 1798729142,
       "source_status": "completed",
       "errors": {},
       "evidence": {
@@ -100,48 +94,48 @@
         "metric": "Brier loss on frozen future observations",
         "predictive_skill": "collecting",
         "mode": "prospective_probability_only",
-        "updated": 1798700074,
+        "updated": 1798729142,
         "source": "Kraken XBT/USD minute close",
         "horizon_seconds": 300,
         "models": {
           "60": {
-            "resolved": 21,
-            "brier": 0.25897892699571345,
-            "correct_non_abstaining": 8,
+            "resolved": 22,
+            "brier": 0.25117336833537673,
+            "correct_non_abstaining": 9,
             "status": "collecting"
           },
           "120": {
-            "resolved": 21,
-            "brier": 0.2651286007934112,
-            "correct_non_abstaining": 7,
+            "resolved": 22,
+            "brier": 0.25908908144521975,
+            "correct_non_abstaining": 8,
             "status": "collecting"
           },
           "240": {
-            "resolved": 21,
-            "brier": 0.2645105141924762,
-            "correct_non_abstaining": 7,
+            "resolved": 22,
+            "brier": 0.2606155521636287,
+            "correct_non_abstaining": 8,
             "status": "collecting"
           },
           "coinflip": {
-            "resolved": 21,
+            "resolved": 22,
             "brier": 0.25,
             "correct_non_abstaining": 0,
             "status": "collecting"
           },
           "ensemble": {
-            "resolved": 21,
-            "brier": 0.2587256421500373,
-            "correct_non_abstaining": 8,
+            "resolved": 22,
+            "brier": 0.2545235304470772,
+            "correct_non_abstaining": 9,
             "status": "collecting"
           }
         },
         "weights_next": {
-          "60": 0.24856249525215982,
-          "120": 0.19198322614119762,
-          "240": 0.19703229348093051,
-          "coinflip": 0.362421985125712
+          "60": 0.292490323937547,
+          "120": 0.20646692059300298,
+          "240": 0.19305507234264668,
+          "coinflip": 0.30798768312680336
         },
-        "resolved_rounds": 21,
+        "resolved_rounds": 22,
         "pending_rounds": 1,
         "expired_rounds": 1,
         "review_threshold": 30,
@@ -170,7 +164,7 @@
       "source": "copy_hunter",
       "status": "blocked",
       "authority": "research_only",
-      "data_at": 1798700074,
+      "data_at": 1798729142,
       "source_status": "blocked_missing_verified_feed",
       "errors": {},
       "evidence": {
@@ -188,7 +182,7 @@
       "source": "prospective_genes",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798700074,
+      "data_at": 1798729142,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -197,7 +191,7 @@
       "learning": {
         "status": "validation_review",
         "metric": "prospective candidate review",
-        "data_at": 1798700074,
+        "data_at": 1798729142,
         "under_review": 0,
         "rejected": 0,
         "testing": 21,
@@ -208,7 +202,7 @@
       "source": "swarm",
       "status": "observed",
       "authority": "research_only",
-      "data_at": 1798699152,
+      "data_at": 1798729142,
       "source_status": null,
       "errors": {},
       "evidence": {
@@ -218,10 +212,10 @@
       "learning": {
         "status": "paper_trials_observed",
         "metric": "independent paper trials",
-        "data_at": 1798699152,
+        "data_at": 1798729142,
         "trials": 216,
         "positive_trials": 2,
-        "trial_closures": 18024,
+        "trial_closures": 18218,
         "review_candidates": [],
         "best": {
           "strategy": "ETHEUR:breakout:20:0.005",
@@ -239,6 +233,7 @@
       "status": "veto",
       "reason": "Research adapters cannot authorize orders",
       "blockers": [
+        "Radar",
         "Sonar",
         "Early Bird",
         "Sherlock",
@@ -255,6 +250,7 @@
       "status": "abstain",
       "reason": "No independently validated executable consensus",
       "blockers": [
+        "Radar",
         "Sonar",
         "Early Bird",
         "Sherlock",

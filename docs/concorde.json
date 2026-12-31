@@ -1,8 +1,8 @@
 {
   "mode": "research_coordination_only",
-  "updated": 1798700075,
+  "updated": 1798729142,
   "sources": {
-    "forward": "fresh",
+    "forward": "stale",
     "swarm": "fresh",
     "evolution": "fresh",
     "copy_radar": "stale",
@@ -11,6 +11,10 @@
     "quantum_gauss": "fresh"
   },
   "tasks": [
+    {
+      "owner": "forward",
+      "reason": "stale_report"
+    },
     {
       "owner": "copy_radar",
       "reason": "stale_report"
@@ -41,21 +45,9 @@
       "source": "Darwin",
       "pair": "XBTEUR",
       "genome": [
-        "reversal",
-        10,
-        0.01,
-        "short",
-        "volatile"
-      ],
-      "status": "exploratory_prospective_test"
-    },
-    {
-      "source": "Darwin",
-      "pair": "ETHEUR",
-      "genome": [
-        "breakout",
-        20,
-        0.005,
+        "trend",
+        5,
+        0.015,
         "long",
         "calm"
       ],
@@ -63,13 +55,25 @@
     },
     {
       "source": "Darwin",
+      "pair": "ETHEUR",
+      "genome": [
+        "trend",
+        10,
+        0.015,
+        "long",
+        "volatile"
+      ],
+      "status": "exploratory_prospective_test"
+    },
+    {
+      "source": "Darwin",
       "pair": "SOLEUR",
       "genome": [
-        "breakout",
-        20,
+        "trend",
+        40,
         0.005,
         "long",
-        "all"
+        "volatile"
       ],
       "status": "exploratory_prospective_test"
     }
