@@ -1,6 +1,6 @@
 {
   "mode": "historical_research_only",
-  "source_timestamp": "2026-12-31T11:14:28.815079+00:00",
+  "source_timestamp": "2026-12-31T16:29:34.246720+00:00",
   "capital_eur": 20,
   "milestones_eur": [
     20.01,
@@ -42,10 +42,10 @@
     {
       "pair": "ETHEUR",
       "strategy": "momentum",
-      "net_eur": -1.25777,
-      "closed_trades": 19,
+      "net_eur": -1.701938,
+      "closed_trades": 20,
       "drawdown": 0.11733289829056848,
-      "mean_net_eur_per_closed_trade": -0.066198,
+      "mean_net_eur_per_closed_trade": -0.085097,
       "research_candidate": false
     },
     {
@@ -67,30 +67,30 @@
       "research_candidate": false
     },
     {
-      "pair": "SOLEUR",
-      "strategy": "breakout",
-      "net_eur": -2.494948,
-      "closed_trades": 17,
-      "drawdown": 0.13405280398600106,
-      "mean_net_eur_per_closed_trade": -0.146762,
-      "research_candidate": false
-    },
-    {
       "pair": "XBTEUR",
       "strategy": "momentum",
-      "net_eur": -2.691596,
+      "net_eur": -2.887481,
       "closed_trades": 21,
-      "drawdown": 0.15536906742117262,
-      "mean_net_eur_per_closed_trade": -0.128171,
+      "drawdown": 0.14490619597472776,
+      "mean_net_eur_per_closed_trade": -0.137499,
+      "research_candidate": false
+    },
+    {
+      "pair": "SOLEUR",
+      "strategy": "breakout",
+      "net_eur": -3.355178,
+      "closed_trades": 18,
+      "drawdown": 0.17102710856733272,
+      "mean_net_eur_per_closed_trade": -0.186399,
       "research_candidate": false
     },
     {
       "pair": "SOLEUR",
       "strategy": "momentum",
-      "net_eur": -3.128395,
+      "net_eur": -3.786164,
       "closed_trades": 22,
-      "drawdown": 0.16802866578097841,
-      "mean_net_eur_per_closed_trade": -0.1422,
+      "drawdown": 0.19740180596587287,
+      "mean_net_eur_per_closed_trade": -0.172098,
       "research_candidate": false
     }
   ],
@@ -100,5 +100,5 @@
     "Mean net gain is not a win rate or proof of repeatability.",
     "Costs assumed by backtest.py; no automatic promotion."
   ],
-  "generated_at": "2026-12-31T11:14:33.317727+00:00"
+  "generated_at": "2026-12-31T16:29:35.113329+00:00"
 }
