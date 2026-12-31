@@ -140,16 +140,22 @@
           "status": "observed",
           "data_at": 1798673547,
           "source": "forward"
+        },
+        {
+          "at": 1798700075,
+          "status": "observed",
+          "data_at": 1798699151,
+          "source": "forward"
         }
       ],
-      "availability_samples": 17,
+      "availability_samples": 18,
       "predictive_skill": "not_evaluated",
       "learning": {
         "status": "paper_execution_observed",
         "metric": "realized independent paper ledger",
-        "capital_eur": 19.74752497,
-        "data_at": 1798673547,
-        "closed": 51,
+        "capital_eur": 19.74575709,
+        "data_at": 1798699151,
+        "closed": 52,
         "predictive_skill": "not_evaluated",
         "note": "Accounting result does not measure forecast skill."
       }
@@ -292,6 +298,12 @@
           "at": 1798675912,
           "status": "observed",
           "data_at": 1798673607,
+          "source": "copy_radar"
+        },
+        {
+          "at": 1798700075,
+          "status": "stale",
+          "data_at": null,
           "source": "copy_radar"
         }
       ],
@@ -442,6 +454,12 @@
           "status": "observed",
           "data_at": 1798673527,
           "source": "early_bird"
+        },
+        {
+          "at": 1798700075,
+          "status": "stale",
+          "data_at": null,
+          "source": "early_bird"
         }
       ],
       "availability_samples": 14,
@@ -591,6 +609,12 @@
           "status": "stale",
           "data_at": null,
           "source": "net_gain"
+        },
+        {
+          "at": 1798700075,
+          "status": "stale",
+          "data_at": null,
+          "source": "net_gain"
         }
       ],
       "availability_samples": 0,
@@ -598,7 +622,7 @@
       "learning": {
         "status": "historical_only",
         "metric": "historical cost-adjusted research",
-        "data_at": "2026-12-30T22:11:41.241134+00:00",
+        "data_at": "2026-12-31T06:38:54.995360+00:00",
         "research_candidates": 0,
         "predictive_skill": "not_evaluated"
       }
@@ -742,23 +766,29 @@
           "status": "observed",
           "data_at": 1798628128,
           "source": "evolution"
+        },
+        {
+          "at": 1798700075,
+          "status": "observed",
+          "data_at": 1798628128,
+          "source": "evolution"
         }
       ],
-      "availability_samples": 23,
+      "availability_samples": 24,
       "predictive_skill": "not_evaluated",
       "learning": {
         "status": "prospective_trials_observed",
         "metric": "frozen prospective genes",
-        "data_at": 1798675911,
+        "data_at": 1798700074,
         "trials": 21,
-        "positive_trials": 0,
-        "trial_closures": 8,
+        "positive_trials": 1,
+        "trial_closures": 13,
         "review_candidates": [],
         "best": {
-          "strategy": "ETHEUR:reversal:5:0.015:both:volatile",
-          "equity_eur": 20.0,
-          "net_eur": 0.0,
-          "closed": 0,
+          "strategy": "XBTEUR:breakout:40:0.01:both:calm",
+          "equity_eur": 20.0090837447953,
+          "net_eur": 0.009083744795301385,
+          "closed": 1,
           "drawdown": 0,
           "research_review": false
         },
@@ -906,57 +936,63 @@
           "status": "observed",
           "data_at": 1798675911,
           "source": "quantum_gauss"
+        },
+        {
+          "at": 1798700075,
+          "status": "observed",
+          "data_at": 1798700074,
+          "source": "quantum_gauss"
         }
       ],
-      "availability_samples": 23,
+      "availability_samples": 24,
       "predictive_skill": "collecting",
       "learning": {
         "status": "prospective_scoring",
         "metric": "Brier loss on frozen future observations",
         "predictive_skill": "collecting",
         "mode": "prospective_probability_only",
-        "updated": 1798675911,
+        "updated": 1798700074,
         "source": "Kraken XBT/USD minute close",
         "horizon_seconds": 300,
         "models": {
           "60": {
-            "resolved": 20,
-            "brier": 0.25451337590100476,
+            "resolved": 21,
+            "brier": 0.25897892699571345,
             "correct_non_abstaining": 8,
             "status": "collecting"
           },
           "120": {
-            "resolved": 20,
-            "brier": 0.26347746906326164,
+            "resolved": 21,
+            "brier": 0.2651286007934112,
             "correct_non_abstaining": 7,
             "status": "collecting"
           },
           "240": {
-            "resolved": 20,
-            "brier": 0.26238388765769477,
+            "resolved": 21,
+            "brier": 0.2645105141924762,
             "correct_non_abstaining": 7,
             "status": "collecting"
           },
           "coinflip": {
-            "resolved": 20,
+            "resolved": 21,
             "brier": 0.25,
             "correct_non_abstaining": 0,
             "status": "collecting"
           },
           "ensemble": {
-            "resolved": 20,
-            "brier": 0.25683123319303713,
+            "resolved": 21,
+            "brier": 0.2587256421500373,
             "correct_non_abstaining": 8,
             "status": "collecting"
           }
         },
         "weights_next": {
-          "60": 0.2757512288509283,
-          "120": 0.1926616204120752,
-          "240": 0.20127631072016333,
-          "coinflip": 0.3303108400168332
+          "60": 0.24856249525215982,
+          "120": 0.19198322614119762,
+          "240": 0.19703229348093051,
+          "coinflip": 0.362421985125712
         },
-        "resolved_rounds": 20,
+        "resolved_rounds": 21,
         "pending_rounds": 1,
         "expired_rounds": 1,
         "review_threshold": 30,
@@ -1110,6 +1146,12 @@
           "status": "stale",
           "data_at": null,
           "source": "cortex_local"
+        },
+        {
+          "at": 1798700075,
+          "status": "stale",
+          "data_at": null,
+          "source": "cortex_local"
         }
       ],
       "availability_samples": 0,
@@ -1258,6 +1300,12 @@
           "at": 1798675912,
           "status": "blocked",
           "data_at": 1798675911,
+          "source": "copy_hunter"
+        },
+        {
+          "at": 1798700075,
+          "status": "blocked",
+          "data_at": 1798700074,
           "source": "copy_hunter"
         }
       ],
@@ -1408,14 +1456,20 @@
           "status": "observed",
           "data_at": 1798675911,
           "source": "prospective_genes"
+        },
+        {
+          "at": 1798700075,
+          "status": "observed",
+          "data_at": 1798700074,
+          "source": "prospective_genes"
         }
       ],
-      "availability_samples": 23,
+      "availability_samples": 24,
       "predictive_skill": "not_evaluated",
       "learning": {
         "status": "validation_review",
         "metric": "prospective candidate review",
-        "data_at": 1798675911,
+        "data_at": 1798700074,
         "under_review": 0,
         "rejected": 0,
         "testing": 21,
@@ -1561,24 +1615,30 @@
           "status": "observed",
           "data_at": 1798675911,
           "source": "swarm"
+        },
+        {
+          "at": 1798700075,
+          "status": "observed",
+          "data_at": 1798699152,
+          "source": "swarm"
         }
       ],
-      "availability_samples": 23,
+      "availability_samples": 24,
       "predictive_skill": "not_evaluated",
       "learning": {
         "status": "paper_trials_observed",
         "metric": "independent paper trials",
-        "data_at": 1798675911,
+        "data_at": 1798699152,
         "trials": 216,
-        "positive_trials": 1,
-        "trial_closures": 17798,
+        "positive_trials": 2,
+        "trial_closures": 18024,
         "review_candidates": [],
         "best": {
-          "strategy": "SOLEUR:breakout:20:0.01",
-          "equity_eur": 20.002481173113566,
-          "net_eur": 0.00248117311356566,
-          "closed": 11,
-          "drawdown": 0.0020351778062722703,
+          "strategy": "ETHEUR:breakout:20:0.005",
+          "equity_eur": 20.003538436198532,
+          "net_eur": 0.0035384361985322244,
+          "closed": 28,
+          "drawdown": 0.0021036418771316345,
           "research_review": false
         },
         "note": "Independent virtual trials; balances must never be added into one portfolio. Review candidates are not validated.",
@@ -1721,6 +1781,12 @@
         },
         {
           "at": 1798675912,
+          "status": "veto",
+          "data_at": null,
+          "source": null
+        },
+        {
+          "at": 1798700075,
           "status": "veto",
           "data_at": null,
           "source": null
@@ -1870,6 +1936,12 @@
         },
         {
           "at": 1798675912,
+          "status": "abstain",
+          "data_at": null,
+          "source": null
+        },
+        {
+          "at": 1798700075,
           "status": "abstain",
           "data_at": null,
           "source": null
