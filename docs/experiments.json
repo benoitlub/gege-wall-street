@@ -455,7 +455,42 @@
       "pair": "SOLEUR",
       "family": "breakout",
       "cutoff": 1798228800,
-      "status": "pending"
+      "status": "completed",
+      "results": {
+        "original": {
+          "initial": 20.0,
+          "final": 17.77045295964048,
+          "net_return": -0.11147735201797604,
+          "max_drawdown": 0.11317831775549825,
+          "executions": 24
+        },
+        "filtered": {
+          "initial": 20.0,
+          "final": 17.77045295964048,
+          "net_return": -0.11147735201797604,
+          "max_drawdown": 0.11317831775549825,
+          "executions": 24
+        },
+        "cash": {
+          "initial": 20.0,
+          "final": 20.0,
+          "net_return": 0.0,
+          "max_drawdown": 0.0,
+          "executions": 0
+        },
+        "buy_hold": {
+          "initial": 20.0,
+          "final": 19.94287601450634,
+          "net_return": -0.002856199274683058,
+          "max_drawdown": 0.05254265923297852,
+          "executions": 2
+        }
+      },
+      "decision": "reject_or_insufficient_trades",
+      "validated": false,
+      "threshold_hourly_volatility": 0.015,
+      "first": 1798232400,
+      "last": 1798833600
     },
     {
       "pair": "XBTEUR",
@@ -471,7 +506,7 @@
     }
   ],
   "mode": "research_only",
-  "updated": "2027-01-01T12:54:12.487150+00:00",
+  "updated": "2027-01-01T22:18:30.048238+00:00",
   "limitations": [
     "Fixed seven-day prospective window; close-price proxy and assumed costs.",
     "Repeated experiments may overlap; no automatic promotion."
