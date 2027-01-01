@@ -1,11 +1,11 @@
 {
   "mode": "paper_only",
   "treasury": {
-    "capital": "19.72657686",
+    "capital": "19.72404184",
     "reserve": "0E-8",
     "payable": "0E-8",
     "paid": "0.00",
-    "deficit": "0.27342314",
+    "deficit": "0.27595816",
     "accounting_version": 2,
     "halted": false,
     "mode": "paper_only",
@@ -2635,45 +2635,53 @@
       "signal": 1,
       "action": "open",
       "budget": 0.39
+    },
+    {
+      "pair": "SOLEUR",
+      "timestamp": 1798821510,
+      "price": 57.54,
+      "signal": 0,
+      "action": "close",
+      "net": "-0.00253502",
+      "accounting_version": 2,
+      "reason": "scheduled_exit",
+      "expected_minimum_seconds": 1800,
+      "held_seconds": 13442,
+      "collection_gap": null
     }
   ],
-  "last": 1798808068,
-  "position": {
-    "pair": "SOLEUR",
-    "price": 57.57,
-    "budget": 0.39,
-    "opened": 1798808068
-  },
+  "last": 1798821510,
+  "position": null,
   "observations": {
     "XBTEUR": {
-      "bid": 46819.9,
-      "ask": 46829.3,
-      "score": 0.003210741077505519,
+      "bid": 46557.3,
+      "ask": 46566.0,
+      "score": -0.0008858288843436313,
       "signal": 0,
-      "candle_at": 1798804800,
-      "data_at": 1798808067,
-      "collected_at": 1798808067
+      "candle_at": 1798819200,
+      "data_at": 1798821510,
+      "collected_at": 1798821510
     },
     "ETHEUR": {
-      "bid": 1531.86,
-      "ask": 1532.16,
-      "score": 0.008206971502067173,
+      "bid": 1530.48,
+      "ask": 1530.87,
+      "score": 0.007845268590551013,
       "signal": 0,
-      "candle_at": 1798804800,
-      "data_at": 1798808068,
-      "collected_at": 1798808068
+      "candle_at": 1798819200,
+      "data_at": 1798821510,
+      "collected_at": 1798821510
     },
     "SOLEUR": {
-      "bid": 57.55,
+      "bid": 57.54,
       "ask": 57.57,
-      "score": 0.010161386730424216,
-      "signal": 1,
-      "candle_at": 1798804800,
-      "data_at": 1798808068,
-      "collected_at": 1798808068
+      "score": 0.007611415373309338,
+      "signal": 0,
+      "candle_at": 1798819200,
+      "data_at": 1798821510,
+      "collected_at": 1798821510
     }
   },
-  "observed_at": 1798808068,
+  "observed_at": 1798821510,
   "limitations": [
     "BTC ETH SOL spot only; observed bid/ask plus assumed 0.3% per side",
     "Single shared capital; one position at a time; strongest positive trend",
@@ -2687,7 +2695,7 @@
     "stop_loss_observed_only": true
   },
   "token_review": {
-    "timestamp": 1798808068,
+    "timestamp": 1798821510,
     "candidates": [],
     "approved_orders": 0
   },
@@ -6375,56 +6383,56 @@
   ],
   "collection": {
     "version": 1,
-    "attempted_at": 1798808068,
-    "last_success_at": 1798808068,
+    "attempted_at": 1798821510,
+    "last_success_at": 1798821510,
     "status": "ok",
     "assets": {
       "XBTEUR": {
         "status": "ok",
-        "last_success_at": 1798808067,
-        "data_at": 1798808067,
-        "age_seconds": 1
+        "last_success_at": 1798821510,
+        "data_at": 1798821510,
+        "age_seconds": 0
       },
       "ETHEUR": {
         "status": "ok",
-        "last_success_at": 1798808068,
-        "data_at": 1798808068,
+        "last_success_at": 1798821510,
+        "data_at": 1798821510,
         "age_seconds": 0
       },
       "SOLEUR": {
         "status": "ok",
-        "last_success_at": 1798808068,
-        "data_at": 1798808068,
+        "last_success_at": 1798821510,
+        "data_at": 1798821510,
         "age_seconds": 0
       }
     },
     "last_valid": {
       "XBTEUR": {
-        "bid": 46819.9,
-        "ask": 46829.3,
-        "score": 0.003210741077505519,
+        "bid": 46557.3,
+        "ask": 46566.0,
+        "score": -0.0008858288843436313,
         "signal": 0,
-        "candle_at": 1798804800,
-        "data_at": 1798808067,
-        "collected_at": 1798808067
+        "candle_at": 1798819200,
+        "data_at": 1798821510,
+        "collected_at": 1798821510
       },
       "ETHEUR": {
-        "bid": 1531.86,
-        "ask": 1532.16,
-        "score": 0.008206971502067173,
+        "bid": 1530.48,
+        "ask": 1530.87,
+        "score": 0.007845268590551013,
         "signal": 0,
-        "candle_at": 1798804800,
-        "data_at": 1798808068,
-        "collected_at": 1798808068
+        "candle_at": 1798819200,
+        "data_at": 1798821510,
+        "collected_at": 1798821510
       },
       "SOLEUR": {
-        "bid": 57.55,
+        "bid": 57.54,
         "ask": 57.57,
-        "score": 0.010161386730424216,
-        "signal": 1,
-        "candle_at": 1798804800,
-        "data_at": 1798808068,
-        "collected_at": 1798808068
+        "score": 0.007611415373309338,
+        "signal": 0,
+        "candle_at": 1798819200,
+        "data_at": 1798821510,
+        "collected_at": 1798821510
       }
     }
   },
@@ -6436,115 +6444,58 @@
   "shadow_skeptic": {
     "version": 1,
     "mode": "paper_shadow_only",
-    "timestamp": 1798808068,
-    "timestamp_utc": "2027-01-01T12:54:28+00:00",
-    "desk_decision": "approved",
+    "timestamp": 1798821510,
+    "timestamp_utc": "2027-01-01T16:38:30+00:00",
+    "desk_decision": null,
     "entries": {
       "XBTEUR": {
-        "candle_closed_at": "2027-01-01T12:00:00+00:00",
-        "quote_at": "2027-01-01T12:54:27+00:00",
+        "candle_closed_at": "2027-01-01T16:00:00+00:00",
+        "quote_at": "2027-01-01T16:38:30+00:00",
         "economics": {
           "assumed_fee_each_side_pct": "0.300",
-          "spread_pct_of_ask": 0.020073,
-          "immediate_net_pct": -0.618158,
-          "hypothetical_adverse_bid": "35121.975",
+          "spread_pct_of_ask": 0.018683,
+          "immediate_net_pct": -0.616777,
+          "hypothetical_adverse_bid": "34924.500",
           "hypothetical_adverse_net_pct": -25.448654,
           "hypothetical_target": null,
           "reward_to_risk": null
         },
         "verdict": "SKIP",
-        "reason": "no_positive_paper_entry_signal"
+        "reason": "existing_position_not_an_entry"
       },
       "ETHEUR": {
-        "candle_closed_at": "2027-01-01T12:00:00+00:00",
-        "quote_at": "2027-01-01T12:54:28+00:00",
+        "candle_closed_at": "2027-01-01T16:00:00+00:00",
+        "quote_at": "2027-01-01T16:38:30+00:00",
         "economics": {
           "assumed_fee_each_side_pct": "0.300",
-          "spread_pct_of_ask": 0.01958,
-          "immediate_net_pct": -0.617668,
-          "hypothetical_adverse_bid": "1149.1200",
+          "spread_pct_of_ask": 0.025476,
+          "immediate_net_pct": -0.623529,
+          "hypothetical_adverse_bid": "1148.1525",
           "hypothetical_adverse_net_pct": -25.448654,
           "hypothetical_target": null,
           "reward_to_risk": null
         },
         "verdict": "SKIP",
-        "reason": "no_positive_paper_entry_signal"
+        "reason": "existing_position_not_an_entry"
       },
       "SOLEUR": {
-        "candle_closed_at": "2027-01-01T12:00:00+00:00",
-        "quote_at": "2027-01-01T12:54:28+00:00",
+        "candle_closed_at": "2027-01-01T16:00:00+00:00",
+        "quote_at": "2027-01-01T16:38:30+00:00",
         "economics": {
           "assumed_fee_each_side_pct": "0.300",
-          "spread_pct_of_ask": 0.03474,
-          "immediate_net_pct": -0.632738,
+          "spread_pct_of_ask": 0.05211,
+          "immediate_net_pct": -0.650004,
           "hypothetical_adverse_bid": "43.1775",
           "hypothetical_adverse_net_pct": -25.448654,
           "hypothetical_target": null,
-          "reward_to_risk": null,
-          "paper_budget_eur": "0.39",
-          "immediate_net_eur": "-0.00246768",
-          "hypothetical_adverse_net_eur": "-0.09924975"
+          "reward_to_risk": null
         },
-        "verdict": "PASS",
-        "reason": "observed_checks_pass_in_paper_only"
+        "verdict": "SKIP",
+        "reason": "existing_position_not_an_entry"
       }
     }
   },
   "shadow_skeptic_history": [
-    {
-      "version": 1,
-      "mode": "paper_shadow_only",
-      "timestamp": 1798085489,
-      "timestamp_utc": "2026-12-24T04:11:29+00:00",
-      "desk_decision": "reject",
-      "entries": {
-        "XBTEUR": {
-          "candle_closed_at": "2026-12-24T04:00:00+00:00",
-          "quote_at": "2026-12-24T04:11:29+00:00",
-          "economics": {
-            "assumed_fee_each_side_pct": "0.300",
-            "spread_pct_of_ask": 0.001588,
-            "immediate_net_pct": -0.599784,
-            "hypothetical_adverse_bid": "33068.325",
-            "hypothetical_adverse_net_pct": -25.448654,
-            "hypothetical_target": null,
-            "reward_to_risk": null
-          },
-          "verdict": "SKIP",
-          "reason": "no_positive_paper_entry_signal"
-        },
-        "ETHEUR": {
-          "candle_closed_at": "2026-12-24T04:00:00+00:00",
-          "quote_at": "2026-12-24T04:11:29+00:00",
-          "economics": {
-            "assumed_fee_each_side_pct": "0.300",
-            "spread_pct_of_ask": 0.001399,
-            "immediate_net_pct": -0.599596,
-            "hypothetical_adverse_bid": "1072.2525",
-            "hypothetical_adverse_net_pct": -25.448654,
-            "hypothetical_target": null,
-            "reward_to_risk": null
-          },
-          "verdict": "SKIP",
-          "reason": "no_positive_paper_entry_signal"
-        },
-        "SOLEUR": {
-          "candle_closed_at": "2026-12-24T04:00:00+00:00",
-          "quote_at": "2026-12-24T04:11:29+00:00",
-          "economics": {
-            "assumed_fee_each_side_pct": "0.300",
-            "spread_pct_of_ask": 0.0181,
-            "immediate_net_pct": -0.616197,
-            "hypothetical_adverse_bid": "41.4375",
-            "hypothetical_adverse_net_pct": -25.448654,
-            "hypothetical_target": null,
-            "reward_to_risk": null
-          },
-          "verdict": "SKIP",
-          "reason": "no_positive_paper_entry_signal"
-        }
-      }
-    },
     {
       "version": 1,
       "mode": "paper_shadow_only",
@@ -11936,6 +11887,60 @@
           },
           "verdict": "PASS",
           "reason": "observed_checks_pass_in_paper_only"
+        }
+      }
+    },
+    {
+      "version": 1,
+      "mode": "paper_shadow_only",
+      "timestamp": 1798821510,
+      "timestamp_utc": "2027-01-01T16:38:30+00:00",
+      "desk_decision": null,
+      "entries": {
+        "XBTEUR": {
+          "candle_closed_at": "2027-01-01T16:00:00+00:00",
+          "quote_at": "2027-01-01T16:38:30+00:00",
+          "economics": {
+            "assumed_fee_each_side_pct": "0.300",
+            "spread_pct_of_ask": 0.018683,
+            "immediate_net_pct": -0.616777,
+            "hypothetical_adverse_bid": "34924.500",
+            "hypothetical_adverse_net_pct": -25.448654,
+            "hypothetical_target": null,
+            "reward_to_risk": null
+          },
+          "verdict": "SKIP",
+          "reason": "existing_position_not_an_entry"
+        },
+        "ETHEUR": {
+          "candle_closed_at": "2027-01-01T16:00:00+00:00",
+          "quote_at": "2027-01-01T16:38:30+00:00",
+          "economics": {
+            "assumed_fee_each_side_pct": "0.300",
+            "spread_pct_of_ask": 0.025476,
+            "immediate_net_pct": -0.623529,
+            "hypothetical_adverse_bid": "1148.1525",
+            "hypothetical_adverse_net_pct": -25.448654,
+            "hypothetical_target": null,
+            "reward_to_risk": null
+          },
+          "verdict": "SKIP",
+          "reason": "existing_position_not_an_entry"
+        },
+        "SOLEUR": {
+          "candle_closed_at": "2027-01-01T16:00:00+00:00",
+          "quote_at": "2027-01-01T16:38:30+00:00",
+          "economics": {
+            "assumed_fee_each_side_pct": "0.300",
+            "spread_pct_of_ask": 0.05211,
+            "immediate_net_pct": -0.650004,
+            "hypothetical_adverse_bid": "43.1775",
+            "hypothetical_adverse_net_pct": -25.448654,
+            "hypothetical_target": null,
+            "reward_to_risk": null
+          },
+          "verdict": "SKIP",
+          "reason": "existing_position_not_an_entry"
         }
       }
     }
