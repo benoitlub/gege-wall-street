@@ -1,0 +1,4340 @@
+{
+  "mode": "offline_historical_research_only",
+  "version": "wall-feuch-v1",
+  "real_orders": false,
+  "paper_orders": false,
+  "automatic_promotion": false,
+  "source": {
+    "BTCEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "BTCEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-01.zip",
+          "sha256": "d8c0eb42ee90f9fa63f7834b4b2e4ca52f46ef70587229ec735b7681d015390f",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-02.zip",
+          "sha256": "fa60f7d8084fdfa275343d8c93985f070d8ef2cfa68307faacde0b4458f6af4d",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-03.zip",
+          "sha256": "7fc72eed8f337fe39cedd6199ac652947c107a16a06b60a2eaa666161a7b5250",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-04.zip",
+          "sha256": "95811845e2329952ba6a23c6b2a953ba47755b7bf839abdd50f5f88f4bf26dba",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-05.zip",
+          "sha256": "c0d18c65bf6d8e0738ed54730e7008d3be83bbcb66a6d6a09c2ca32e3650299b",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-06.zip",
+          "sha256": "f1f7ec62c862055806f1676f04d78a4cba09cd434461577c2c8c39047ba6fe17",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-07.zip",
+          "sha256": "2cdcbe4ab1bb7d126952c76d52323412a12d78118b5caf9262132a66eb2877d6",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-08.zip",
+          "sha256": "61e3e5cf1ec9489aba4ff6291a8daa50eae9e9e6cc61fd8ce366e6c1dcd3ac7d",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-09.zip",
+          "sha256": "af8683202f3f3148c1447642a033db27ae0cbd0dc72b55a5b642d7c40f240f43",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-10.zip",
+          "sha256": "28899d032577decdd84fd1421be15eba6490fa99d444f30e5297707a77d11b8c",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-11.zip",
+          "sha256": "9dd0aff8867ee8d8291e6018be7ab5c14f511fdb964e3531d3ec7e43dcfa13fc",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BTCEUR/1h/BTCEUR-1h-2025-12.zip",
+          "sha256": "55c6c676c39ad83931f2b99c8114ff0b25f04731839043c70e8eb5c58af90da5",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "ETHEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "ETHEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-01.zip",
+          "sha256": "c63b222a1ded095373adb06406808e7f43a0ad351be38185343d15508d02194e",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-02.zip",
+          "sha256": "497ce0d4718071e02cdae2b201cbb3fd772a5fefc0d3934a9d18b58821728b0c",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-03.zip",
+          "sha256": "9885dc623d2ea209a87beb5511dbec48b26bb905fd67885901b2a5b95ee024c5",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-04.zip",
+          "sha256": "e97ca0046490ab6c80c2c51d91bd948da20c171895948c0811e9507b974bdd40",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-05.zip",
+          "sha256": "32a44b2d15bd1b0312b86de1aae8aa15b7c62b3012291841148b32ff2a784aa3",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-06.zip",
+          "sha256": "9584f172839f8a7039244a0a6775006b631a606dbf0cc656521739e984f6a411",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-07.zip",
+          "sha256": "58efef41f1aad353e7417ae2fc41eaec7bdef9f3290318eca53c7e813952ed88",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-08.zip",
+          "sha256": "24a90a9cd50cebc5ba6cc95faf9b03942124f8a11e34ba6253073ebb450f3dc9",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-09.zip",
+          "sha256": "d85bfc7cd0b434c45f51364708761816efc2f673807d887651947bc9c6d99847",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-10.zip",
+          "sha256": "d2101c5e5bf6c4990e1b09921c2500ceb684e8bc75ef4a97c3dd6d43c88b0afd",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-11.zip",
+          "sha256": "fa28f67b6ede57616f07d1f3878c206b85e09244a2fc6842f37a9eda59089ce3",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ETHEUR/1h/ETHEUR-1h-2025-12.zip",
+          "sha256": "674578feb22ac8b2e55eefaa481709784e93c59a3a9bde2e680ee9695d4cab5b",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "BNBEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "BNBEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-01.zip",
+          "sha256": "f4c4bee0db8846d14ce3ec2e66425edcb3437a34fd33df2e3801bf993d77873b",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-02.zip",
+          "sha256": "1a64d1c946070b3179f9ce9c3c81f48a6c4d13376e24466cfabe28ef0371de07",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-03.zip",
+          "sha256": "65262739077f08c16f3638dc5c1e08c29be744c88fff4fe2209594a3ce695a10",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-04.zip",
+          "sha256": "a47fd36a8bf8f4a2c95b9c6f320c7470e0a305fa05f09c3945e89d8915607921",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-05.zip",
+          "sha256": "44da545ee8ed5fda8eb49abcdb4ac134b1bd2d27f6fae8f9c686b3eb96e95487",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-06.zip",
+          "sha256": "376515ac578de1df29a143c18d85c1a1d82783222d202b60aab5cdd380c87145",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-07.zip",
+          "sha256": "6706764703e4f52b5b2546d3a2cfa272dbad3503846b8ca11d5cc6393d747b8d",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-08.zip",
+          "sha256": "776d9e4bd3a1e3dc80e823996ac6d18abc8ebe236380fb10e78c5fa0af6c428d",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-09.zip",
+          "sha256": "4977a123a8421b907548120e1c7e0ec2c06b537869c74421753ccc142a818fdb",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-10.zip",
+          "sha256": "4f61c1bbbafbc523141be2e030a3739808251c9dceac5889091801b66ef79a46",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-11.zip",
+          "sha256": "000f1d8008b0441962403f1aedfb44e8283694c050bf492d8d1da53455c1a045",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BNBEUR/1h/BNBEUR-1h-2025-12.zip",
+          "sha256": "c5342599d155c73e2ee63cdb9cc8843cd4b459e8d060b2e5de2a2f1403457945",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "XRPEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "XRPEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-01.zip",
+          "sha256": "f70e1f620540ffe4ea603b322d6b9dc662df42c6b8c737ec64b78bb0b32b7d15",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-02.zip",
+          "sha256": "01e314fa7f02e47fa327614de27ffdcf549f240d69046d3d2aade99176d5f830",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-03.zip",
+          "sha256": "5dfedc5dad8782aa548948c00eca1072bd1b0e1c1b97faac259d697f04ab83c1",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-04.zip",
+          "sha256": "397ea2ecad54c8601145e8c86b842c8d88d909a367d0d3cadb444ae7943d954d",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-05.zip",
+          "sha256": "f4a705a224ecf6c918e63c7247427758b3cc6d0203ef9832ee6ef9c3b391e064",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-06.zip",
+          "sha256": "c0d2d3cef00f80f8942e03a77b8cf437fa8ed320c44bd3657e319f87a84de914",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-07.zip",
+          "sha256": "7728eb3fe335e7efce5ce64f751d86ea5c827c155da79f72304755d92b2f03da",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-08.zip",
+          "sha256": "1af7d3223f6f2f2826472c87b7ee456719182149ad662e15f5b3269cff50d4df",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-09.zip",
+          "sha256": "aa16ad85d5cefc40429d17b3978b3fe6c6d547cda45f61fd13030aa1e25ce357",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-10.zip",
+          "sha256": "9b91d098d30e744a1e826ed2a95ac9ba7fa46b16ced97852566439c230ac1550",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-11.zip",
+          "sha256": "f5f728fc6ae3b0bcc0026ce30ae74eb3c8d30fe0152de78fe2a7d532441dde7d",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XRPEUR/1h/XRPEUR-1h-2025-12.zip",
+          "sha256": "00183417de04af37064c699786628546a46b1aac7551623c8cb4a8b350725f8b",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "LINKEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "LINKEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-01.zip",
+          "sha256": "b573a92e54af099bedd5e4a2090323803f3d74aa2e9b799d5e2059bce7e1cf26",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-02.zip",
+          "sha256": "6ec071b4c7b00a564f7126f38a40879e1247a24270cb2702ce3caef18b09a4fa",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-03.zip",
+          "sha256": "ff4b7bfbcc606e9f57c5f344b0ab85485a7b4d7bf6c6209bd9ee1b3deae4bb2f",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-04.zip",
+          "sha256": "4038ae1be50baad2ec7154ac18512baf16e01bcf3262426a334ffb1c62d289ec",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-05.zip",
+          "sha256": "b7c770d43f172b1cf4ae188c65ae3fb20dd7a9b04128f17f80c9dae1540ab80d",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-06.zip",
+          "sha256": "207145e3b0bed5cb88b9068571ff0ff8b96e3fb634d0ed900c728d7def7f6795",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-07.zip",
+          "sha256": "9e2316b69e258bcf62c0333d0aa14166d50e1e17bc755907fb000d74e16cabd4",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-08.zip",
+          "sha256": "76025a5c1d805c030d54162df9a87532f53ed783bde14898fd8cc30d851e014a",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-09.zip",
+          "sha256": "32c6af6784e6e7b193315b1d95663c592866ce68269ae4fef691372fefd80002",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-10.zip",
+          "sha256": "58b911326e7b238473b9689c4f698927fd21df3e007d145999ab7e740d020db0",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-11.zip",
+          "sha256": "abfd6ce2b36290349f22c4e77c1095925bf342649f98ac3341da9c47047de3af",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LINKEUR/1h/LINKEUR-1h-2025-12.zip",
+          "sha256": "c037c11e859ec0c951c7d5b21b1710ef9c6ee7cf67df99f050fadd9640437082",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "DOTEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "DOTEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-01.zip",
+          "sha256": "b1cb54a0655f6b252c5f8824b219129e4231ccd91066dd33252352a1e4fbfdae",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-02.zip",
+          "sha256": "a33dd07e680c8fe5eaf36e6ee3f3d6e4d7a24818693e70a1683b8d761c770edf",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-03.zip",
+          "sha256": "69780008bee93e6c7b36402c6aef155f62ecab9212c94cf8dbc2330ea1dcac04",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-04.zip",
+          "sha256": "ecdc3d6fa6dd98125305bad3b81b16680052e06d08f2d8d33763c6240d395163",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-05.zip",
+          "sha256": "bdbe5c7be2edf1f9fca34edc5bfdddfe706ee968e9d8d851169efe840c4c374d",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-06.zip",
+          "sha256": "eddca2af95f6d023c30f2ce28ff37515e11e7ed668dad63e37474af68b12e25a",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-07.zip",
+          "sha256": "952ee23d3c8ca443a6bbe295264fe24900d37ebb91442f61f201a5ea0487923e",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-08.zip",
+          "sha256": "2ef374d3367cfb2092ab70ae8287410a0eeb4a32343cd364a05e8ba55beaa55b",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-09.zip",
+          "sha256": "2efd0fac9e70c4ee6d3a6e24612c4a4e72d3bfb3905bf923cc14596aa490903f",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-10.zip",
+          "sha256": "808d597b8e739b8e0c025dc73bf58b5ab944aed604eb3c1b52c673f68b4ea409",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-11.zip",
+          "sha256": "e2c50c0d9e47198f04ed8ddea450478572f8d5570e7ba0459f0bd95c9b21526c",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOTEUR/1h/DOTEUR-1h-2025-12.zip",
+          "sha256": "7986367ce8cad36bda622d19c75dd9575547da2107d59d06181f34eb8faf85e6",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "LTCEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "LTCEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-01.zip",
+          "sha256": "3be724458d595518f52ad442f674f98f7cf71e0b61422bc2b66a1422ed754dfb",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-02.zip",
+          "sha256": "723edb3c4ee698e22cb24f2f60fe430b0d9a7099f97652c1783f64e7eecd8f4a",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-03.zip",
+          "sha256": "a967540632d897b8f79a2d7da301018ef6a4c1f5ec142de23dcddfa3850a47fc",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-04.zip",
+          "sha256": "64d806e4fa708c198ae9d013e5c2d3a9cd0dd2129187ea976c4b1e97f9f1f245",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-05.zip",
+          "sha256": "2cb520b7f660019fe4d2301c8d63c970cdc9ec0e1a1e7225229e148b6eee3bdb",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-06.zip",
+          "sha256": "30df5e71fdbb6bae31fdc1ab807f9a948424d5db82cc093ddf9bef5b52286bbf",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-07.zip",
+          "sha256": "5e7c7d5530a910ca943b03198bb6308390467bf75bafa0f02a70a55e14370ef7",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-08.zip",
+          "sha256": "db491308325c50f8941cdf3388901194ad9bed7f6359fa54dc2304b0190ea2b0",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-09.zip",
+          "sha256": "51cb800b65f081e2f3788ad90ccda47dff4d0e3a117d28d2bd8127243997f529",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-10.zip",
+          "sha256": "eee0c510c9ae691cef9a4c1bebe797a4adfe23dbed7390498e0913f7c725d81a",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-11.zip",
+          "sha256": "e73a819018bb967a1d6a4384274f19b301546036288d01344557408af25fbd51",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/LTCEUR/1h/LTCEUR-1h-2025-12.zip",
+          "sha256": "ea84de457bd94a7bae46e74c7f401d3f5beebc627989c1c3c062fdb02f0d0719",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "ADAEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "ADAEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-01.zip",
+          "sha256": "c29280abf8daa4d53fa615b26e88c51a53a56bcf4e67cc3cae014d36d6fe49ee",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-02.zip",
+          "sha256": "81457f885356bb91137c67cad067ee619c16bc6029da198abe23dfd0647243e3",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-03.zip",
+          "sha256": "e30094acbaa2bdbe02b3c90158507ac668e3b43f2ae7c9bd6fbfcde7011f8cd8",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-04.zip",
+          "sha256": "f963e0412b131ebfe5cda123a1caff170c2471bb44c8a0b50d5e010147e3df7b",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-05.zip",
+          "sha256": "7e29750d2f3e6037ab7976e61257799de63508bdbb9e65e41165b74c16914c77",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-06.zip",
+          "sha256": "227bc22bc08bc01223078d14d513460e38d57c3bd8e2275b25788732f8826acd",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-07.zip",
+          "sha256": "c0f3b62a185e60c17de98e2704a8a5796db27f2cbe0c9658ff390d41f50e7c78",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-08.zip",
+          "sha256": "f0d416a6e33d375a4c1ab4b5ce7c692d0006c63fe20873eb90d15f56ea13589c",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-09.zip",
+          "sha256": "d15f10ca58d7a89dd57d8e8d5e4bc66fcead657105610269b63cb644adb0165a",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-10.zip",
+          "sha256": "66bb62a695d6ada3e678a208318f38c780cdec374cf9925ed734271f9dc86138",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-11.zip",
+          "sha256": "28d493c51f606ee7729e243b69496fd220a3dd15148e031df4af455a77dde832",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ADAEUR/1h/ADAEUR-1h-2025-12.zip",
+          "sha256": "4a18abd1048e7614b3b88ae7ae921d46a61c4ff5632f55387688cba0232d7e42",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "BCHEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "BCHEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-01.zip",
+          "sha256": "b0d4141f4e52a30b327513d1cd52278b7f86b523896bacabb7b5b26dd53928d2",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-02.zip",
+          "sha256": "99b5a6e5448fab44badba04a20dbab455e089ce2633b567ac8eadc2ddbfdc773",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-03.zip",
+          "sha256": "82cd9fd6208f94bea3f660ae068f191e76077284ee6d48a1d8750bc0892432ce",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-04.zip",
+          "sha256": "7da5db80912211deb177f7117cbae6767b8fd198a2cb0379e8cdd88844d6236b",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-05.zip",
+          "sha256": "f1bae0d93fd343145c7f28d7bb9c6b837c38925249be8df21acb0f63ed3284ad",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-06.zip",
+          "sha256": "86ed1c1fedb958a3a3606565e660cc97daa4c54f567301e5a75f9e1f1a208031",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-07.zip",
+          "sha256": "f35f3ea6db3553ff286810c6573a45b0abf3d1d43685fc5b34907066d5e15d00",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-08.zip",
+          "sha256": "e4025b669daab936062c3e9356e7ad73a691d4145712c12bf4da4fe2844da260",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-09.zip",
+          "sha256": "d14da210c0ee5204ab5fa72a5c6984c81cfd730737bf5f87da57c99e444cac23",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-10.zip",
+          "sha256": "c5f0dfddd97c06c33fdfac2800caf6486bbe71a7e255b341c149f514208cee69",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-11.zip",
+          "sha256": "477f4c4f1ebdfcb89fdb482c7e9d7914738ce487acdffcbe823d5ceda603035c",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/BCHEUR/1h/BCHEUR-1h-2025-12.zip",
+          "sha256": "b99b149e490138583a529854387266cbcca091dd0eecb25053f2799b32c84d74",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "XLMEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "XLMEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-01.zip",
+          "sha256": "92c15a7f8172d59e21743422ba8752314ecb0903416b9593c67669f272726e1d",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-02.zip",
+          "sha256": "daa094e821d5de31f43109104a12fdf4b6bf9f00544df0c3e5df0c9a8b520bc9",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-03.zip",
+          "sha256": "22fa1dc3907d00741e9f7b89d096421374717dcc711cb003bc521c1059029933",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-04.zip",
+          "sha256": "594666e9f5a6c68e087fc15e2bc0edee795f369059e79fe9fb1bd162ec3cef1f",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-05.zip",
+          "sha256": "ceefc99d36357fabe18db1f90b8af8e2104a3ff1ab9e8f66e2f956a227e6c6e9",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-06.zip",
+          "sha256": "25bc7eae8bb685a1c24ddc203eb8da3b60d8ffac7a21fa312d06f12cc1220248",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-07.zip",
+          "sha256": "d642025f450b82e8ed634a7ab0ce8ccce49c3c962cf82931f59b135874b18ea8",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-08.zip",
+          "sha256": "27c1859ab7038a9da601e72cedf26a4e87771692215d6478a6b675069b4cab92",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-09.zip",
+          "sha256": "baa78fb59b0d37eade9e18eb89c703c482c490ccef5223f489b2cc9e286f55db",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-10.zip",
+          "sha256": "c2e662dd6c339e8132840637bb1d43b69301297d831ee0fac095a8c824a8389f",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-11.zip",
+          "sha256": "1949e2736bb53a7b44008eb49aacbe00a2dc19c6688e8ce748b9ef3500981fc7",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/XLMEUR/1h/XLMEUR-1h-2025-12.zip",
+          "sha256": "ce61f041b67d78c740601658f9683f940ccf5f3795187ac3688cf7e90d04c2e5",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "DOGEEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "DOGEEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-01.zip",
+          "sha256": "8195b7e9ab116feef4235f3b19b0b1cc55c7ef6696e3c03304036f40e078e264",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-02.zip",
+          "sha256": "0ef6d711c29d6f3288a7fbebb770dd74fc52dcb2939cd4cdb142077e9871300d",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-03.zip",
+          "sha256": "c0626fc1cea5ede68e303fddb8f7ff96dfd9497914fa06cd8977ce070c180d79",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-04.zip",
+          "sha256": "ba7d9b2399a9cf9f389613d792210bbbd0c90b004bf15a7e94a2c5a572113d58",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-05.zip",
+          "sha256": "8a406d17eb5f42f4ec171949483c5c152e7946e65e613232c40d7e4878567d30",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-06.zip",
+          "sha256": "b99d9ae73569f2a8c14b60899650609078dbd7c91fbc4c51054ba1c9cd7caaaa",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-07.zip",
+          "sha256": "7a80fc99be71dc8ae7e82be38c85d89ee2076ea343629d10b0a22111efadf83f",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-08.zip",
+          "sha256": "fafd26023dd99c3ae62fedb5cc897af566fcfb382e62340e7c7e9196b537d8d5",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-09.zip",
+          "sha256": "ffe5d6dc15c0ce63b7aaeaaf4a32d648f5ca8f357e9254f73c4eb0f8d4a98f04",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-10.zip",
+          "sha256": "b657668d599334175f4cec0d91df68cdf5097490f56e323cdec1123bce21e80b",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-11.zip",
+          "sha256": "c402595081f9754a4ff25e6265127f93cc58e32ca4fc13a285b101908710408d",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/DOGEEUR/1h/DOGEEUR-1h-2025-12.zip",
+          "sha256": "30046a4634e4a58813ce8f9cae8e7821d95e09d1c829b83f55a4df6df47f3dcb",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "EGLDEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "EGLDEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-01.zip",
+          "sha256": "0859a4af383e6fadddf5244b0c9e7bb6f9b630caf1170cf884777c73bd64d3ad",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-02.zip",
+          "sha256": "6c20e80c4410dd140d1cbbf95724b3e121fb8307ed04a352df7a5b1e6872fb21",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-03.zip",
+          "sha256": "9bbc1999124ea48e7713452a9b7123e895f47c57b634026628b3e4082369790c",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-04.zip",
+          "sha256": "bc91d672f766b94780544c9ed8fb874609d641423362f169c3062b9a1a8c6cf1",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-05.zip",
+          "sha256": "52601565a02b6a4a2370dc878e0dab258a9c32b41ec9ae8d47fed0b2ff888302",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-06.zip",
+          "sha256": "84dceac648c9dc4f0b8ce326f1633a1889c7d9770783b23e75ce0b1a1ef7a702",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-07.zip",
+          "sha256": "ebed5afdd6b28a0a21d82591067296b58490f2c31b64630fd900da7d2fd6b6b0",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-08.zip",
+          "sha256": "5593eba8230cad9c1a619499f7e32ab917c070f0f8772cbef853840156a7dcf3",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-09.zip",
+          "sha256": "7b64ae47ef23ef54083fa7e48adee92316250031a40592b1ad66ba722db82a8b",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-10.zip",
+          "sha256": "4f31b26feb309b8d6788bbc4995d7ea578ccd15d275575f8573d7c726e4305b2",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-11.zip",
+          "sha256": "92a58badfced18136882d874cdd0f4d9cab6acaddc025f437c2eedf65ec6aa92",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/EGLDEUR/1h/EGLDEUR-1h-2025-12.zip",
+          "sha256": "6825851c942239541f0a4bfcb40eaa37cfe11d97a9e370230e019b304c1098f5",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "AVAXEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "AVAXEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-01.zip",
+          "sha256": "fcdd15ab9577851f4dbe3577ad22e2e4855d93b604b9079612cf14f0c12dba17",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-02.zip",
+          "sha256": "081f873058d00534f7c7b78ace9aceb825670f8f9cf9c4d346f405e048c4ddaa",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-03.zip",
+          "sha256": "e5a2760dd4894cfa24a2526aabfb7d35692b590a3245b4a2e9c1b88f9a4b6609",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-04.zip",
+          "sha256": "8d171bb835787bd15105edb3851b41333292b0ccdead8fbf42824662515f71a4",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-05.zip",
+          "sha256": "1123bb25d69e49ab811b699b00b6283b6700ba1fa1f96d105129b0272ba7f213",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-06.zip",
+          "sha256": "1308a18622da19e0036b98e903003f35867d8809d9e4daad3b301bcb1af91340",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-07.zip",
+          "sha256": "0d56c4bb43fe2d178ba55dc365811ab4c6ef7c2c2ca440d4e7b3edd0c3b4a825",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-08.zip",
+          "sha256": "9dafe3a9e2c3de02b65d8c1c84ec747188065040ea100e750519c799f4c1fdce",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-09.zip",
+          "sha256": "e39ecc5a6b5696c02dceedf06c6413c42c419b30cf7576a637a8a783d8338953",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-10.zip",
+          "sha256": "5681c4376e74625978bc113f795beb93632fd589780fb35b16d6f15a53541c33",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-11.zip",
+          "sha256": "6c71b1284f7e53e781dc4592229dacc6f1ff94f72402d8d294673da2564c5b07",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/AVAXEUR/1h/AVAXEUR-1h-2025-12.zip",
+          "sha256": "2d6566f8e2eda72af9ec12ae15d69a9d3794b08e60fcba431bac824666119f29",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "VETEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "VETEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-01.zip",
+          "sha256": "d7d3814951b44fcf1ddd08e9759f5e4ba8f8ca82e9915962e2d7a59610ff5afc",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-02.zip",
+          "sha256": "ee5b336c08305bd147561cacf2024f34a362108710b3c685dda634ddd3a6bfb5",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-03.zip",
+          "sha256": "852c07a99da9044d7d6adf5684c05a51f295c1a56f55b20fb729e4dcc80e526c",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-04.zip",
+          "sha256": "853a5408e5cc774582ca208d7409fefe9b65bfaab5a4d10dffa5371af4b09da8",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-05.zip",
+          "sha256": "0e9021ab3e994828c08b21f22e093832362b1dad3acfcdefb8f72f81c04c5bfb",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-06.zip",
+          "sha256": "9691486009c27457b4c9f743e7fccb4ac5ebee9cf4cae05cc2f6853122ce406e",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-07.zip",
+          "sha256": "bebbcf6b70b11a6a2ec2c616397f55c46b855a7ac95dd2d1a59340bfc00d6504",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-08.zip",
+          "sha256": "19d33a8c0a5051aa4955ad1c470401d968ae654a8ccd7ba407ccdb87be208b57",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-09.zip",
+          "sha256": "bc4c0a9c23e68539cc99e8ac0d8e23dc54f33ae82fdf08ed8ab95974480918f6",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-10.zip",
+          "sha256": "777d396f878a1ec88202439efebdc5fde4ca3569acc11604a21f2d6020386cbb",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-11.zip",
+          "sha256": "795bb9212ac72b148183e106565403d1ac2f1a8d9cfd33f23186679e466aa757",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/VETEUR/1h/VETEUR-1h-2025-12.zip",
+          "sha256": "3d405e6a725ae7f303436953bb11f43a35a1270155d0a8588b0aff7de8e4b0aa",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "TRXEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "TRXEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-01.zip",
+          "sha256": "5c2b1bb1954cbc0f093f84772546a590d4ce69557ce447fa442efeda5614cbb7",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-02.zip",
+          "sha256": "f049979e4e755b7f4a51143acaad0f56a7093d834ff38315698e3d08f6302619",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-03.zip",
+          "sha256": "88eef1873f1593e2d66481abb59c7f5df2a20f9c03921a9e5d1a6093c468fdbe",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-04.zip",
+          "sha256": "9e9097d1a3afb84ce3746ec8fa50c5016958a79310b2ba1c364d1c02b7962b3f",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-05.zip",
+          "sha256": "aed5302d2cd1bf489c080bd91272a9ac9d61f31378df9c340e9c04479e8fc1d6",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-06.zip",
+          "sha256": "ae69d44191fb7950c864b49fa855af004a08f834d871f12c8e185dec1d912216",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-07.zip",
+          "sha256": "d3ad92981a512352688b6d18bb75b7f0fd962b250f03016a06618ca49aa8f429",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-08.zip",
+          "sha256": "c06ccabbe2a60e59e500cbd04aa37afa7ee3724a033d394144e78434e2edff03",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-09.zip",
+          "sha256": "1e0594b74ab9ae2b87120e4c79962b698b9ae0adceee192384b35cb19a841dd1",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-10.zip",
+          "sha256": "1cb2794fa064d0693dc231e6c37f7698e86c7e11358c2179e2f3e21fa1a73081",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-11.zip",
+          "sha256": "d5a76c7672d4c15ddbf2b892ccd77b50015373cb4e36142af978afa695a8fb32",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/TRXEUR/1h/TRXEUR-1h-2025-12.zip",
+          "sha256": "45e9dc136d4f49006461edac0bff8b2e1143c8cf5a546db308945e1b8f2d72e4",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "SHIBEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "SHIBEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-01.zip",
+          "sha256": "4dfa1c31c7f87e990c81055a01673af65039c9944eb40fc6b4e3f2c2cc280c88",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-02.zip",
+          "sha256": "7dca60ffe36556b519f1ab8831f6a507de3833a2998e37ccba0494af5c79fe57",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-03.zip",
+          "sha256": "d85283cb732ec7121c72fa126fb242cbb368849d99610a43ead715817f065c76",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-04.zip",
+          "sha256": "d544d475cdedd7821a0b55e307d5d221c14f27c1006ed52e9edb74eb80252647",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-05.zip",
+          "sha256": "8bd556a8242ed1486d4e8973d0ff39d9b19d5926a57cfde801cd1d4a564c9eac",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-06.zip",
+          "sha256": "55541c4f1312a502dcf15e80307e1600c8ff30eefa60954e74e84f315722acd8",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-07.zip",
+          "sha256": "4e036cd59ddcd26b6f80caf2598dad8043d608d5c6409924d8990f3e36038376",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-08.zip",
+          "sha256": "1a680bfce50d3f172ca24d23cc6007269565a37960983717c7924271dd5cc38d",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-09.zip",
+          "sha256": "24d544d4ddb7809d3ace7ee38f82946207b2c16aeddaaee5a8ccbdd16fb45e38",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-10.zip",
+          "sha256": "de00c69acc64c53c54fcec40296be9944f9d1b74e202626937c4cde03c2a7260",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-11.zip",
+          "sha256": "1b32716c31dc192b2e86287a4030a56606f06b1002b416e24786ce6e9a924d09",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SHIBEUR/1h/SHIBEUR-1h-2025-12.zip",
+          "sha256": "f36c61c519505ad0331968a6a8ca7ef5a00d68549ae871012274d0f89e049573",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "SOLEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "SOLEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-01.zip",
+          "sha256": "ebc36053e81602aad1d1d73331b35cbdbac54a5eeafa4ae460ea8d7aecaf1957",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-02.zip",
+          "sha256": "d3d37f03bb51e85cc3fc53a57c6e95b762373128005290ef40d832ca31ec4467",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-03.zip",
+          "sha256": "1aa24c863cf6642bc92699b2ff332661d3565a61141ead50d1699175c072d9db",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-04.zip",
+          "sha256": "b399623ffc337d7eca8491971cc50009cbb2cb23f0791519716c650f671d24c3",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-05.zip",
+          "sha256": "3b2d21ee5f08c27fcf0a178b1835dbfd686bb7b84734f181f407987b03c19abb",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-06.zip",
+          "sha256": "77cc72a8384bcded961fde6260bcf1ee42747c560f83f73cf31f3697ed8561ed",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-07.zip",
+          "sha256": "4500702c4d55d886fb076f7e63f4be2943307e2c2009c3296918c73300e2d202",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-08.zip",
+          "sha256": "9917893694f1024580d8ef869848bd707055eba74d1c169c20c19d6f86ae49b3",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-09.zip",
+          "sha256": "b6a45c08c1545a5116ecaa1bfeb92514d0800d7af4fe8c418aa0705687b40b39",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-10.zip",
+          "sha256": "4c75eab5f40dbdf6bbdf5d8f6ce64fc354ee005a91da35109ae292e233409600",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-11.zip",
+          "sha256": "1a84559b6d9b8162d26e90192669c7a3331b4231f6724c2c6ecf987242f2f387",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SOLEUR/1h/SOLEUR-1h-2025-12.zip",
+          "sha256": "39083fcdcb2f5b4816daa904b338ad39dc1661b6180b0984a3a4db0619cffeca",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "ICPEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "ICPEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-01.zip",
+          "sha256": "e614f532a5a576df35f9f0ed6386380b22bba0caaf46ea1e880128f708373595",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-02.zip",
+          "sha256": "588fab8bd714206203fe21e886917485e89cb363c7e0be675f93f85e64ac16a2",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-03.zip",
+          "sha256": "04b259611259a4de7ee9a08dfe4f2414e965b75fc8598501d9dbe076e4609e88",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-04.zip",
+          "sha256": "5daf9a4db3dd6f5726a87f3034d29a8a8d62ebe22648951211641d5c98f09b3c",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-05.zip",
+          "sha256": "0eeacab0f8b5bef195395a89bab5175e4b5101109b81c9d7a153082cb78ededc",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-06.zip",
+          "sha256": "9498c38bf2449b58bfe9d3de49b5f2b1fa86a9060dfadabfceccfa312aceff32",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-07.zip",
+          "sha256": "ca67438fe9adc0270da3e1d0f583150ef73098caf12931570d186c596ffded97",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-08.zip",
+          "sha256": "65572c0d8defe0eb74c0f3ed42c13dd6cb41c7627e866f5ac3b08e7fdd8d7739",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-09.zip",
+          "sha256": "ddca6bbb4395cdb84fc375dce196fe0e5a41dec8376df57d58af0febcb1ea742",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-10.zip",
+          "sha256": "aa4c15043ea4ab7b79539b3e805a52edeb92af0c2610b55e85e202d05dcc4595",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-11.zip",
+          "sha256": "25f03f3ee09cf338e0bf56e922ccd07314f0b5fdf11b52890a91b468af3cee95",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ICPEUR/1h/ICPEUR-1h-2025-12.zip",
+          "sha256": "18dc3ba5ffaccec88862547eaf2fac7c10ebcd6589e53cf6a1ceab0472e76a70",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "ATOMEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "ATOMEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-01.zip",
+          "sha256": "90d22134e51fdeb517ca067a75a39049d85dfd79b38e3fa00239d6ff9674b063",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-02.zip",
+          "sha256": "724ff692ed8647daf8f9e7b741f63ca12daff1dcd331ae40352de71273b1be46",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-03.zip",
+          "sha256": "b527fe240d8237a205946de294ac44aeafc64be917a5a18c3c14994f1e982756",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-04.zip",
+          "sha256": "89abbffc703f6e4ede90950d3e1a2ce76341ee6c3c9eec8cbe4e803ac5c9f17d",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-05.zip",
+          "sha256": "9473e6e42f90d6cf5590094120448c79d4b3755b38dc79868117bcdac12ecb50",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-06.zip",
+          "sha256": "3f03406a941bbc0ae6dd118fdad709856be7e641cfe1c2fe0265e422add653b5",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-07.zip",
+          "sha256": "4eec0f94a3cba49bf460f552cb7d96b7e59e33bd0a7a080edc3d1a451c1da6ba",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-08.zip",
+          "sha256": "3ee7886a5edc12bc17cc7c443574c4de78860e8d09b44bc37a83846ee34236f1",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-09.zip",
+          "sha256": "d1b6cbc2dce3b057c3926f28f139f2a73f5a8741076f58a32e98b08fb8faed77",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-10.zip",
+          "sha256": "8f46c472520ead6c9cc51ae50ff3f564de0678b835fd7a7acbb688055b62a620",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-11.zip",
+          "sha256": "d5c7812d8be7895c14ae1bcfb6a181d08d44680bb01062910dba0cc5727393a0",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ATOMEUR/1h/ATOMEUR-1h-2025-12.zip",
+          "sha256": "436e75f7967c268135e933bb4ba488406fdcbf33cebe5af681a6fd1cfef00707",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "NEAREUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "NEAREUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-01.zip",
+          "sha256": "23d78e89c0051b581e33491b96fc9b18bf2e793a4c3c92d1ed7a82a86ae9be9f",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-02.zip",
+          "sha256": "74fabc2aff4f5779b343baa8de6187a09686485a9651206eaa1a1db5e47e9dc3",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-03.zip",
+          "sha256": "328b98ff60d545a9489be39c6d237213333d8b86a39a193849a7952104fe4d58",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-04.zip",
+          "sha256": "44dd2f861d8316f51dd86229fadafcadc6284f6a485e6abf6c10ae912f125022",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-05.zip",
+          "sha256": "0a19e3c88887e57efe862da6532e13ada04ad908005e476afa2e61d90eb227a9",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-06.zip",
+          "sha256": "6087ce928609941b8ea1495ea92395aa58341a4f73e84994ac4c6e311b43e2a2",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-07.zip",
+          "sha256": "189025cfb081f882b53b6a69e8cd82b5865190b307b6b4ba8b30faad2c8853b7",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-08.zip",
+          "sha256": "c6e3f728e174052edc27c81a407e0a56da842abae87a7a410b78209969dc869e",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-09.zip",
+          "sha256": "e48e1850a3e808ca9fc8c8712489935192b8d0e07743d035ac720770c18a25a7",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-10.zip",
+          "sha256": "5b8b74aabb29786e94f572a9f44527f2899dfe93633a9c5f95eb7df4ede7cf5e",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-11.zip",
+          "sha256": "5a379c3a1583d7eb048debdc72587b599877895069e827424a17dd8eb9631509",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/NEAREUR/1h/NEAREUR-1h-2025-12.zip",
+          "sha256": "8ef7b32326928ef1a049d0b7bf015d2ce9d3c123b6ef4244b728ae3b0bba93af",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "APTEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "APTEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-01.zip",
+          "sha256": "8d95f4da307f5b6cf6cf3cd810fce8a7353f4121ca4ffc6c7fe0648418c4d4bd",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-02.zip",
+          "sha256": "1f394e547f6beaf92c586f398adbf35b05028fb680dd88d6ece34e388459d6ce",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-03.zip",
+          "sha256": "599704129a20126246669dd5ba54947860345cd01c7ec0179adf3d366cab0588",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-04.zip",
+          "sha256": "6ac4e98e1ee8ccecdcb5b13451f7be7af9eead1d0ce4d730e8bb17d19013bb79",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-05.zip",
+          "sha256": "29c76cf607503b8b9779667f312408e2203a184011e52d16d1c52dc7219f9404",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-06.zip",
+          "sha256": "3769d42b0febf12a52a815c9eacae148e271ef3df4687fce9ac9e35e35be8448",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-07.zip",
+          "sha256": "f773c6e0055168d95df13579e8ae2a43a261df219d4a3a116fe209726515b157",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-08.zip",
+          "sha256": "a61d64ca9574ebe91102f62709b0ad43129594dc9df346485e16128c2638db04",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-09.zip",
+          "sha256": "973e8b07f19cb96f4a61c948786e75f0bef5920a613ed0dbd312897cc8258228",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-10.zip",
+          "sha256": "5fbbd449eb7d37b686cd5156687bb36a0ce2fb0c06343407b38fe4ac985983a7",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-11.zip",
+          "sha256": "9b60708b4d75fc3542384239f4cead5acff7e6b22b3515c2b1ded2a65b7ebd36",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/APTEUR/1h/APTEUR-1h-2025-12.zip",
+          "sha256": "b2d207de8a69481fb4cc291b717c65f72373df1a3ee2f165fc1ed061c7b5441e",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "SUIEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "SUIEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-01.zip",
+          "sha256": "45fefe7051a77ce4e57269c150b09db062f02ea0faa8c45b444f20a0a591e377",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-02.zip",
+          "sha256": "14082293f225ee1d2d77e8545f385eb69481abca7f05c7a26a1ed51e4872c6fb",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-03.zip",
+          "sha256": "db78751b7f34fcd237a574767e60d612ed27b246c9f62b240262f46b71fbb437",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-04.zip",
+          "sha256": "8b29ef8cb2a2529c2e01ad360c2ef7d64ea30c0e39d79a62350f07581984b049",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-05.zip",
+          "sha256": "267a77db1cce03fb156d4ad18b3dc435fbd28f5690f480257d9c6aedfcf55c6b",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-06.zip",
+          "sha256": "f53526f890ae191193256cf4428b5519787813ddef1dddfd2afc2c54f414880e",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-07.zip",
+          "sha256": "c0a722a322bcd0fa7dcb190c08fd4f877d47cb9bfdbeb4aa8157f24aa5fe7e31",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-08.zip",
+          "sha256": "9b642012d9fd0e1aadee4c83d350359e72ee7955fa904affafcffde5a0f1b4fa",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-09.zip",
+          "sha256": "31dd4ec73f991f4645b7f507ba79ac77a0c128ecfe92715cc29d15c0becb4c90",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-10.zip",
+          "sha256": "20495477347d0a5da622e32e17cd445ba8afac990d1ad0474180bf469cab6841",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-11.zip",
+          "sha256": "3e1be5762dca89252adf8390ed86760ce04df895b6df0a921201affe35ee6db8",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SUIEUR/1h/SUIEUR-1h-2025-12.zip",
+          "sha256": "1299c740759bdc42528cf211aa94e15666e0949df479324fd594adb874e38c19",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "PEPEEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "PEPEEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-01.zip",
+          "sha256": "5c5009aeef64c865300a49a189375ced7873e982f8bb783557d3c2c76f65c795",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-02.zip",
+          "sha256": "f0a685e8184fa469145610f181e8c081f97e8b2134a44e2cb6bc9e953cf6785c",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-03.zip",
+          "sha256": "29fe02ba78cd4f75a4fcda85fe41799db11bedcab79cdea0a1f959f67a18a6ad",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-04.zip",
+          "sha256": "e90099dcc0a892985ba62fa63b219f6c9a9d96dbd08787b757e86e7abf2d3d03",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-05.zip",
+          "sha256": "0bab5ef9b6c8cee1bdda722f8b9a7c5283b772224defc240c1e228304a0e88a9",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-06.zip",
+          "sha256": "b69f72741cf201d3c55b0215443195caa59a84bda905e1a73d9fb6798c0bd86d",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-07.zip",
+          "sha256": "4520b534f900e7ccbaa7d3c3a1d436212b943bedfb6c5df0c28d2e2a6f13df9a",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-08.zip",
+          "sha256": "ef182294cc789bc09b52d812f63d9093f04759f9a16ce6dc1bb984159f834dc5",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-09.zip",
+          "sha256": "d4fa94deddcd23c886705b2bebd16809ea67a580e5724e9aaefcfee086034457",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-10.zip",
+          "sha256": "ce326df3c6ab5c0020291e6e0b4461c4031c6bca57d50323f24c64153b727b48",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-11.zip",
+          "sha256": "68c92de6cc4b1dedf9b75ccfffe6adc62290202065234ba67a8d2030b8f84a5f",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/PEPEEUR/1h/PEPEEUR-1h-2025-12.zip",
+          "sha256": "711011eeaaaf70b2f00727c425d700dd023fb45caa83373538b8d905527a82d8",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "RENDEREUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "RENDEREUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-01.zip",
+          "sha256": "da53cbdcf983995efe11887f6cd4cdc000585921ce27877b15e37a8fe0b30d0d",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-02.zip",
+          "sha256": "e2ff467299d15aa4fc0779c7f455c9a0659ed4bacfa40c1c9d74fc46ee1ee817",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-03.zip",
+          "sha256": "95998ce0d66ee27456bd825791c3037634477ad721ba87fab4aac9d0351be271",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-04.zip",
+          "sha256": "2419e21a696b2d0076a7b3cec269b9329183b9e0de67668b73a44a14c3364758",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-05.zip",
+          "sha256": "56911ba80c6875d43fc0eaa4facafb9cddf76206cbaf8d1118ec11126fe3d9c7",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-06.zip",
+          "sha256": "e4d21167d5a260f3b95dfc13b1537c665526ef8ff204eb0c7f79d2e3d2c4eeaa",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-07.zip",
+          "sha256": "a6657d5bb56cbbbce01149559df37fdf3ce89b03681d9a2131d863e22bc2c0a8",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-08.zip",
+          "sha256": "7b441f75d81990266c00c42c8f0bdaf039cfc44ba0bf7960f36cf3e5a766612b",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-09.zip",
+          "sha256": "3ae5c5c0e8ec3cfe659932694a97c3307e1bcbc400f804f14fd9adbcbf09b9d5",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-10.zip",
+          "sha256": "8bcef3a8c61bac82adcfec8c77aa82d461684eaa1cd7e6f5b57cf6139f4e271f",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-11.zip",
+          "sha256": "f13689ec3c1a50c580cd00b45838be313d3981d187d7302aa35ea7b15ca70a83",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/RENDEREUR/1h/RENDEREUR-1h-2025-12.zip",
+          "sha256": "ace20f10d1ef4042424c93db78ce841c711b3bdc914f399102ab2cab80b01d6d",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "POLEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "POLEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-01.zip",
+          "sha256": "e4789f2574e18af1a1c0daa767eee09225bbcedbe4310af24310d373f4790afe",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-02.zip",
+          "sha256": "7e3e7d9a97ad0bb80ea9fa14ed00952b5db3b3c50e11d84e169df32d99ee8e41",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-03.zip",
+          "sha256": "3e596577bc8beb32c43a9cbfb1e5a186b671923c108a9a6e0b137b246c9d75af",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-04.zip",
+          "sha256": "0929e52b8a7c43f1e144f94886e76459a52a09016a0c492949f8e652ffa7e52e",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-05.zip",
+          "sha256": "7decc0b033a974d2d546f2bfc505b2a6bed5c09a74c561a89f6c58e153a823cf",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-06.zip",
+          "sha256": "ccfe390648fedc24e6f1bb954dabc6a07bd9875c49579dd5025859d4b55da583",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-07.zip",
+          "sha256": "92866ceed60cf3130c3abcb312592ae0dd98a992252b3eff6b69bc2e1970bdfd",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-08.zip",
+          "sha256": "7dfee3179b8ff3f0d6bc024b48378e2c2d127092e9e9faf0e7b6d7b10f1acfdc",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-09.zip",
+          "sha256": "28901c3563bb5327a3a5d2e855fad0c9f7df3ad0d971d24599d5733ac0def2de",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-10.zip",
+          "sha256": "9dca7b3b89af39eae639704a1e08b262cd758d99b245288d5582742b21a992d1",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-11.zip",
+          "sha256": "dcf77077936a947a42a2f0005f06965a3b1718efc3f7ed1d7f3acad1ef373eaf",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/POLEUR/1h/POLEUR-1h-2025-12.zip",
+          "sha256": "2955c14621a24671b74f93b29f3ce8de9c098e72560367b3b75d3be26dfc7f87",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "WLDEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "WLDEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-01.zip",
+          "sha256": "f1699e0b6676c8f08187dd507d4ef26241ae568878b5a4577df6f998d17d0f5e",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-02.zip",
+          "sha256": "23592dadf12baee3f22aad0c350a444e1cf040a73bcce02a1e73b5f674ed1ca0",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-03.zip",
+          "sha256": "a461c48dfa39cf3a86f740fa06e84a03f973bf20f754a7b1f09f730fd22f9c40",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-04.zip",
+          "sha256": "f39da564a435d714a875e0fd6482ab269ef7adcc1066d36dd5f5afabcf4c1de8",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-05.zip",
+          "sha256": "4b8947b43130395646b8c4a534e5eb6923cf122528ec01a6162d3648d3da647d",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-06.zip",
+          "sha256": "3c19283389f0c113d68697d86fc9809c29089783b873f9cf81a9ff0f16979455",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-07.zip",
+          "sha256": "a1213e6883eec77d2d9c801c91b07e0b81183814b5d9707f27c90df57c612800",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-08.zip",
+          "sha256": "287d7d011c0e689e4c1fe837fccb986005dd72f9530d6bafb025942033ca66cc",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-09.zip",
+          "sha256": "1d57c32f001d062eff10108d47ff461234a40e89a394d4e6d900f17b37ed63ea",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-10.zip",
+          "sha256": "bee1ef345ce70f107b065fd58eb99b1d9c9ff3487874c2631080bd1d184b5b85",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-11.zip",
+          "sha256": "09148ed8f4cb784f7bfedaf2f9eaf92c6fc5b3d48a97c56dd146c62e2f7aa510",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/WLDEUR/1h/WLDEUR-1h-2025-12.zip",
+          "sha256": "c017750f9b565b5d09958a7585da624370c01f17ad57dfcb03e2eceadd6b0c40",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "SEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "SEUR",
+      "candles": 8016,
+      "first": 1738368000,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-02.zip",
+          "sha256": "070ab75fe8251ee363642801a8bceeea06848f39517587c9114a9b6c9e0d038f",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-03.zip",
+          "sha256": "dfa28db7b8b55d88bc84beb6dfded58f966fa13bb6bad2fc7676f54fa42ba2a7",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-04.zip",
+          "sha256": "7df829ae3148d82109ea04354262bcaaeccca5da05660131c84eae83d3522a4f",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-05.zip",
+          "sha256": "0d83c4302d8181c73e5f7988d5f9c8122fa7ea7c19ef1050eba4578b97bf0a8e",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-06.zip",
+          "sha256": "be27df9a9a74826c9829ee37b286596d00073a60692b56c8a61798d54dcb9efd",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-07.zip",
+          "sha256": "97e63f7ba47a558511d5a0930a21e50bc815b1795ebbdbb4775d065f0468da9d",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-08.zip",
+          "sha256": "6a57adae44ff7f8ed069385122132088187fe26894104840316f24b15e0ff340",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-09.zip",
+          "sha256": "f1ffab8535c9806e42b1ad0e6a96987c99c24a113d904a416ee3ee161c6282f2",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-10.zip",
+          "sha256": "77898743e28419e20fac8be8f63780bc936f7583548959d1a796633c5253eed3",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-11.zip",
+          "sha256": "9037fa9027f9f4d3099b192e488ea71cbc30e05d4605441b2e7ea236aadaf03b",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/SEUR/1h/SEUR-1h-2025-12.zip",
+          "sha256": "b00de0bcea51520eaf6c283b48e581644510bcc5f8b5e7c09c84bcc1cb8f97eb",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "OPEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "OPEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-01.zip",
+          "sha256": "887605cb38ffcf01560f2df4fc5f562140f4ae785035b0edf31a3aef79a75c18",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-02.zip",
+          "sha256": "52d0636c9ed1d8961ca413da6adb50366f2b1aa87d5dce296c6f77eb470467a5",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-03.zip",
+          "sha256": "4c9d43a03341df71413a7ea957af8afcd607119345ea2ffb3749160db8c58c8f",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-04.zip",
+          "sha256": "5d19b0674e671648777ecff73906defccf46391a8a7dfc2ca2150ac20d415ee6",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-05.zip",
+          "sha256": "5dd26d6b2133bcf17ce65afef58a56563742122f3500151c23ca54e793c517da",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-06.zip",
+          "sha256": "f202deb82675f576a059c48fe95e869d39d414acdf5c30ff68e0f68dc59eae2c",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-07.zip",
+          "sha256": "f9629e52494f5a93b9bc6a7b879eb40c6f970fb931bb8d1cc6d3d1af7933ccf5",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-08.zip",
+          "sha256": "bc8bb56934cdbebb739e6e4c1b204cc5edafa0db0132250dd59cc09ad6b188a3",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-09.zip",
+          "sha256": "34effacbb72e8b7465804811e8f784d9c36ae81c9a1d08a67b7730161c316319",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-10.zip",
+          "sha256": "067f6661f2d6b1d8dc6df3caf1c834f0e1ffd9a72bfe27a05a33d8887a8a22af",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-11.zip",
+          "sha256": "91e40fb67ab16e4b701cd66c368c122f21b7257bdfcd47abfdc35cade567a38b",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/OPEUR/1h/OPEUR-1h-2025-12.zip",
+          "sha256": "3db55a77f6b231c1caf58869d69702212af49d673b6fcf92ab7dbcaa90434eb1",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "ARBEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "ARBEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-01.zip",
+          "sha256": "c51c931a1804babe1ce47053740016df54c438d2a61af44b22aad44d54b37815",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-02.zip",
+          "sha256": "0969415f3807af248c94dd4cfae3d715282be29fa292c1609b9cf336a1829276",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-03.zip",
+          "sha256": "73081f0f97f59fcea0241d942a57fa2464d5cc1bbfefa73516c2ba5927f48b89",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-04.zip",
+          "sha256": "20269785f7777a3ce2408ab8e51149637a36f3e2a98ac127f62a11ee2b3a80e5",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-05.zip",
+          "sha256": "4877e9439079aed905030cca361c879c31ea8ef3bd0ec771548edbf2a3ed42dd",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-06.zip",
+          "sha256": "c01f8659144873f9cefebd9a2184b00c0735a72f71e488403ea78bfe4342fdc2",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-07.zip",
+          "sha256": "9dd8462a4a2ed9a853917d742cc8a94755837ca08b822afcce261e0cd231cf0e",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-08.zip",
+          "sha256": "057b5b405e8fff5b9a81b6be5ec07da575b82d9fa5ad82d769424a9fa8399054",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-09.zip",
+          "sha256": "f8ebf310ec80a677473e57034ccaa9b8c7a39059bb887a5c7101ac53ee5153e2",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-10.zip",
+          "sha256": "b2df0805ed4141c9a6d377a8cb2a0c31da96fe285947e9b6210a426dedcc8410",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-11.zip",
+          "sha256": "63cdf1273050412cad356c51e91a3664357cdf3a6ef53865f6cbc8732bfcb556",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/ARBEUR/1h/ARBEUR-1h-2025-12.zip",
+          "sha256": "d651a18e317f3074df168d25f6f98a2a54313aae032f624967eb2d4f0674dafa",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    },
+    "GRTEUR": {
+      "provider": "Binance public monthly spot klines",
+      "symbol": "GRTEUR",
+      "candles": 8760,
+      "first": 1735689600,
+      "last_close": 1767225600,
+      "files": [
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-01.zip",
+          "sha256": "5c718b847a21a000b519101efb1c273e14781be4f3abade7e523efc40585b309",
+          "candles": 744,
+          "first": 1735689600,
+          "last_close": 1738368000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-02.zip",
+          "sha256": "72189edd95dfb0ce323fc1f2785d0769fa8b3440ab96d9cc80d0722796ce8a8c",
+          "candles": 672,
+          "first": 1738368000,
+          "last_close": 1740787200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-03.zip",
+          "sha256": "34aef47f66794fd73dca7c27473d72168f531f7ffe8df5fa1a48ace8b6e9d05d",
+          "candles": 744,
+          "first": 1740787200,
+          "last_close": 1743465600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-04.zip",
+          "sha256": "ef43adf23adc074282ad16f506fb555fe7747f8b65b1b7327760d225fad0d4e4",
+          "candles": 720,
+          "first": 1743465600,
+          "last_close": 1746057600
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-05.zip",
+          "sha256": "c79a01b216e9917d188755b3c9fbd0aceef4fb63909188b71f0c13087f40fa9f",
+          "candles": 744,
+          "first": 1746057600,
+          "last_close": 1748736000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-06.zip",
+          "sha256": "77a51989c532093e87d09ab55bc46dc036b47f1a3bc2636682c17c09b2cb0426",
+          "candles": 720,
+          "first": 1748736000,
+          "last_close": 1751328000
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-07.zip",
+          "sha256": "2ff24450a7f3d535c24c2686435eaeadc4d9be93912166b3e0f7793d4b93ca18",
+          "candles": 744,
+          "first": 1751328000,
+          "last_close": 1754006400
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-08.zip",
+          "sha256": "ec5e4194a84a508f352fda7aff765dd0dce885b4d9247e457f2a0fc281cc243d",
+          "candles": 744,
+          "first": 1754006400,
+          "last_close": 1756684800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-09.zip",
+          "sha256": "a33fb392d593156561532d73f2a556bfb6da3f3139163575590256e51795a61b",
+          "candles": 720,
+          "first": 1756684800,
+          "last_close": 1759276800
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-10.zip",
+          "sha256": "435bb3da91d4e30c380bfce2680cbd73a24cedc28527f147168c225700d5fc10",
+          "candles": 744,
+          "first": 1759276800,
+          "last_close": 1761955200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-11.zip",
+          "sha256": "b5729ee07abb114a032d94da95dda0ba79365e27a42501000c2c1d72dd034369",
+          "candles": 720,
+          "first": 1761955200,
+          "last_close": 1764547200
+        },
+        {
+          "url": "https://data.binance.vision/data/spot/monthly/klines/GRTEUR/1h/GRTEUR-1h-2025-12.zip",
+          "sha256": "eb6c497f3ad97e0735e6e641f7a74937517aa15d79c788c3e1d4ec4be9c4c85f",
+          "candles": 744,
+          "first": 1764547200,
+          "last_close": 1767225600
+        }
+      ]
+    }
+  },
+  "blocks": [
+    {
+      "split": "discovery",
+      "first": 1735689600,
+      "last_close": 1746144000
+    },
+    {
+      "split": "holdout_a",
+      "first": 1746230400,
+      "last_close": 1756684800
+    },
+    {
+      "split": "holdout_b",
+      "first": 1756771200,
+      "last_close": 1767225600
+    }
+  ],
+  "skipped_incomparable": {
+    "discovery": 0,
+    "holdout_a": 0,
+    "holdout_b": 0
+  },
+  "blind_commitment": "edadbb1f4c058c4045cfddfd409983557cee965831cef146fea2b57a75ea902e",
+  "prediction_commitment": "c7a2201aaeb2fd3d44fe4e32804b164569e6deb63e9c75f81fa9d4d8255007ec",
+  "candidate_counts": [
+    3,
+    3,
+    4,
+    4,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    5,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    6,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+  ],
+  "limitations": [
+    "Fixed small EUR crypto universe; not 100 charts, stocks or microcaps.",
+    "Hourly close-to-close labels, not executable trades or net returns.",
+    "Disjoint windows, but market serial dependence can invalidate nominal p-values.",
+    "Conditional winner test; no-winner false picks tracked separately.",
+    "No historical order book: liquidity must abstain. Accumulation is a candle proxy.",
+    "No external timestamp or adversarial isolation; historical recognition remains possible.",
+    "Distinct cohorts within one time window are correlated, not independent trials; nominal p-values are diagnostic only.",
+    "Only verified complete monthly files used; availability and listing bias remain; no synthetic fill.",
+    "Regime labels use median past 24-hour asset performance, not future market returns.",
+    "Older separate historical audit, never eligible for promotion or shared qualifying lessons."
+  ],
+  "splits": {
+    "discovery": {
+      "exams": 240,
+      "unique": 43,
+      "no_winner": 100,
+      "ambiguous": 97,
+      "roles": {
+        "volume": {
+          "picks": 150,
+          "abstentions": 90,
+          "unique_attempts": 29,
+          "hits": 7,
+          "chance_expected_hits": 3.975,
+          "conditional_accuracy": 0.2413793103448276,
+          "wilson_95_nominal": [
+            0.12218422442520088,
+            0.42107601617811335
+          ],
+          "p_nominal": 0.09183699233527462,
+          "false_picks_no_winner": 66,
+          "coverage_unique": 0.6744186046511628,
+          "passes": false
+        },
+        "breakout": {
+          "picks": 0,
+          "abstentions": 240,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": 0.0,
+          "passes": false
+        },
+        "momentum": {
+          "picks": 117,
+          "abstentions": 123,
+          "unique_attempts": 16,
+          "hits": 5,
+          "chance_expected_hits": 2.35,
+          "conditional_accuracy": 0.3125,
+          "wilson_95_nominal": [
+            0.14164643854782039,
+            0.5559564416525933
+          ],
+          "p_nominal": 0.07262788624820062,
+          "false_picks_no_winner": 45,
+          "coverage_unique": 0.37209302325581395,
+          "passes": false
+        },
+        "accumulation": {
+          "picks": 153,
+          "abstentions": 87,
+          "unique_attempts": 31,
+          "hits": 8,
+          "chance_expected_hits": 4.358333333333333,
+          "conditional_accuracy": 0.25806451612903225,
+          "wilson_95_nominal": [
+            0.13701705906393744,
+            0.43246135809433794
+          ],
+          "p_nominal": 0.05980437545949145,
+          "false_picks_no_winner": 55,
+          "coverage_unique": 0.7209302325581395,
+          "passes": false
+        },
+        "relative_strength": {
+          "picks": 200,
+          "abstentions": 40,
+          "unique_attempts": 40,
+          "hits": 7,
+          "chance_expected_hits": 5.633333333333333,
+          "conditional_accuracy": 0.175,
+          "wilson_95_nominal": [
+            0.0874541374603592,
+            0.31949990331787714
+          ],
+          "p_nominal": 0.32986071747781076,
+          "false_picks_no_winner": 75,
+          "coverage_unique": 0.9302325581395349,
+          "passes": false
+        },
+        "liquidity": {
+          "picks": 0,
+          "abstentions": 240,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": 0.0,
+          "passes": false
+        }
+      }
+    },
+    "holdout_a": {
+      "exams": 240,
+      "unique": 27,
+      "no_winner": 102,
+      "ambiguous": 111,
+      "roles": {
+        "volume": {
+          "picks": 135,
+          "abstentions": 105,
+          "unique_attempts": 16,
+          "hits": 4,
+          "chance_expected_hits": 2.1666666666666665,
+          "conditional_accuracy": 0.25,
+          "wilson_95_nominal": [
+            0.10182067491213048,
+            0.49498316535508774
+          ],
+          "p_nominal": 0.16124406366769248,
+          "false_picks_no_winner": 58,
+          "coverage_unique": 0.5925925925925926,
+          "passes": false
+        },
+        "breakout": {
+          "picks": 0,
+          "abstentions": 240,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": 0.0,
+          "passes": false
+        },
+        "momentum": {
+          "picks": 112,
+          "abstentions": 128,
+          "unique_attempts": 13,
+          "hits": 5,
+          "chance_expected_hits": 1.7916666666666665,
+          "conditional_accuracy": 0.38461538461538464,
+          "wilson_95_nominal": [
+            0.17709707797762575,
+            0.6447710848733431
+          ],
+          "p_nominal": 0.02424393464914627,
+          "false_picks_no_winner": 49,
+          "coverage_unique": 0.48148148148148145,
+          "passes": false
+        },
+        "accumulation": {
+          "picks": 132,
+          "abstentions": 108,
+          "unique_attempts": 15,
+          "hits": 4,
+          "chance_expected_hits": 2.017857142857143,
+          "conditional_accuracy": 0.26666666666666666,
+          "wilson_95_nominal": [
+            0.10897453325692374,
+            0.5195043405598057
+          ],
+          "p_nominal": 0.13214585206285984,
+          "false_picks_no_winner": 58,
+          "coverage_unique": 0.5555555555555556,
+          "passes": false
+        },
+        "relative_strength": {
+          "picks": 185,
+          "abstentions": 55,
+          "unique_attempts": 25,
+          "hits": 8,
+          "chance_expected_hits": 3.4345238095238093,
+          "conditional_accuracy": 0.32,
+          "wilson_95_nominal": [
+            0.17205190306907978,
+            0.5158973072689775
+          ],
+          "p_nominal": 0.015409253827886557,
+          "false_picks_no_winner": 79,
+          "coverage_unique": 0.9259259259259259,
+          "passes": false
+        },
+        "liquidity": {
+          "picks": 0,
+          "abstentions": 240,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": 0.0,
+          "passes": false
+        }
+      }
+    },
+    "holdout_b": {
+      "exams": 241,
+      "unique": 35,
+      "no_winner": 124,
+      "ambiguous": 82,
+      "roles": {
+        "volume": {
+          "picks": 156,
+          "abstentions": 85,
+          "unique_attempts": 24,
+          "hits": 4,
+          "chance_expected_hits": 3.3333333333333335,
+          "conditional_accuracy": 0.16666666666666666,
+          "wilson_95_nominal": [
+            0.06678676328632951,
+            0.3585307064969906
+          ],
+          "p_nominal": 0.43245751784060626,
+          "false_picks_no_winner": 77,
+          "coverage_unique": 0.6857142857142857,
+          "passes": false
+        },
+        "breakout": {
+          "picks": 0,
+          "abstentions": 241,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": 0.0,
+          "passes": false
+        },
+        "momentum": {
+          "picks": 110,
+          "abstentions": 131,
+          "unique_attempts": 11,
+          "hits": 4,
+          "chance_expected_hits": 1.5833333333333333,
+          "conditional_accuracy": 0.36363636363636365,
+          "wilson_95_nominal": [
+            0.15166471095367573,
+            0.6461988254921511
+          ],
+          "p_nominal": 0.06073578100636172,
+          "false_picks_no_winner": 66,
+          "coverage_unique": 0.3142857142857143,
+          "passes": false
+        },
+        "accumulation": {
+          "picks": 138,
+          "abstentions": 103,
+          "unique_attempts": 22,
+          "hits": 3,
+          "chance_expected_hits": 2.9583333333333335,
+          "conditional_accuracy": 0.13636363636363635,
+          "wilson_95_nominal": [
+            0.04749003714055253,
+            0.33334987166571717
+          ],
+          "p_nominal": 0.5834698283261834,
+          "false_picks_no_winner": 75,
+          "coverage_unique": 0.6285714285714286,
+          "passes": false
+        },
+        "relative_strength": {
+          "picks": 188,
+          "abstentions": 53,
+          "unique_attempts": 24,
+          "hits": 5,
+          "chance_expected_hits": 3.25,
+          "conditional_accuracy": 0.20833333333333334,
+          "wilson_95_nominal": [
+            0.09244825352851857,
+            0.40470453253188665
+          ],
+          "p_nominal": 0.2175430331234635,
+          "false_picks_no_winner": 94,
+          "coverage_unique": 0.6857142857142857,
+          "passes": false
+        },
+        "liquidity": {
+          "picks": 0,
+          "abstentions": 241,
+          "unique_attempts": 0,
+          "hits": 0,
+          "chance_expected_hits": 0,
+          "conditional_accuracy": null,
+          "wilson_95_nominal": null,
+          "p_nominal": null,
+          "false_picks_no_winner": 0,
+          "coverage_unique": 0.0,
+          "passes": false
+        }
+      }
+    }
+  },
+  "qualification_eligible": false,
+  "historical_gate_candidates": [],
+  "archive_id": "binance-eur-wide-2025-v1",
+  "planned_symbols": [
+    "BTCEUR",
+    "ETHEUR",
+    "BNBEUR",
+    "XRPEUR",
+    "LINKEUR",
+    "DOTEUR",
+    "LTCEUR",
+    "ADAEUR",
+    "BCHEUR",
+    "XLMEUR",
+    "DOGEEUR",
+    "EGLDEUR",
+    "AVAXEUR",
+    "VETEUR",
+    "TRXEUR",
+    "SHIBEUR",
+    "SOLEUR",
+    "ICPEUR",
+    "ATOMEUR",
+    "NEAREUR",
+    "APTEUR",
+    "SUIEUR",
+    "PEPEEUR",
+    "RENDEREUR",
+    "POLEUR",
+    "WLDEUR",
+    "SEUR",
+    "CHZEUR",
+    "UNIEUR",
+    "ETCEUR",
+    "OPEUR",
+    "ARBEUR",
+    "GRTEUR",
+    "EOSEUR",
+    "THETAEUR",
+    "APEEUR"
+  ],
+  "unavailable_months": [
+    {
+      "symbol": "SEUR",
+      "month": "2025-01",
+      "reason": "ValueError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-01",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-02",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-03",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-04",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-05",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-06",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-07",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-08",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-09",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-10",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-11",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "CHZEUR",
+      "month": "2025-12",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-01",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-02",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-03",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-04",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-05",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-06",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-07",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-08",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-09",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-10",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-11",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "UNIEUR",
+      "month": "2025-12",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-01",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-02",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-03",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-04",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-05",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-06",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-07",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-08",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-09",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-10",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-11",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "ETCEUR",
+      "month": "2025-12",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-01",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-02",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-03",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-04",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-05",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-06",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-07",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-08",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-09",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-10",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-11",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "EOSEUR",
+      "month": "2025-12",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-01",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-02",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-03",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-04",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-05",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-06",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-07",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-08",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-09",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-10",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-11",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "THETAEUR",
+      "month": "2025-12",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-01",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-02",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-03",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-04",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-05",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-06",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-07",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-08",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-09",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-10",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-11",
+      "reason": "FileNotFoundError"
+    },
+    {
+      "symbol": "APEEUR",
+      "month": "2025-12",
+      "reason": "FileNotFoundError"
+    }
+  ],
+  "planned_windows": {
+    "discovery": 60,
+    "holdout_a": 60,
+    "holdout_b": 60
+  },
+  "covered_windows": {
+    "discovery": 60,
+    "holdout_a": 60,
+    "holdout_b": 60
+  },
+  "missing_target_cohorts": {
+    "discovery": 0,
+    "holdout_a": 0,
+    "holdout_b": 0
+  },
+  "regimes": {
+    "discovery": {
+      "up": 100,
+      "flat": 40,
+      "down": 100
+    },
+    "holdout_a": {
+      "down": 104,
+      "flat": 52,
+      "up": 84
+    },
+    "holdout_b": {
+      "up": 92,
+      "down": 109,
+      "flat": 40
+    }
+  },
+  "regime_labels": {
+    "discovery": {
+      "up": {
+        "ambiguous": 35,
+        "no_winner": 44,
+        "unique": 21
+      },
+      "down": {
+        "no_winner": 33,
+        "ambiguous": 50,
+        "unique": 17
+      },
+      "flat": {
+        "ambiguous": 12,
+        "no_winner": 23,
+        "unique": 5
+      }
+    },
+    "holdout_a": {
+      "up": {
+        "ambiguous": 43,
+        "no_winner": 32,
+        "unique": 9
+      },
+      "down": {
+        "no_winner": 46,
+        "ambiguous": 44,
+        "unique": 14
+      },
+      "flat": {
+        "ambiguous": 24,
+        "no_winner": 24,
+        "unique": 4
+      }
+    },
+    "holdout_b": {
+      "up": {
+        "no_winner": 49,
+        "ambiguous": 24,
+        "unique": 19
+      },
+      "down": {
+        "no_winner": 52,
+        "ambiguous": 43,
+        "unique": 14
+      },
+      "flat": {
+        "ambiguous": 15,
+        "no_winner": 23,
+        "unique": 2
+      }
+    }
+  }
+}
