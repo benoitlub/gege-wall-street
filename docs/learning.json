@@ -1,12 +1,12 @@
 {
   "mode": "research_learning_only",
-  "updated": 1798844260,
+  "updated": 1798860777,
   "roles": {
     "Radar": {
       "status": "paper_execution_observed",
       "metric": "realized independent paper ledger",
       "capital_eur": 19.72404184,
-      "data_at": 1798841927,
+      "data_at": 1798858361,
       "closed": 55,
       "predictive_skill": "not_evaluated",
       "note": "Accounting result does not measure forecast skill."
@@ -14,16 +14,16 @@
     "Comptable": {
       "status": "paper_trials_observed",
       "metric": "independent paper trials",
-      "data_at": 1798841928,
+      "data_at": 1798860777,
       "trials": 216,
-      "positive_trials": 2,
-      "trial_closures": 18856,
+      "positive_trials": 3,
+      "trial_closures": 19092,
       "review_candidates": [],
       "best": {
         "strategy": "ETHEUR:breakout:20:0.005",
-        "equity_eur": 20.003538436198532,
-        "net_eur": 0.0035384361985322244,
-        "closed": 28,
+        "equity_eur": 20.007325207062763,
+        "net_eur": 0.007325207062763184,
+        "closed": 29,
         "drawdown": 0.0021036418771316345,
         "research_review": false
       },
@@ -33,7 +33,7 @@
     "Darwin": {
       "status": "prospective_trials_observed",
       "metric": "frozen prospective genes",
-      "data_at": 1798844260,
+      "data_at": 1798860777,
       "trials": 21,
       "positive_trials": 1,
       "trial_closures": 15,
@@ -53,7 +53,7 @@
     "Sceptique": {
       "status": "validation_review",
       "metric": "prospective candidate review",
-      "data_at": 1798844260,
+      "data_at": 1798860777,
       "under_review": 0,
       "rejected": 0,
       "testing": 21,
@@ -71,48 +71,48 @@
       "metric": "Brier loss on frozen future observations",
       "predictive_skill": "collecting",
       "mode": "prospective_probability_only",
-      "updated": 1798844260,
+      "updated": 1798860777,
       "source": "Kraken XBT/USD minute close",
       "horizon_seconds": 300,
       "models": {
         "60": {
-          "resolved": 27,
-          "brier": 0.2482096557519726,
+          "resolved": 28,
+          "brier": 0.24938553480081985,
           "correct_non_abstaining": 12,
           "status": "collecting"
         },
         "120": {
-          "resolved": 27,
-          "brier": 0.26884068489923635,
+          "resolved": 28,
+          "brier": 0.2681678032956922,
           "correct_non_abstaining": 9,
           "status": "collecting"
         },
         "240": {
-          "resolved": 27,
-          "brier": 0.26237061328265754,
-          "correct_non_abstaining": 9,
+          "resolved": 28,
+          "brier": 0.26060029696512416,
+          "correct_non_abstaining": 10,
           "status": "collecting"
         },
         "coinflip": {
-          "resolved": 27,
+          "resolved": 28,
           "brier": 0.25,
           "correct_non_abstaining": 0,
           "status": "collecting"
         },
         "ensemble": {
-          "resolved": 27,
-          "brier": 0.25525068525345124,
+          "resolved": 28,
+          "brier": 0.2552252931392513,
           "correct_non_abstaining": 12,
           "status": "collecting"
         }
       },
       "weights_next": {
-        "60": 0.37015873333940585,
-        "120": 0.12149296364458738,
-        "240": 0.17230052938821416,
-        "coinflip": 0.33604777362779265
+        "60": 0.3509849485293855,
+        "120": 0.12260113793542346,
+        "240": 0.18730094590722207,
+        "coinflip": 0.33911296762796894
       },
-      "resolved_rounds": 27,
+      "resolved_rounds": 28,
       "pending_rounds": 1,
       "expired_rounds": 1,
       "review_threshold": 30,
